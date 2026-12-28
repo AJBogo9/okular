@@ -13,6 +13,7 @@
 #include "documentcommands_p.h"
 
 #include <algorithm>
+#include <kpluginmetadata.h>
 #include <limits.h>
 #include <memory>
 #ifdef Q_OS_WIN
@@ -923,7 +924,36 @@ Document::OpenResult DocumentPrivate::openDocumentInternal(const KPluginMetaData
 
     Document::OpenResult openResult = Document::OpenError;
     if (!isstdin) {
-        openResult = m_generator->loadDocumentWithPassword(docFile, m_pagesVector, password);
+        auto includeInContentLookup = [](const KPluginMetaData &md) {
+            QJsonObject rawJson = md.rawData();
+            auto value = rawJson.constFind(QStringLiteral("X-KDE-okular-content-lookup"));
+            if (value == rawJson.constEnd()) {
+                return true;
+            }
+            return value->toBool();
+        };
+
+        bool willOpen = true;
+        if (!includeInContentLookup(offer)) {
+            QMimeDatabase db;
+            const auto fileMimes = db.mimeTypesForFileName(docFile);
+            const auto offeredMimes = offer.mimeTypes();
+            willOpen = false;
+            for (const auto &fileMime : fileMimes) {
+                for (const auto &offeredMime : offeredMimes) {
+                    if (fileMime.inherits(offeredMime)) {
+                        willOpen = true;
+                        break;
+                    }
+                }
+                if (willOpen) {
+                    break;
+                }
+            }
+        }
+        if (willOpen) {
+            openResult = m_generator->loadDocumentWithPassword(docFile, m_pagesVector, password);
+        }
     } else if (!filedata.isEmpty()) {
         if (m_generator->hasFeature(Generator::ReadRawData)) {
             openResult = m_generator->loadDocumentFromDataWithPassword(filedata, m_pagesVector, password);
@@ -1009,7 +1039,7 @@ DocumentViewport DocumentPrivate::nextDocumentViewport() const
 {
     DocumentViewport ret = m_nextDocumentViewport;
     if (!m_nextDocumentDestination.isEmpty() && m_generator) {
-        DocumentViewport vp(m_parent->metaData(QStringLiteral("NamedViewport"), m_nextDocumentDestination).toString());
+        DocumentViewport vp = m_parent->metaData(QStringLiteral("NamedViewport"), m_nextDocumentDestination).value<DocumentViewport>();
         if (vp.isValid()) {
             ret = vp;
         }
@@ -1169,7 +1199,7 @@ void DocumentPrivate::recalculateForms()
                 for (FormField *form : forms) {
                     if (form->id() == formId) {
                         const Action *action = form->additionalAction(FormField::CalculateField);
-                        if (action) {
+                        if (action && action->actionType() == Action::Script) {
                             std::shared_ptr<Event> event;
                             if (dynamic_cast<FormFieldText *>(form) || dynamic_cast<FormFieldChoice *>(form)) {
                                 // Prepare text calculate event
@@ -2107,9 +2137,7 @@ void DocumentPrivate::loadSyncFile(const QString &filePath)
     const QString coreName = ts.readLine();
     // second row: version string, in the form 'Version %u'
     const QString versionstr = ts.readLine();
-    // anchor the pattern with \A and \z to match the entire subject string
-    // TODO: with Qt 5.12 QRegularExpression::anchoredPattern() can be used instead
-    static QRegularExpression versionre(QStringLiteral("\\AVersion \\d+\\z"), QRegularExpression::CaseInsensitiveOption);
+    static QRegularExpression versionre(QRegularExpression::anchoredPattern(QStringLiteral("Version \\d+")), QRegularExpression::CaseInsensitiveOption);
     QRegularExpressionMatch match = versionre.match(versionstr);
     if (!match.hasMatch()) {
         return;
@@ -3190,7 +3218,7 @@ QVariant Document::metaData(const QString &key, const QVariant &option) const
                     view.rePos.enabled = true;
                     view.rePos.pos = Okular::DocumentViewport::Center;
 
-                    return view.toString();
+                    return QVariant::fromValue(view);
                 }
             }
         }
@@ -3444,6 +3472,24 @@ void Document::requestPixmaps(const QList<PixmapRequest *> &requests, PixmapRequ
     }
 }
 
+void Document::cancelPixmapRequests(DocumentObserver *observer)
+{
+    d->m_pixmapRequestsMutex.lock();
+
+    std::list<PixmapRequest *>::const_iterator sIt = d->m_pixmapRequestsStack.begin();
+    std::list<PixmapRequest *>::const_iterator sEnd = d->m_pixmapRequestsStack.end();
+    while (sIt != sEnd) {
+        if ((*sIt)->observer() == observer) {
+            // delete request and remove it from stack
+            delete *sIt;
+            sIt = d->m_pixmapRequestsStack.erase(sIt);
+        } else {
+            ++sIt;
+        }
+    }
+    d->m_pixmapRequestsMutex.unlock();
+}
+
 void Document::requestTextPage(uint pageNumber)
 {
     Page *kp = d->m_pagesVector[pageNumber];
@@ -3504,10 +3550,7 @@ bool Document::canModifyPageAnnotation(const Annotation *annotation) const
     case Annotation::AInk:
         return true;
     case Annotation::AWidget:
-#if HAVE_NEW_SIGNATURE_API
         return dynamic_cast<const SignatureAnnotation *>(annotation);
-#endif
-        return false;
     default:
         return false;
     }
@@ -3969,12 +4012,6 @@ void Document::redo()
     d->m_undoStack->redo();
 }
 
-void Document::editFormText(int pageNumber, Okular::FormFieldText *form, const QString &newContents, int newCursorPos, int prevCursorPos, int prevAnchorPos)
-{
-    QUndoCommand *uc = new EditFormTextCommand(this->d, form, pageNumber, newContents, newCursorPos, form->text(), prevCursorPos, prevAnchorPos);
-    d->m_undoStack->push(uc);
-}
-
 void Document::editFormText(int pageNumber, Okular::FormFieldText *form, const QString &newContents, int newCursorPos, int prevCursorPos, int prevAnchorPos, const QString &oldContents)
 {
     QUndoCommand *uc = new EditFormTextCommand(this->d, form, pageNumber, newContents, newCursorPos, oldContents, prevCursorPos, prevAnchorPos);
@@ -4335,11 +4372,6 @@ void Document::processAction(const Action *action)
     }
 }
 
-void Document::processFormatAction(const Action *action, Okular::FormFieldText *fft)
-{
-    processFormatAction(action, static_cast<FormField *>(fft));
-}
-
 void Document::processFormatAction(const Action *action, Okular::FormField *ff)
 {
     if (action->actionType() != Action::Script) {
@@ -4485,18 +4517,6 @@ void Document::processKeystrokeAction(const Action *action, Okular::FormField *f
     }
 }
 
-void Document::processKeystrokeAction(const Action *action, Okular::FormFieldText *fft, const QVariant &newValue)
-{
-    // use -1 as default
-    processKeystrokeAction(action, fft, newValue, -1, -1);
-}
-
-void Document::processKeystrokeCommitAction(const Action *action, Okular::FormFieldText *fft)
-{
-    bool returnCode = false;
-    processKeystrokeCommitAction(action, fft, returnCode);
-}
-
 void Document::processKeystrokeCommitAction(const Action *action, Okular::FormField *ff, bool &returnCode)
 {
     if (action->actionType() != Action::Script) {
@@ -4548,11 +4568,6 @@ void Document::processFocusAction(const Action *action, Okular::FormField *field
     const ScriptAction *linkscript = static_cast<const ScriptAction *>(action);
 
     d->executeScriptEvent(event, *linkscript);
-}
-
-void Document::processValidateAction(const Action *action, Okular::FormFieldText *fft, bool &returnCode)
-{
-    processValidateAction(action, static_cast<FormField *>(fft), returnCode);
 }
 
 void Document::processValidateAction(const Action *action, Okular::FormField *ff, bool &returnCode)
@@ -4715,18 +4730,6 @@ void Document::processFormMouseScriptAction(const Action *action, Okular::FormFi
     d->executeScriptEvent(event, *linkscript);
 }
 
-void Document::processFormMouseUpScripAction(const Action *action, Okular::FormField *ff)
-{
-    processFormMouseScriptAction(action, ff, FieldMouseUp);
-}
-
-void Document::processSourceReference(const SourceReference *ref)
-{
-    if (ref) {
-        processSourceReference(*ref);
-    }
-}
-
 void Document::processSourceReference(const SourceReference &ref)
 {
     const QUrl url = d->giveAbsoluteUrl(ref.fileName());
@@ -4885,7 +4888,7 @@ QString Document::printErrorString(PrintError error)
     return QString();
 }
 
-QWidget *Document::printConfigurationWidget() const
+PrintOptionsWidgetInterface *Document::printConfigurationWidget() const
 {
     if (d->m_generator) {
         PrintInterface *iface = qobject_cast<Okular::PrintInterface *>(d->m_generator);
@@ -4935,17 +4938,6 @@ KPluginMetaData Document::generatorInfo() const
     auto genIt = d->m_loadedGenerators.constFind(d->m_generatorName);
     Q_ASSERT(genIt != d->m_loadedGenerators.constEnd());
     return genIt.value().metadata;
-}
-
-int Document::configurableGenerators() const
-{
-    int configurableGenerators = 0;
-    for (auto generator : std::as_const(d->m_loadedGenerators)) {
-        if (d->generatorConfig(generator)) {
-            configurableGenerators++;
-        }
-    }
-    return configurableGenerators;
 }
 
 QStringList Document::supportedMimeTypes() const
@@ -5162,12 +5154,6 @@ bool Document::canSaveChanges(SaveCapability cap) const
     return false;
 }
 
-bool Document::saveChanges(const QString &fileName)
-{
-    QString errorText;
-    return saveChanges(fileName, &errorText);
-}
-
 bool Document::saveChanges(const QString &fileName, QString *errorText)
 {
     if (!d->m_generator || fileName.isEmpty()) {
@@ -5314,7 +5300,7 @@ ArchiveData *DocumentPrivate::unpackDocumentArchive(const QString &archivePath)
         return nullptr;
     }
 
-    archiveData->originalFileName = documentFileName;
+    archiveData->originalFileName = std::move(documentFileName);
 
     {
         std::unique_ptr<QIODevice> docEntryDevice(static_cast<const KZipFileEntry *>(docEntry)->createDevice());
@@ -6113,16 +6099,120 @@ QString DocumentInfo::getKeyTitle(const QString &key) const
 }
 
 /** DocumentSynopsis **/
-
-DocumentSynopsis::DocumentSynopsis()
-    : QDomDocument(QStringLiteral("DocumentSynopsis"))
+class DocumentSynopsis::ElementPrivate
 {
-    // void implementation, only subclassed for naming
+public:
+    explicit ElementPrivate(const QString &_title)
+        : title(_title)
+    {
+    }
+    QVector<DocumentSynopsis::Element> children;
+    QString title;
+    std::optional<DocumentViewport> viewPort;
+    std::optional<QString> viewPortName;
+    QString url;
+    QString externalFileName;
+    bool open = false;
+};
+
+DocumentSynopsis::ElementBuilder::ElementBuilder(const QString &title)
+    : d(std::make_shared<ElementPrivate>(title))
+{
 }
 
-DocumentSynopsis::DocumentSynopsis(const QDomDocument &document)
-    : QDomDocument(document)
+DocumentSynopsis::ElementBuilder::~ElementBuilder() = default;
+
+void DocumentSynopsis::ElementBuilder::addChild(const Element &element)
 {
+    d->children.push_back(element);
+}
+
+void DocumentSynopsis::ElementBuilder::setViewPort(const DocumentViewport &viewPort)
+{
+    d->viewPort = viewPort;
+}
+void DocumentSynopsis::ElementBuilder::setUrl(const QString &url)
+{
+    d->url = url;
+}
+
+void DocumentSynopsis::ElementBuilder::setExternalFileName(const QString &externalFileName)
+{
+    d->externalFileName = externalFileName;
+}
+
+void DocumentSynopsis::ElementBuilder::setOpen(bool open)
+{
+    d->open = open;
+}
+
+void DocumentSynopsis::ElementBuilder::setViewPortName(const QString &viewPortName)
+{
+    d->viewPortName = viewPortName;
+}
+
+DocumentSynopsis::Element::Element(const ElementBuilder &builder)
+    : d(builder.d)
+{
+}
+
+DocumentSynopsis::Element::~Element() = default;
+
+QString DocumentSynopsis::Element::url() const
+{
+    return d->url;
+}
+
+QString DocumentSynopsis::Element::title() const
+{
+    return d->title;
+}
+
+std::optional<DocumentViewport> DocumentSynopsis::Element::viewPort() const
+{
+    return d->viewPort;
+}
+
+std::optional<QString> DocumentSynopsis::Element::viewPortName() const
+{
+    return d->viewPortName;
+}
+QVector<DocumentSynopsis::Element> DocumentSynopsis::Element::children() const
+{
+    return d->children;
+}
+
+QString DocumentSynopsis::Element::externalFileName() const
+{
+    return d->externalFileName;
+}
+
+bool DocumentSynopsis::Element::isOpen() const
+{
+    return d->open;
+}
+
+class DocumentSynopsis::DocumentSynopsisPrivate
+{
+public:
+    QVector<DocumentSynopsis::Element> children;
+};
+
+DocumentSynopsis::DocumentSynopsis()
+    : d(std::make_shared<DocumentSynopsisPrivate>())
+{
+}
+
+DocumentSynopsis::~DocumentSynopsis() = default;
+
+QVector<DocumentSynopsis::Element> DocumentSynopsis::children() const
+{
+    return d->children;
+}
+
+void DocumentSynopsis::addChild(const Element &element)
+{
+    d->children.push_back(element);
 }
 
 /** EmbeddedFile **/
@@ -6157,6 +6247,7 @@ struct Okular::NewSignatureDataPrivate {
     double leftFontSize = 20;
     int page = -1;
     NormalizedRect boundingRectangle;
+    CertificateInfo::SMimeSignatureType requestedType = CertificateInfo::SMimeSignatureType::none;
 };
 
 NewSignatureData::NewSignatureData()
@@ -6197,6 +6288,16 @@ QString NewSignatureData::password() const
 void NewSignatureData::setPassword(const QString &password)
 {
     d->password = password;
+}
+
+void NewSignatureData::setRequestedSignatureType(CertificateInfo::SMimeSignatureType type)
+{
+    d->requestedType = type;
+}
+
+CertificateInfo::SMimeSignatureType NewSignatureData::requestedSignatureType() const
+{
+    return d->requestedType;
 }
 
 int NewSignatureData::page() const
@@ -6283,5 +6384,4 @@ void Okular::NewSignatureData::setLeftFontSize(double fontSize)
 #undef foreachObserverD
 
 #include "document.moc"
-
-/* kate: replace-tabs on; indent-width 4; */
+#include "moc_document.cpp"

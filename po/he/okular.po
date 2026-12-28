@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
-"PO-Revision-Date: 2026-09-01 09:10+0300\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
+"PO-Revision-Date: 2026-11-07 19:38+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Launchpad-Export-Date: 2010-12-24 00:32+0000\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -142,112 +142,112 @@ msgstr "פאביו ד׳אורסו"
 msgid "Annotation improvements"
 msgstr "שיפורי פירושים"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Go to page %1"
 msgstr "מעבר לעמוד %1"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Open external file"
 msgstr "פתיחת קובץ חיצוני"
 
-#: core/action.cpp:197
+#: core/action.cpp:184
 #, kde-format
 msgid "Execute '%1'…"
 msgstr "הרצת ‚%1’…"
 
-#: core/action.cpp:294
+#: core/action.cpp:281
 #, kde-format
 msgid "First Page"
 msgstr "עמוד ראשון"
 
-#: core/action.cpp:296 part/presentationwidget.cpp:184
+#: core/action.cpp:283 part/presentationwidget.cpp:184
 #, kde-format
 msgid "Previous Page"
 msgstr "עמוד קודם"
 
-#: core/action.cpp:298 part/presentationwidget.cpp:201
+#: core/action.cpp:285 part/presentationwidget.cpp:201
 #, kde-format
 msgid "Next Page"
 msgstr "עמוד הבא"
 
-#: core/action.cpp:300
+#: core/action.cpp:287
 #, kde-format
 msgid "Last Page"
 msgstr "עמוד אחרון"
 
-#: core/action.cpp:302
+#: core/action.cpp:289
 #, kde-format
 msgid "Back"
 msgstr "אחורה"
 
-#: core/action.cpp:304
+#: core/action.cpp:291
 #, kde-format
 msgid "Forward"
 msgstr "קדימה"
 
-#: core/action.cpp:306
+#: core/action.cpp:293
 #, kde-format
 msgid "Quit"
 msgstr "יציאה"
 
-#: core/action.cpp:308
+#: core/action.cpp:295
 #, kde-format
 msgid "Start Presentation"
 msgstr "התחלת המצגת"
 
-#: core/action.cpp:310
+#: core/action.cpp:297
 #, kde-format
 msgid "End Presentation"
 msgstr "סיום המצגת"
 
-#: core/action.cpp:312
+#: core/action.cpp:299
 #, kde-format
 msgid "Find…"
 msgstr "איתור…"
 
-#: core/action.cpp:314
+#: core/action.cpp:301
 #, kde-format
 msgid "Go To Page…"
 msgstr "מעבר לעמוד…"
 
-#: core/action.cpp:365
+#: core/action.cpp:352
 #, kde-format
 msgid "Play sound…"
 msgstr "ניגון קטע שמע…"
 
-#: core/action.cpp:433 core/action.cpp:549
+#: core/action.cpp:420 core/action.cpp:536
 #, kde-format
 msgid "JavaScript Script"
 msgstr "סקריפט JavaScript"
 
-#: core/action.cpp:483
+#: core/action.cpp:470
 #, kde-format
 msgid "Play movie…"
 msgstr "ניגון סרטון…"
 
-#: core/action.cpp:554
+#: core/action.cpp:541
 #, kde-format
 msgid "Play movie"
 msgstr "ניגון סרטון"
 
-#: core/action.cpp:556
+#: core/action.cpp:543
 #, kde-format
 msgid "Stop movie"
 msgstr "עצירת הסרטון"
 
-#: core/action.cpp:558
+#: core/action.cpp:545
 #, kde-format
 msgid "Pause movie"
 msgstr "השהיית סרטון"
 
-#: core/action.cpp:560
+#: core/action.cpp:547
 #, kde-format
 msgid "Resume movie"
 msgstr "המשך צפייה בסרטון"
 
-#: core/audioplayer.cpp:315
+#: core/audioplayer.cpp:366
 #, kde-format
 msgid "This Okular is built without audio support"
 msgstr "ה־Okular הזה נבנה ללא תמיכה בשמע"
@@ -266,209 +266,209 @@ msgstr ""
 "<qt>קיים יותר ממנגנון אחד לסוג הקובץ:<br /><b>%1</b> (%2).<br /><br />נא "
 "לבחור באיזה להשתמש:</qt>"
 
-#: core/document.cpp:199
+#: core/document.cpp:200
 #, kde-format
 msgctxt "@info %1 is a page size"
 msgid "Most pages are %1."
 msgstr "רוב הדפים הם %1."
 
-#: core/document.cpp:220
+#: core/document.cpp:221
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Portrait %1"
 msgstr "לאורך %1"
 
-#: core/document.cpp:222
+#: core/document.cpp:223
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Landscape %1"
 msgstr "לרוחב %1"
 
-#: core/document.cpp:245
+#: core/document.cpp:246
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 in (%3)"
 msgstr "%1 × %2 אינץ׳ (%3)"
 
-#: core/document.cpp:247
+#: core/document.cpp:248
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 mm (%3)"
 msgstr "%1 × %2 מ״מ (%3)"
 
-#: core/document.cpp:1672
+#: core/document.cpp:1702
 #, kde-format
 msgid "Continuing search from beginning"
 msgstr "החיפוש ממשיך מההתחלה"
 
-#: core/document.cpp:1675
+#: core/document.cpp:1705
 #, kde-format
 msgid "Continuing search from bottom"
 msgstr "החיפוש ממשיך מהסוף"
 
-#: core/document.cpp:2396
+#: core/document.cpp:2424
 #, kde-format
 msgid ""
 "Can not find a plugin which is able to handle the document being passed."
 msgstr "לא ניתן למצוא תוסף אשר יכול לטפל במסמך שהועבר."
 
-#: core/document.cpp:2817
+#: core/document.cpp:2845
 #, kde-format
 msgctxt "Unsupported action"
 msgid "Signing not implemented for this document type"
 msgstr "לא מומשה חתימה לסוג המסמכים הזה"
 
-#: core/document.cpp:3531
+#: core/document.cpp:3574
 #, kde-format
 msgctxt "remove a collection of annotations from the page"
 msgid "remove annotations"
 msgstr "הסרת פירושים"
 
-#: core/document.cpp:4123 core/document.cpp:4129
+#: core/document.cpp:4160 core/document.cpp:4166
 #, kde-format
 msgid ""
 "The document is trying to execute an external application and, for your "
 "safety, Okular does not allow that."
 msgstr "המסמך מנסה להריץ יישום חיצוני, ולמען ביטחונך, Okular לא מרשה זאת."
 
-#: core/document.cpp:4139
+#: core/document.cpp:4176
 #, kde-format
 msgid "No application found for opening file of mimetype %1."
 msgstr "לא נמצא יישום לפתיחה של קובץ מסוג %1."
 
-#: core/document.cpp:4799
+#: core/document.cpp:4802
 #, kde-format
 msgid "Could not open a temporary file"
 msgstr "לא ניתן לפתוח קובץ זמני"
 
-#: core/document.cpp:4801
+#: core/document.cpp:4804
 #, kde-format
 msgid "Print conversion failed"
 msgstr "המרה להדפסה נכשלה"
 
-#: core/document.cpp:4803
+#: core/document.cpp:4806
 #, kde-format
 msgid "Printing process crashed"
 msgstr "תהליך ההדפסה קרס"
 
-#: core/document.cpp:4805
+#: core/document.cpp:4808
 #, kde-format
 msgid "Printing process could not start"
 msgstr "לא ניתן להתחיל את תהליך ההתחלה"
 
-#: core/document.cpp:4807
+#: core/document.cpp:4810
 #, kde-format
 msgid "Printing to file failed"
 msgstr "ההדפסה לקובץ נכשלה"
 
-#: core/document.cpp:4809
+#: core/document.cpp:4812
 #, kde-format
 msgid "Printer was in invalid state"
 msgstr "המדפסת הייתה במצב לא תקין"
 
-#: core/document.cpp:4811
+#: core/document.cpp:4814
 #, kde-format
 msgid "Unable to find file to print"
 msgstr "לא ניתן למצוא את הקובץ להדפסה"
 
-#: core/document.cpp:4813
+#: core/document.cpp:4816
 #, kde-format
 msgid "There was no file to print"
 msgstr "לא היה שום קובץ להדפסה"
 
-#: core/document.cpp:4815
+#: core/document.cpp:4818
 #, kde-format
 msgid ""
 "Could not find a suitable binary for printing. Make sure CUPS lpr binary is "
 "available"
 msgstr "לא נמצא קובץ בינרי מתאים להדפסה. נא לוודא שהבינרי של CUPS בשם lpr זמין"
 
-#: core/document.cpp:4817
+#: core/document.cpp:4820
 #, kde-format
 msgid "The page print size is invalid"
 msgstr "גודל הדפסת העמוד שגוי"
 
-#: core/document.cpp:5473 part/part.cpp:1141
+#: core/document.cpp:5459 part/part.cpp:1140
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "לא ניתן לפתוח את ‚%1’. הקובץ לא קיים"
 
-#: core/document.cpp:5982
+#: core/document.cpp:5968
 #, kde-format
 msgid "Title"
 msgstr "כותרת"
 
-#: core/document.cpp:5985
+#: core/document.cpp:5971
 #, kde-format
 msgid "Subject"
 msgstr "נושא"
 
-#: core/document.cpp:5988
+#: core/document.cpp:5974
 #, kde-format
 msgid "Description"
 msgstr "תיאור"
 
-#: core/document.cpp:5991
+#: core/document.cpp:5977
 #, kde-format
 msgid "Author"
 msgstr "מחבר"
 
-#: core/document.cpp:5994
+#: core/document.cpp:5980
 #, kde-format
 msgid "Creator"
 msgstr "יוצר"
 
-#: core/document.cpp:5997
+#: core/document.cpp:5983
 #, kde-format
 msgid "Producer"
 msgstr "מפיק"
 
-#: core/document.cpp:6000
+#: core/document.cpp:5986
 #, kde-format
 msgid "Copyright"
 msgstr "זכויות יוצרים"
 
-#: core/document.cpp:6003
+#: core/document.cpp:5989 part/exportimagedialog.cpp:61
 #, kde-format
 msgid "Pages"
 msgstr "עמודים"
 
-#: core/document.cpp:6006
+#: core/document.cpp:5992
 #, kde-format
 msgid "Created"
 msgstr "נוצר"
 
-#: core/document.cpp:6009
+#: core/document.cpp:5995
 #, kde-format
 msgid "Modified"
 msgstr "שונה"
 
-#: core/document.cpp:6012
+#: core/document.cpp:5998
 #, kde-format
 msgid "MIME Type"
 msgstr "טיפוס נתונים"
 
-#: core/document.cpp:6015
+#: core/document.cpp:6001
 #, kde-format
 msgid "Category"
 msgstr "קטגוריה"
 
-#: core/document.cpp:6018
+#: core/document.cpp:6004
 #, kde-format
 msgid "Keywords"
 msgstr "מילות מפתח"
 
-#: core/document.cpp:6021
+#: core/document.cpp:6007
 #, kde-format
 msgid "File Path"
 msgstr "נתיב הקובץ"
 
-#: core/document.cpp:6024
+#: core/document.cpp:6010
 #, kde-format
 msgid "File Size"
 msgstr "גודל הקובץ"
 
-#: core/document.cpp:6027
+#: core/document.cpp:6013
 #, kde-format
 msgid "Page Size"
 msgstr "גודל הדף"
@@ -539,27 +539,32 @@ msgctxt "Edit the state of a group of form buttons"
 msgid "edit form button states"
 msgstr "עריכת מצבי כפתורים בטופס"
 
-#: core/generator.cpp:790
+#: core/generator.cpp:785
 #, kde-format
 msgid "Plain &Text…"
 msgstr "טקסט &פשוט…"
 
-#: core/generator.cpp:793
+#: core/generator.cpp:788
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: core/generator.cpp:797
+#: core/generator.cpp:792
 #, kde-format
 msgctxt "This is the document format"
 msgid "OpenDocument Text"
 msgstr "OpenDocument Text"
 
-#: core/generator.cpp:800
+#: core/generator.cpp:795
 #, kde-format
 msgctxt "This is the document format"
 msgid "HTML"
 msgstr "HTML"
+
+#: core/generator.cpp:798
+#, kde-format
+msgid "&Image"
+msgstr "&תמונה"
 
 #: core/printoptionswidget.cpp:19
 #, kde-format
@@ -581,25 +586,27 @@ msgstr "התאמה לעמוד מלא"
 msgid "Scale mode:"
 msgstr "מצב קנה מידה:"
 
-#: core/script/js_app.cpp:206
+#: core/script/js_app.cpp:203
 #, kde-format
 msgid "Do not show this message again"
 msgstr "לא להציג את ההודעה הזאת שוב"
 
-#: core/signatureutils.cpp:19 part/signaturepropertiesdialog.cpp:34
+#: core/signatureutils.cpp:21 part/signaturepropertiesdialog.cpp:34
 #, kde-format
 msgid "Not Available"
 msgstr "לא זמין"
 
-#: core/signatureutils.cpp:508
+#: core/signatureutils.cpp:522
 #, kde-format
 msgctxt "signing error"
 msgid ""
 "Signing certificate not found. If you are using a smartcard, it might have "
 "been removed or the signature store changed"
 msgstr ""
+"אישור חתימה לא נמצא. אם בחרת להשתמש בכרטיס חכם, יכול להיות שהוא הוסר או "
+"שאחסון החתימות השתנה"
 
-#: core/signatureutils.cpp:511
+#: core/signatureutils.cpp:525
 #, kde-format
 msgctxt "%1 is a error code"
 msgid ""
@@ -608,23 +615,23 @@ msgid ""
 msgstr ""
 "שגיאת חתימה פנימית. נא לדווח על תקלה עם השלבים שהובילו אליה. קוד שגיאה: %1"
 
-#: core/signatureutils.cpp:513
+#: core/signatureutils.cpp:527
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid "Could not sign the document: <filename>%1</filename>"
 msgstr "לא ניתן לחתום על המסמך: <filename>%1</filename>"
 
-#: core/signatureutils.cpp:515
+#: core/signatureutils.cpp:529
 #, kde-format
 msgid "Signing cancelled by user"
 msgstr "החתימה בוטלה על ידי המשתמש"
 
-#: core/signatureutils.cpp:517
+#: core/signatureutils.cpp:531
 #, kde-format
 msgid "Signing failed: Wrong passphrase"
 msgstr "החתימה נכשלה: מילת הצופן שגויה"
 
-#: core/signatureutils.cpp:519
+#: core/signatureutils.cpp:533
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid ""
@@ -634,7 +641,15 @@ msgstr ""
 "לא ניתן לכתוב את המסמך חתום אל <filename>%1</filename>, נא לוודא שבחרת "
 "תיקייה עם הרשאת כתיבה"
 
-#: core/signatureutils.cpp:521
+#: core/signatureutils.cpp:535
+#, kde-format
+msgctxt ""
+"Unlikely error; user can choose a signature/key-combo and everything "
+"possible should be valid combinations"
+msgid "Unsupported signature type for current certificate"
+msgstr "סוג חתימה לא נתמך לאישור הנוכחי"
+
+#: core/signatureutils.cpp:537
 #, kde-format
 msgid "Unknown signing error"
 msgstr "שגיאת חתימה לא ידועה"
@@ -718,19 +733,19 @@ msgid "Value"
 msgstr "ערך"
 
 #: gui/guiutils.cpp:39 part/editannottooldialog.cpp:88
-#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1484
+#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1343
 #, kde-format
 msgid "Pop-up Note"
 msgstr "הערה קופצת"
 
 #: gui/guiutils.cpp:43 part/editannottooldialog.cpp:96
-#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1500
+#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1359
 #, kde-format
 msgid "Typewriter"
 msgstr "מכונת כתיבה"
 
 #: gui/guiutils.cpp:46 part/editannottooldialog.cpp:89
-#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1482
+#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1341
 #, kde-format
 msgid "Inline Note"
 msgstr "הערה פנימית"
@@ -752,7 +767,7 @@ msgid "Straight Line with Comment"
 msgstr "קו ישר עם הערה"
 
 #: gui/guiutils.cpp:59 part/editannottooldialog.cpp:91
-#: part/pageviewannotator.cpp:1494
+#: part/pageviewannotator.cpp:1353
 #, kde-format
 msgid "Straight Line"
 msgstr "קו ישר"
@@ -763,7 +778,7 @@ msgid "Polygon with Comment"
 msgstr "מצולע עם הערה"
 
 #: gui/guiutils.cpp:63 part/editannottooldialog.cpp:92
-#: part/pageviewannotator.cpp:1486
+#: part/pageviewannotator.cpp:1345
 #, kde-format
 msgid "Polygon"
 msgstr "מצולע"
@@ -774,7 +789,7 @@ msgid "Rectangle with Comment"
 msgstr "מרובע עם הערה"
 
 #: gui/guiutils.cpp:71 part/annotationwidgets.cpp:700
-#: part/pageviewannotator.cpp:1488
+#: part/pageviewannotator.cpp:1347
 #, kde-format
 msgid "Rectangle"
 msgstr "מלבן"
@@ -785,7 +800,7 @@ msgid "Ellipse with Comment"
 msgstr "אליפסה עם הערה"
 
 #: gui/guiutils.cpp:74 part/annotationwidgets.cpp:701
-#: part/pageviewannotator.cpp:1476
+#: part/pageviewannotator.cpp:1335
 #, kde-format
 msgid "Ellipse"
 msgstr "אליפסה"
@@ -806,7 +821,7 @@ msgid "Squiggle with Comment"
 msgstr "שרבוט עם הערה"
 
 #: gui/guiutils.cpp:87 part/annotationwidgets.cpp:654
-#: part/pageviewannotator.cpp:1490
+#: part/pageviewannotator.cpp:1349
 #, kde-format
 msgid "Squiggle"
 msgstr "שרבוט"
@@ -817,7 +832,7 @@ msgid "Underline with Comment"
 msgstr "קו תחתון עם הערה"
 
 #: gui/guiutils.cpp:91 part/annotationwidgets.cpp:655
-#: part/pageviewannotator.cpp:1498
+#: part/pageviewannotator.cpp:1357
 #, kde-format
 msgid "Underline"
 msgstr "קו תחתון"
@@ -838,7 +853,7 @@ msgid "Stamp with Comment"
 msgstr "חותמת עם הערה"
 
 #: gui/guiutils.cpp:102 part/editannottooldialog.cpp:95
-#: part/pageviewannotator.cpp:1492
+#: part/pageviewannotator.cpp:1351
 #, kde-format
 msgid "Stamp"
 msgstr "חותמת"
@@ -849,7 +864,7 @@ msgid "Freehand Line with Comment"
 msgstr "ציור ביד חופשית עם הערה"
 
 #: gui/guiutils.cpp:106 part/editannottooldialog.cpp:90
-#: part/pageviewannotator.cpp:1480
+#: part/pageviewannotator.cpp:1339
 #, kde-format
 msgid "Freehand Line"
 msgstr "ציור ביד חופשית"
@@ -903,7 +918,7 @@ msgctxt "Unknown author"
 msgid "Unknown"
 msgstr "לא ידוע"
 
-#: gui/guiutils.cpp:189 part/presentationwidget.cpp:376
+#: gui/guiutils.cpp:189 part/presentationwidget.cpp:410
 #, kde-format
 msgid "Author: %1"
 msgstr "מחבר: %1"
@@ -1662,12 +1677,12 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "עמוד %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3207
+#: part/annotationmodel.cpp:324 part/part.cpp:3219
 #, kde-format
 msgid "Page %1"
 msgstr "עמוד %1"
 
-#: part/annotationpopup.cpp:127
+#: part/annotationpopup.cpp:128
 #, kde-format
 msgctxt "Menu title"
 msgid "Annotation"
@@ -1677,67 +1692,77 @@ msgstr[1] "שני פירושים"
 msgstr[2] "%1 פירושים"
 msgstr[3] "%1 פירושים"
 
-#: part/annotationpopup.cpp:129 part/annotationpopup.cpp:199
+#: part/annotationpopup.cpp:130 part/annotationpopup.cpp:200
 #, kde-format
 msgid "&Open Pop-up Note"
 msgstr "&פתיחת הערה בחלונית"
 
-#: part/annotationpopup.cpp:137 part/annotationpopup.cpp:206
-#: part/bookmarklist.cpp:263 part/part.cpp:2288 part/part.cpp:3213
+#: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
+#: part/bookmarklist.cpp:263 part/part.cpp:2300 part/part.cpp:3225
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "הסרת הסימנייה"
 
-#: part/annotationpopup.cpp:141 part/annotationpopup.cpp:209 part/part.cpp:3215
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3227
 #, kde-format
 msgid "Add Bookmark"
 msgstr "הוספת סימנייה"
 
-#: part/annotationpopup.cpp:146 part/annotationpopup.cpp:213
+#: part/annotationpopup.cpp:147 part/annotationpopup.cpp:214
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "העתקה"
 
-#: part/annotationpopup.cpp:150 part/annotationpopup.cpp:217
+#: part/annotationpopup.cpp:151 part/annotationpopup.cpp:218
 #, kde-format
 msgid "Paste"
 msgstr "הדבקה"
 
-#: part/annotationpopup.cpp:155 part/annotationpopup.cpp:222
+#: part/annotationpopup.cpp:156 part/annotationpopup.cpp:223
 #, kde-format
 msgid "Copy Text to Clipboard"
 msgstr "העתקת טקסט ללוח הגזירים"
 
-#: part/annotationpopup.cpp:159 part/annotationpopup.cpp:226
-#: part/pageview.cpp:2588 part/pageview.cpp:2940 part/pageview.cpp:2942
-#: part/pageview.cpp:3102 part/pageview.cpp:3163 part/pageview.cpp:3165
+#: part/annotationpopup.cpp:160 part/annotationpopup.cpp:227
+#: part/pageview.cpp:2798 part/pageview.cpp:3150 part/pageview.cpp:3152
+#: part/pageview.cpp:3312 part/pageview.cpp:3373 part/pageview.cpp:3375
 #, kde-format
 msgid "Copy forbidden by DRM"
 msgstr "ה־DRM אוסר העתקה"
 
-#: part/annotationpopup.cpp:164 part/annotationpopup.cpp:231
+#: part/annotationpopup.cpp:165 part/annotationpopup.cpp:232
 #, kde-format
 msgid "&Delete"
 msgstr "מ&חיקה"
 
-#: part/annotationpopup.cpp:178 part/annotationpopup.cpp:235 part/part.cpp:750
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:746
 #: part/propertiesdialog.cpp:54
 #, kde-format
 msgid "&Properties"
 msgstr "מ&אפיינים"
 
-#: part/annotationpopup.cpp:185 part/annotationpopup.cpp:241
+#: part/annotationpopup.cpp:186 part/annotationpopup.cpp:242
 #, kde-format
 msgctxt "%1 is the name of the file to open"
 msgid "&Open '%1'…"
 msgstr "&פתיחת ‚%1’…"
 
-#: part/annotationpopup.cpp:189 part/annotationpopup.cpp:245
+#: part/annotationpopup.cpp:190 part/annotationpopup.cpp:246
 #, kde-format
 msgctxt "%1 is the name of the file to save"
 msgid "&Save '%1'…"
 msgstr "&שמירת ‚%1’…"
+
+#: part/annotationpopup.cpp:256 part/pageview.cpp:4852
+#, kde-format
+msgid "Play this Sound"
+msgstr "השמעת הצליל הזה"
+
+#: part/annotationpopup.cpp:259 part/pageview.cpp:4854
+#, kde-format
+msgid "Stop Sound"
+msgstr "עצירת שמע"
 
 #: part/annotationpropertiesdialog.cpp:54
 #, kde-format
@@ -2134,11 +2159,12 @@ msgid "Shape fill:"
 msgstr "מילוי צורה:"
 
 #: part/annotationwidgets.cpp:651 part/annotationwidgets.cpp:685
+#: part/exportimagedialog.cpp:40
 #, kde-format
 msgid "Type:"
 msgstr "סוג:"
 
-#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1496
+#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1355
 #, kde-format
 msgid "Strike out"
 msgstr "קו חוצה"
@@ -2315,12 +2341,12 @@ msgstr "הצגה לכל המסמכים"
 msgid "Search…"
 msgstr "חיפוש…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3195
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3207
 #, kde-format
 msgid "Expand All"
 msgstr "להרחיב הכול"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3196
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3208
 #, kde-format
 msgid "Collapse All"
 msgstr "לצמצם הכול"
@@ -2330,8 +2356,8 @@ msgstr "לצמצם הכול"
 msgid "Go to This Bookmark"
 msgstr "מעבר לסימנייה הזו"
 
-#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:692
-#: part/part.cpp:2483
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:688
+#: part/part.cpp:2495
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "שינוי שם הסימנייה"
@@ -2700,31 +2726,31 @@ msgctxt "&label:listbox Config dialog, accessibility page"
 msgid "Text-to-speech voice:"
 msgstr "קול מקריא טקסט:"
 
-#: part/dlgannotations.cpp:25
+#: part/dlgannotations.cpp:26
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Full Annotation Toolbar"
 msgstr "סרגל כלי פירוש מלא"
 
-#: part/dlgannotations.cpp:26
+#: part/dlgannotations.cpp:27
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Quick Annotation Toolbar"
 msgstr "סרגל כלי פירוש זריז"
 
-#: part/dlgannotations.cpp:28
+#: part/dlgannotations.cpp:29
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "Annotation toolbar:"
 msgstr "סרגל כלי פירוש:"
 
-#: part/dlgannotations.cpp:34
+#: part/dlgannotations.cpp:35
 #, kde-format
 msgctxt "@label:textbox Config dialog, annotations page"
 msgid "Author:"
 msgstr "יוצר:"
 
-#: part/dlgannotations.cpp:38
+#: part/dlgannotations.cpp:39
 #, kde-format
 msgctxt "@info Config dialog, annotations page"
 msgid ""
@@ -2735,7 +2761,13 @@ msgstr ""
 "<b>לתשומת לבך:</b> המידע כאן משמש רק את הפירושים. המידע נשמר במסמכים עם "
 "הפירושים ויועבר יחד עם המסמך."
 
-#: part/dlgannotations.cpp:48
+#: part/dlgannotations.cpp:46
+#, kde-format
+msgctxt "@option:check Config dialog, annotations page"
+msgid "Prefill new annotations with the selected text."
+msgstr "מילוי הפרשנויות החדשות עם הטקסט הנבחר."
+
+#: part/dlgannotations.cpp:56
 #, kde-format
 msgctxt ""
 "@label Config dialog, annotations page, heading line for Quick Annotations "
@@ -2833,115 +2865,115 @@ msgctxt "@label:textbox Config dialog, editor page"
 msgid "Command:"
 msgstr "פקודה:"
 
-#: part/dlggeneral.cpp:35
+#: part/dlggeneral.cpp:91
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Use smooth scrolling"
 msgstr "להשתמש בגלילה חלקה"
 
-#: part/dlggeneral.cpp:37
+#: part/dlggeneral.cpp:93
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Appearance:"
 msgstr "מראה:"
 
-#: part/dlggeneral.cpp:41
+#: part/dlggeneral.cpp:97
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show scrollbars"
 msgstr "הצגת פסי גלילה"
 
-#: part/dlggeneral.cpp:48
+#: part/dlggeneral.cpp:104
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Link the thumbnails with the page"
 msgstr "קישור התמונות הממוזערות עם העמוד"
 
-#: part/dlggeneral.cpp:55
+#: part/dlggeneral.cpp:111
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show hints and info messages"
 msgstr "הצגת רמזים והודעות מידע"
 
-#: part/dlggeneral.cpp:61
+#: part/dlggeneral.cpp:117
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Notify about embedded files, forms, or signatures"
 msgstr "להודיע על קבצים מוטמעים, טפסים או חתימות"
 
-#: part/dlggeneral.cpp:68
+#: part/dlggeneral.cpp:124
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Display document title in titlebar if available"
 msgstr "הצגת כותרת המסמך בשורת הכותרת אם ניתן"
 
-#: part/dlggeneral.cpp:74
+#: part/dlggeneral.cpp:130
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display file name only"
 msgstr "הצגת שם הקובץ בלבד"
 
-#: part/dlggeneral.cpp:75
+#: part/dlggeneral.cpp:131
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display full file path"
 msgstr "הצגת נתיב הקובץ המלא"
 
-#: part/dlggeneral.cpp:77
+#: part/dlggeneral.cpp:133
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "When not displaying document title:"
 msgstr "כשכותרת המסמך לא מוצגת:"
 
-#: part/dlggeneral.cpp:92
+#: part/dlggeneral.cpp:148
 #, kde-format
 msgctxt "@label:listbox Config dialog, general page"
 msgid "Use custom background color:"
 msgstr "להשתמש בצבע רקע בהתאמה אישית:"
 
-#: part/dlggeneral.cpp:114
+#: part/dlggeneral.cpp:170
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Program features:"
 msgstr "יכולות התוכנית:"
 
-#: part/dlggeneral.cpp:121
+#: part/dlggeneral.cpp:177
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open new files in tabs"
 msgstr "פתיחת קבצים חדשים בלשוניות"
 
-#: part/dlggeneral.cpp:126
+#: part/dlggeneral.cpp:182
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Switch to existing tab if file is already open"
 msgstr "מעבר ללשונית הקיימת אם הקובץ כבר פתוח"
 
-#: part/dlggeneral.cpp:139
+#: part/dlggeneral.cpp:195
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Obey DRM limitations"
 msgstr "ציות למגבלות DRM (ניהול זכויות דיגיטליות)"
 
-#: part/dlggeneral.cpp:148
+#: part/dlggeneral.cpp:204
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Reload document on file change"
 msgstr "ריענון המסמך עם שינוי הקובץ"
 
-#: part/dlggeneral.cpp:155
+#: part/dlggeneral.cpp:211
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show backend selection dialog"
 msgstr "הצגת חלונית בחירת מנגנון"
 
-#: part/dlggeneral.cpp:162
+#: part/dlggeneral.cpp:218
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Right to left reading direction"
 msgstr "כיוון קריאה מימין לשמאל"
 
-#: part/dlggeneral.cpp:168
+#: part/dlggeneral.cpp:224
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid ""
@@ -2949,49 +2981,49 @@ msgid ""
 "default"
 msgstr "להשתמש בפרטי קובץ כדי לקבוע האם לפתוח במצב רציף כברירת מחדל"
 
-#: part/dlggeneral.cpp:178
+#: part/dlggeneral.cpp:236
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "For files without file information, open in continuous mode by default"
 msgstr "לקבצים בלי פרטי קובץ, לפתוח במצב רציף כברירת מחדל"
 
-#: part/dlggeneral.cpp:180
+#: part/dlggeneral.cpp:238
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open in continuous mode by default"
 msgstr "פתיחה במצב רציף כברירת מחדל"
 
-#: part/dlggeneral.cpp:188
+#: part/dlggeneral.cpp:246
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Continue from last viewed page"
 msgstr "להמשיך מהעמוד האחרון שנצפה"
 
-#: part/dlggeneral.cpp:195
+#: part/dlggeneral.cpp:253
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "When using Browse Tool, wrap cursor at screen edges"
 msgstr "בעת שימוש בכלי העיון, לגרום לסמן לגלוש בקצוות המסך"
 
-#: part/dlggeneral.cpp:203
+#: part/dlggeneral.cpp:261
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Items in recent history:"
 msgstr "פריטים בהיסטוריה האחרונה:"
 
-#: part/dlggeneral.cpp:218
+#: part/dlggeneral.cpp:276
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Overview columns:"
 msgstr "עמודות סקירה:"
 
-#: part/dlggeneral.cpp:225
+#: part/dlggeneral.cpp:283
 #, kde-format
 msgctxt "@item:spinbox Config dialog, general page, page overlap factor"
 msgid "%v%"
 msgstr "%v%"
 
-#: part/dlggeneral.cpp:226
+#: part/dlggeneral.cpp:284
 #, kde-format
 msgctxt "@info:tooltip Config dialog, general page"
 msgid ""
@@ -2999,49 +3031,61 @@ msgid ""
 "pressing the Page Up/Down keys."
 msgstr "מגדיר כמה מאזור התצוגה עדיין יהיה גלוי בלחיצה על המקשים Page Up/Down."
 
-#: part/dlggeneral.cpp:228
+#: part/dlggeneral.cpp:286
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Page Up/Down overlap:"
 msgstr "חפיפת Page Up/Down:"
 
-#: part/dlggeneral.cpp:233
+#: part/dlggeneral.cpp:293
+#, kde-format
+msgctxt "@info:tooltip Config dialog, general page"
+msgid "Defines the vertical spacing between pages in continuous mode."
+msgstr "הגדרת הריווח האנכי בין עמודים במצב רציף."
+
+#: part/dlggeneral.cpp:295
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Vertical page spacing:"
+msgstr "ריווח עמודים אנכי:"
+
+#: part/dlggeneral.cpp:300
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, custom zoom factor"
 msgid "%v%"
 msgstr "%v%"
 
-#: part/dlggeneral.cpp:237
+#: part/dlggeneral.cpp:304
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "100%"
 msgstr "100%"
 
-#: part/dlggeneral.cpp:238
+#: part/dlggeneral.cpp:305
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Width"
 msgstr "התאמה לרוחב"
 
-#: part/dlggeneral.cpp:239
+#: part/dlggeneral.cpp:306
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Page"
 msgstr "התאמה לעמוד"
 
-#: part/dlggeneral.cpp:240
+#: part/dlggeneral.cpp:307
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Auto Fit"
 msgstr "התאמה אוטומטית"
 
-#: part/dlggeneral.cpp:241
+#: part/dlggeneral.cpp:308
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Custom"
 msgstr "מותאם אישית"
 
-#: part/dlggeneral.cpp:242
+#: part/dlggeneral.cpp:309
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid ""
@@ -3051,7 +3095,7 @@ msgstr ""
 "מגדיר את רמת התקריב כברירת המחדל לקבצים שנפתחים לראשונה. על קבצים שכבר נפתחו "
 "בעבר חלה רמת התקריב מהפעם הקודמת."
 
-#: part/dlggeneral.cpp:246
+#: part/dlggeneral.cpp:313
 #, kde-format
 msgctxt "label:listbox Config dialog, general page, default zoom"
 msgid "Default zoom:"
@@ -3559,6 +3603,83 @@ msgctxt "@action:inmenu"
 msgid "&Open…"
 msgstr "&פתיחה…"
 
+#: part/exportimagedialog.cpp:41
+#, kde-format
+msgid "PNG"
+msgstr "PNG"
+
+#: part/exportimagedialog.cpp:44
+#, kde-format
+msgid "Output path:"
+msgstr "נתיב פלט:"
+
+#: part/exportimagedialog.cpp:48
+#, kde-format
+msgid "..."
+msgstr "…"
+
+#: part/exportimagedialog.cpp:50
+#, kde-format
+msgid ""
+"The images would be exported in a subfolder in this path of the same name as "
+"the file"
+msgstr "יש לייצא את התמונות לתת־תיקייה בנתיב הזה באותו השם כמו הקובץ"
+
+#: part/exportimagedialog.cpp:54
+#, kde-format
+msgid "Export range"
+msgstr "טווח ייצוא"
+
+#: part/exportimagedialog.cpp:57
+#, kde-format
+msgid "Export all"
+msgstr "ייצוא של הכול"
+
+#: part/exportimagedialog.cpp:59
+#, kde-format
+msgid "Pages from"
+msgstr "עמודים מ־"
+
+#: part/exportimagedialog.cpp:60
+#, kde-format
+msgid "to"
+msgstr "עד"
+
+#: part/exportimagedialog.cpp:111
+#, kde-format
+msgid "Export"
+msgstr "ייצוא"
+
+#: part/exportimagedialog.cpp:130
+#, kde-format
+msgid "Export Image"
+msgstr "ייצוא תמונה"
+
+#: part/exportimagedialog.cpp:225
+#, kde-format
+msgid "Failed to save a file %1"
+msgstr "שמירת הקובץ %1 נכשלה"
+
+#: part/exportimagedialog.cpp:225 part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed"
+msgstr "נכשל"
+
+#: part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed creating folder to save images to: %1"
+msgstr "נכשלה יצירת תיקייה לשמור אליה את התמונות: %1"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Exporting images"
+msgstr "תמונות מיוצאות"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Cancel"
+msgstr "ביטול"
+
 #: part/fileprinterpreview.cpp:113
 #, kde-format
 msgid "Could not load print preview part"
@@ -3627,23 +3748,23 @@ msgstr "מהדף הנוכחי"
 msgid "Find as you type"
 msgstr "איתור בזמן הקלדה"
 
-#: part/formwidgets.cpp:874
+#: part/formwidgets.cpp:872
 #, kde-format
 msgid "All Files (*)"
 msgstr "כל הקבצים (*)"
 
-#: part/formwidgets.cpp:1284
+#: part/formwidgets.cpp:1282
 #, kde-format
 msgctxt "Digital signature"
 msgid "Signature placeholder (Click to Sign)"
 msgstr "ממלא מקום חתימה (לחיצה לחתימה)"
 
-#: part/formwidgets.cpp:1350 part/signaturepanel.cpp:97
+#: part/formwidgets.cpp:1348 part/signaturepanel.cpp:97
 #, kde-format
 msgid "&Sign…"
 msgstr "&חתימה…"
 
-#: part/formwidgets.cpp:1354 part/signaturepropertiesdialog.cpp:43
+#: part/formwidgets.cpp:1352 part/signaturepropertiesdialog.cpp:43
 #, kde-format
 msgid "Signature Properties"
 msgstr "מאפייני חתימה"
@@ -3665,7 +3786,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "ביטוי רגולרי"
 
-#: part/layers.cpp:33 part/part.cpp:2331
+#: part/layers.cpp:33 part/part.cpp:2343
 #, kde-format
 msgid "Layers"
 msgstr "שכבות"
@@ -3676,210 +3797,210 @@ msgctxt "Layouted like: '5 [pages] of 10'"
 msgid "of"
 msgstr "מתוך"
 
-#: part/pageview.cpp:533
+#: part/pageview.cpp:729
 #, kde-format
 msgid "Zoom"
 msgstr "הגדלה"
 
-#: part/pageview.cpp:545
+#: part/pageview.cpp:741
 #, kde-format
 msgid "Zoom to 100%"
 msgstr "תקריב של 100%"
 
-#: part/pageview.cpp:556
+#: part/pageview.cpp:752
 #, kde-format
 msgid "Rotate &Right"
 msgstr "סיבוב &ימינה"
 
-#: part/pageview.cpp:557
+#: part/pageview.cpp:753
 #, kde-format
 msgctxt "Rotate right"
 msgid "Right"
 msgstr "ימינה"
 
-#: part/pageview.cpp:561
+#: part/pageview.cpp:757
 #, kde-format
 msgid "Rotate &Left"
 msgstr "סיבוב &שמאלה"
 
-#: part/pageview.cpp:562
+#: part/pageview.cpp:758
 #, kde-format
 msgctxt "Rotate left"
 msgid "Left"
 msgstr "שמאלה"
 
-#: part/pageview.cpp:566
+#: part/pageview.cpp:762
 #, kde-format
 msgid "Original Orientation"
 msgstr "כיוון תצוגה מקורי"
 
-#: part/pageview.cpp:572
+#: part/pageview.cpp:768
 #, kde-format
 msgid "&Trim View"
 msgstr "קיצוץ &תצוגה"
 
-#: part/pageview.cpp:576
+#: part/pageview.cpp:772
 #, kde-format
 msgid "&Trim Margins"
 msgstr "&הורדת שוליים"
 
-#: part/pageview.cpp:583
+#: part/pageview.cpp:779
 #, kde-format
 msgid "Trim To &Selection"
 msgstr "קיצוץ ל&בחירה"
 
-#: part/pageview.cpp:589
+#: part/pageview.cpp:785
 #, kde-format
 msgid "Fit &Width"
 msgstr "התאמה &לרוחב"
 
-#: part/pageview.cpp:593
+#: part/pageview.cpp:789
 #, kde-format
 msgid "Fit &Page"
 msgstr "התאמה ל&עמוד"
 
-#: part/pageview.cpp:597
+#: part/pageview.cpp:793
 #, kde-format
 msgid "&Auto Fit"
 msgstr "ה&תאמה אוטומטית"
 
-#: part/pageview.cpp:601
+#: part/pageview.cpp:797
 #, kde-format
 msgid "Fit Wi&ndow to Page"
 msgstr "התאמת חלון ל&עמוד"
 
-#: part/pageview.cpp:608
+#: part/pageview.cpp:804
 #, kde-format
 msgid "&View Mode"
 msgstr "מצב &תצוגה"
 
-#: part/pageview.cpp:620
+#: part/pageview.cpp:816
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Single Page"
 msgstr "עמוד י&חיד"
 
-#: part/pageview.cpp:621
+#: part/pageview.cpp:817
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Facing Pages"
 msgstr "עמודים &זה מול זה"
 
-#: part/pageview.cpp:622
+#: part/pageview.cpp:818
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Facing Pages (&Center First Page)"
 msgstr "עמודים זה מול זה (&מרכוז העמוד הראשון)"
 
-#: part/pageview.cpp:625
+#: part/pageview.cpp:821
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Overview"
 msgstr "&סקירה"
 
-#: part/pageview.cpp:637
+#: part/pageview.cpp:833
 #, kde-format
 msgid "&Continuous"
 msgstr "&מתמשך"
 
-#: part/pageview.cpp:644
+#: part/pageview.cpp:840
 #, kde-format
 msgctxt "@action page layout"
 msgid "Use Right to Left Reading Direction"
 msgstr "להשתמש בכיוון קריאה מימין לשמאל"
 
-#: part/pageview.cpp:653
+#: part/pageview.cpp:849
 #, kde-format
 msgid "&Browse"
 msgstr "&עיון"
 
-#: part/pageview.cpp:661
+#: part/pageview.cpp:857
 #, kde-format
 msgid "&Zoom"
 msgstr "&תקריב"
 
-#: part/pageview.cpp:681
+#: part/pageview.cpp:877
 #, kde-format
 msgid "Area &Selection"
 msgstr "בחירת &אזור"
 
-#: part/pageview.cpp:688
+#: part/pageview.cpp:884
 #, kde-format
 msgid "&Text Selection"
 msgstr "בחירת &טקסט"
 
-#: part/pageview.cpp:695
+#: part/pageview.cpp:891
 #, kde-format
 msgid "T&able Selection"
 msgstr "בחירת &טבלה"
 
-#: part/pageview.cpp:702
+#: part/pageview.cpp:898
 #, kde-format
 msgid "&Magnifier"
 msgstr "מ&גדיל"
 
-#: part/pageview.cpp:711
+#: part/pageview.cpp:907
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tools"
 msgstr "כלי בחירה"
 
-#: part/pageview.cpp:737
+#: part/pageview.cpp:933
 #, kde-format
 msgid "Digitally &Sign…"
 msgstr "חתימה &דיגיטלית…"
 
-#: part/pageview.cpp:743
+#: part/pageview.cpp:939
 #, kde-format
 msgid "Speak Whole Document"
 msgstr "הקראת המסמך כולו"
 
-#: part/pageview.cpp:748
+#: part/pageview.cpp:944
 #, kde-format
 msgid "Speak From Current Page"
 msgstr "הקראה מהעמוד הנוכחי"
 
-#: part/pageview.cpp:753
+#: part/pageview.cpp:949
 #, kde-format
 msgid "Speak Current Page"
 msgstr "הקראת העמוד הנוכחי"
 
-#: part/pageview.cpp:758
+#: part/pageview.cpp:954
 #, kde-format
 msgid "Stop Speaking"
 msgstr "הפסקת הקראה"
 
-#: part/pageview.cpp:763
+#: part/pageview.cpp:959
 #, kde-format
 msgid "Pause/Resume Speaking"
 msgstr "השהיית/המשך דיבור"
 
-#: part/pageview.cpp:775
+#: part/pageview.cpp:971
 #, kde-format
 msgid "Scroll Up"
 msgstr "דפדוף כלפי מעלה"
 
-#: part/pageview.cpp:781
+#: part/pageview.cpp:977
 #, kde-format
 msgid "Scroll Down"
 msgstr "דפדוף כלפי מטה"
 
-#: part/pageview.cpp:787
+#: part/pageview.cpp:983
 #, kde-format
 msgid "Scroll Page Up"
 msgstr "גלילת עמוד מעלה"
 
-#: part/pageview.cpp:793
+#: part/pageview.cpp:989
 #, kde-format
 msgid "Scroll Page Down"
 msgstr "גלילת עמוד מטה"
 
-#: part/pageview.cpp:799
+#: part/pageview.cpp:995
 #, kde-format
 msgid "Show Forms"
 msgstr "הצגת טפסים"
 
-#: part/pageview.cpp:1311
+#: part/pageview.cpp:1512
 #, kde-format
 msgid " Loaded a one-page document."
 msgid_plural " Loaded a %1-page document."
@@ -3888,12 +4009,12 @@ msgstr[1] " נטען מסמך של שני עמודים."
 msgstr[2] " נטען מסמך של %1 עמודים."
 msgstr[3] " נטען מסמך של %1 עמודים."
 
-#: part/pageview.cpp:2582
+#: part/pageview.cpp:2792
 #, kde-format
 msgid "Copy Table Contents to Clipboard"
 msgstr "העתקת תוכן הטבלה ללוח הגזירים"
 
-#: part/pageview.cpp:2932
+#: part/pageview.cpp:3142
 #, kde-format
 msgid "Text (1 character)"
 msgid_plural "Text (%1 characters)"
@@ -3902,82 +4023,82 @@ msgstr[1] "טקסט (שני תווים)"
 msgstr[2] "טקסט (%1 תווים)"
 msgstr[3] "טקסט (%1 תווים)"
 
-#: part/pageview.cpp:2933 part/pageview.cpp:2955
+#: part/pageview.cpp:3143 part/pageview.cpp:3165
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "העתקה ללוח הגזירים"
 
-#: part/pageview.cpp:2935 part/pageview.cpp:3154 part/part.cpp:843
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:841
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "העתקת טקסט (ללא ירידות השורה)"
 
-#: part/pageview.cpp:2946 part/pageview.cpp:3158
+#: part/pageview.cpp:3156 part/pageview.cpp:3368
 #, kde-format
 msgid "Speak Text"
 msgstr "הקראת הטקסט"
 
-#: part/pageview.cpp:2954
+#: part/pageview.cpp:3164
 #, kde-format
 msgid "Image (%1 × %2 pixels)"
 msgstr "תמונה (%1 × %2 פיקסלים)"
 
-#: part/pageview.cpp:2956
+#: part/pageview.cpp:3166
 #, kde-format
 msgid "Save to File…"
 msgstr "שמירה לקובץ…"
 
-#: part/pageview.cpp:2976
+#: part/pageview.cpp:3186
 #, kde-format
 msgid "Image [%1 × %2] copied to clipboard."
 msgstr "התמונה [%1 × %2] הועתקה ללוח הגזירים."
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Save file"
 msgstr "שמירת קובץ"
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Images (*.png *.jpeg)"
 msgstr "תמונות (‎*.png‏ ‎*.jpeg)"
 
-#: part/pageview.cpp:2981
+#: part/pageview.cpp:3191
 #, kde-format
 msgid "File not saved."
 msgstr "הקובץ לא נשמר."
 
-#: part/pageview.cpp:2992
+#: part/pageview.cpp:3202
 #, kde-format
 msgid "Image [%1 × %2] saved to %3 file."
 msgstr "התמונה [%1 × %2] נשמרה לקובץ %3."
 
-#: part/pageview.cpp:3153
+#: part/pageview.cpp:3363
 #, kde-format
 msgid "Copy Text"
 msgstr "העתקת הטקסט"
 
-#: part/pageview.cpp:3176
+#: part/pageview.cpp:3386
 #, kde-format
 msgid "Go to '%1'"
 msgstr "מעבר אל ‚%1’"
 
-#: part/pageview.cpp:4207 part/part.cpp:3218
+#: part/pageview.cpp:4433 part/part.cpp:3230
 #, kde-format
 msgid "Fit Width"
 msgstr "התאמה לרוחב"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Fit Page"
 msgstr "התאמה לעמוד"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Auto Fit"
 msgstr "התאמה אוטומטית"
 
-#: part/pageview.cpp:4230
+#: part/pageview.cpp:4456
 #, kde-format
 msgctxt ""
 "Zoom percentage value %1 will be replaced by the actual zoom factor value, "
@@ -3986,67 +4107,57 @@ msgctxt ""
 msgid "%1%"
 msgstr "%1%"
 
-#: part/pageview.cpp:4513
+#: part/pageview.cpp:4809
 #, kde-format
 msgid "Search for '%1' with"
 msgstr "חיפוש אחר '%1' בעזרת"
 
-#: part/pageview.cpp:4527
+#: part/pageview.cpp:4823
 #, kde-format
 msgid "Configure Web Shortcuts…"
 msgstr "הגדרת קיצורי רשת…"
 
-#: part/pageview.cpp:4553
+#: part/pageview.cpp:4849
 #, kde-format
 msgid "Follow This Link"
 msgstr "מעקב אחר הקישור הזה"
 
-#: part/pageview.cpp:4556
-#, kde-format
-msgid "Play this Sound"
-msgstr "השמעת הצליל הזה"
-
-#: part/pageview.cpp:4558
-#, kde-format
-msgid "Stop Sound"
-msgstr "עצירת שמע"
-
-#: part/pageview.cpp:4564
+#: part/pageview.cpp:4860
 #, kde-format
 msgid "Copy Link Address"
 msgstr "העתקת כתובת הקישור"
 
-#: part/pageview.cpp:4621
+#: part/pageview.cpp:4917
 #, kde-format
 msgid "Search for '%1' in this document"
 msgstr "חיפוש אחר ‚%1’ במסמך הזה"
 
-#: part/pageview.cpp:5153
+#: part/pageview.cpp:5450
 #, kde-format
 msgid "Welcome"
 msgstr "ברוך בואך"
 
-#: part/pageview.cpp:5279
+#: part/pageview.cpp:5571
 #, kde-format
 msgid "Select zooming area. Right-click to zoom out."
 msgstr "בחירת אזור להגדלה. לחיצה ימנית להקטנה."
 
-#: part/pageview.cpp:5294
+#: part/pageview.cpp:5586
 #, kde-format
 msgid "Click to see the magnified view."
 msgstr "לחיצה תעביר לתצוגה המוגדלת."
 
-#: part/pageview.cpp:5311
+#: part/pageview.cpp:5603
 #, kde-format
 msgid "Draw a rectangle around the text/graphics to copy."
 msgstr "יש לצייר מלבן סביב הטקסט/הגרפיקה להעתקה."
 
-#: part/pageview.cpp:5327
+#: part/pageview.cpp:5619
 #, kde-format
 msgid "Select text"
 msgstr "בחירת טקסט"
 
-#: part/pageview.cpp:5343
+#: part/pageview.cpp:5635
 #, kde-format
 msgid ""
 "Draw a rectangle around the table, then click near edges to divide up; press "
@@ -4055,7 +4166,7 @@ msgstr ""
 "יש לצייר מלבן סביב הטבלה, לאחר מכן ללחוץ ליד הקצבות כדי לחלק לחלקים קטנים "
 "יותר, Esc לפינוי."
 
-#: part/pageview.cpp:5358 part/pageview.cpp:5366
+#: part/pageview.cpp:5650 part/pageview.cpp:5658
 #, kde-format
 msgid ""
 "All your signing certificates are invalid. In case signing worked before, "
@@ -4064,17 +4175,17 @@ msgstr ""
 "כל אישורי החתימה שלך אינם תקפים. אם החתימה עבדה בעבר, נא לבדוק את תאריכי "
 "התפוגה שלהם."
 
-#: part/pageview.cpp:5359
+#: part/pageview.cpp:5651
 #, kde-format
 msgid "No valid certificates"
 msgstr "אין אישורים תקפים"
 
-#: part/pageview.cpp:5360 part/pageview.cpp:5375
+#: part/pageview.cpp:5652 part/pageview.cpp:5667
 #, kde-format
 msgid "Open Certificate Manager"
 msgstr "פתיחת מנהל האישורים"
 
-#: part/pageview.cpp:5371
+#: part/pageview.cpp:5663
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>Launch Certificate Manager "
@@ -4085,12 +4196,12 @@ msgstr ""
 "אישורים<br/>למידע נוסף, נא לקרוא את הסעיף <a href=\"%1\">הוספת חתימות "
 "דיגיטליות</a> במדריך."
 
-#: part/pageview.cpp:5374 part/pageview.cpp:5386
+#: part/pageview.cpp:5666 part/pageview.cpp:5678
 #, kde-format
 msgid "No certificates found"
 msgstr "לא נמצאו אישורים"
 
-#: part/pageview.cpp:5384
+#: part/pageview.cpp:5676
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>For more information, "
@@ -4100,17 +4211,17 @@ msgstr ""
 "אין אישורים זמינים לחתימה.<br/>למידע נוסף, נא לקרוא את הסעיף <a href="
 "\"%1\">הוספת חתימות דיגיטליות</a> במדריך."
 
-#: part/pageview.cpp:5409
+#: part/pageview.cpp:5699
 #, kde-format
 msgid "You have unsaved changes. Please save the document before signing it."
 msgstr "יש שינויים שלא שמרת. נא לשמור את המסמך טרם חתימתו."
 
-#: part/pageview.cpp:5432
+#: part/pageview.cpp:5722
 #, kde-format
 msgid "Draw a rectangle to insert the signature field"
 msgstr "יש לצייר ריבוע כדי להוסיף את שדה החתימה"
 
-#: part/pageview.cpp:5582
+#: part/pageview.cpp:5872
 #, kde-format
 msgid "Draw a rectangle around the page area you wish to keep visible"
 msgstr "נא לצייר מרובע סביב האזור בעמוד שאמור להישאר גלוי"
@@ -4125,7 +4236,7 @@ msgstr "הערת טקסט חדשה"
 msgid "Text of the new note:"
 msgstr "טקסט להערה החדשה:"
 
-#: part/pageviewannotator.cpp:409
+#: part/pageviewannotator.cpp:408
 #, kde-format
 msgid ""
 "Signed by: %1\n"
@@ -4136,128 +4247,105 @@ msgstr ""
 "\n"
 "תאריך: %2"
 
-#: part/pageviewannotator.cpp:486
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"A signature of this size may be too small to read. If you would like to "
-"create a potentially more readable signature, press <interface>Start over</"
-"interface> and draw a bigger rectangle."
-msgstr ""
-"חתימה בגודל הזה תהיה קטנה מכדי לקרוא. כדי ליצור חתימה שכנראה תהיה קריאה "
-"יותר, יש ללחוץ על <interface>התחלה מחדש</interface> ולצייר מרובע גדול יותר."
-
-#: part/pageviewannotator.cpp:488
-#, kde-format
-msgctxt "@action:button"
-msgid "Start Over"
-msgstr "התחלה מחדש"
-
-#: part/pageviewannotator.cpp:489
-#, kde-format
-msgctxt "@action:button"
-msgid "Sign"
-msgstr "חתימה"
-
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name"
 msgstr "שם היוצר/ת"
 
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name for the annotation:"
 msgstr "שם יוצר/ת הפירוש:"
 
-#: part/pageviewannotator.cpp:1395
+#: part/pageviewannotator.cpp:1254
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw an ellipse (drag to select a zone)"
 msgstr "ציור אליפסה (יש לגרור כדי לבחור אזור)"
 
-#: part/pageviewannotator.cpp:1397
+#: part/pageviewannotator.cpp:1256
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Highlight text"
 msgstr "הדגשת טקסט"
 
-#: part/pageviewannotator.cpp:1399
+#: part/pageviewannotator.cpp:1258
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a freehand line"
 msgstr "ציור קו ביד חופשית"
 
-#: part/pageviewannotator.cpp:1401
+#: part/pageviewannotator.cpp:1260
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Inline Text Annotation (drag to select a zone)"
 msgstr "הסבר צד עם טקסט פנימי (גרירה לבחירת אזור)"
 
-#: part/pageviewannotator.cpp:1403
+#: part/pageviewannotator.cpp:1262
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a pop-up note"
 msgstr "הצגת הערה קופצת"
 
-#: part/pageviewannotator.cpp:1405
+#: part/pageviewannotator.cpp:1264
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a polygon (click on the first point to close it)"
 msgstr "ציור מצולע (יש לחזור לנקודה הראשונה כדי לסגור אותו)"
 
-#: part/pageviewannotator.cpp:1407
+#: part/pageviewannotator.cpp:1266
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a rectangle"
 msgstr "ציור מלבן"
 
-#: part/pageviewannotator.cpp:1409
+#: part/pageviewannotator.cpp:1268
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Squiggle text"
 msgstr "שרבוט טקסט"
 
-#: part/pageviewannotator.cpp:1411
+#: part/pageviewannotator.cpp:1270
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a stamp symbol"
 msgstr "חותמת"
 
-#: part/pageviewannotator.cpp:1413
+#: part/pageviewannotator.cpp:1272
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a straight line"
 msgstr "ציור קו ישר"
 
-#: part/pageviewannotator.cpp:1415
+#: part/pageviewannotator.cpp:1274
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Strike out text"
 msgstr "חציית טקסט בקו"
 
-#: part/pageviewannotator.cpp:1417
+#: part/pageviewannotator.cpp:1276
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Underline text"
 msgstr "קו תחתון לטקסט"
 
-#: part/pageviewannotator.cpp:1419
+#: part/pageviewannotator.cpp:1278
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Typewriter Annotation (drag to select a zone)"
 msgstr "פירוש מכונת כתיבה (יש לגרור כדי לבחור אזור)"
 
-#: part/pageviewannotator.cpp:1478
+#: part/pageviewannotator.cpp:1337
 #, kde-format
 msgid "Highlighter"
 msgstr "מדגיש"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Add favorite annotation"
 msgstr "הוספת פירוש מועדף"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Custom annotation name:"
 msgstr "שם פירוש מותאם אישית:"
@@ -4340,212 +4428,212 @@ msgstr ""
 "במסמך הזה יש רכיבים שעלולים להיות מוסתרים או להופיע אחרת כשהם יודפסו. "
 "למסמכים חשובים, חשוב לוודא ששתי הצורות תקינות."
 
-#: part/part.cpp:480
+#: part/part.cpp:479
 #, kde-format
 msgid ""
 "Signing in progress. You can adjust the position and size of the signature"
 msgstr "מתבצעת חתימה. אפשר לכוון את מקום החתימה ואת גודלה"
 
-#: part/part.cpp:482
+#: part/part.cpp:481
 #, kde-format
 msgctxt "@action:button finish the signing process"
 msgid "Finish Signing"
 msgstr "סיום חתימה"
 
-#: part/part.cpp:655
+#: part/part.cpp:651
 #, kde-format
 msgctxt "Previous page"
 msgid "Previous"
 msgstr "הקודם"
 
-#: part/part.cpp:656
+#: part/part.cpp:652
 #, kde-format
 msgid "Go back to the Previous Page"
 msgstr "חזרה לדף הקודם"
 
-#: part/part.cpp:657
+#: part/part.cpp:653
 #, kde-format
 msgid "Moves to the previous page of the document"
 msgstr "מעבר לדף הקודם במסמך"
 
-#: part/part.cpp:664
+#: part/part.cpp:660
 #, kde-format
 msgctxt "Next page"
 msgid "Next"
 msgstr "הבא"
 
-#: part/part.cpp:665
+#: part/part.cpp:661
 #, kde-format
 msgid "Advance to the Next Page"
 msgstr "מעבר לדף הבא"
 
-#: part/part.cpp:666
+#: part/part.cpp:662
 #, kde-format
 msgid "Moves to the next page of the document"
 msgstr "מעבר לדף הבא במסמך"
 
-#: part/part.cpp:674
+#: part/part.cpp:670
 #, kde-format
 msgid "Beginning of the document"
 msgstr "תחילת המסמך"
 
-#: part/part.cpp:675
+#: part/part.cpp:671
 #, kde-format
 msgid "Moves to the beginning of the document"
 msgstr "מעבר לתחילת המסמך"
 
-#: part/part.cpp:679
+#: part/part.cpp:675
 #, kde-format
 msgid "End of the document"
 msgstr "סוף המסמך"
 
-#: part/part.cpp:680
+#: part/part.cpp:676
 #, kde-format
 msgid "Moves to the end of the document"
 msgstr "מעבר לסוף המסמך"
 
-#: part/part.cpp:694
+#: part/part.cpp:690
 #, kde-format
 msgid "Rename the current bookmark"
 msgstr "שינוי שם הסימנייה הנוכחית"
 
-#: part/part.cpp:698
+#: part/part.cpp:694
 #, kde-format
 msgid "Previous Bookmark"
 msgstr "הסימנייה הקודמת"
 
-#: part/part.cpp:700
+#: part/part.cpp:696
 #, kde-format
 msgid "Go to the previous bookmark"
 msgstr "מעבר לסימנייה הקודמת"
 
-#: part/part.cpp:704
+#: part/part.cpp:700
 #, kde-format
 msgid "Next Bookmark"
 msgstr "הסימנייה הבאה"
 
-#: part/part.cpp:706
+#: part/part.cpp:702
 #, kde-format
 msgid "Go to the next bookmark"
 msgstr "מעבר לסימנייה הבאה"
 
-#: part/part.cpp:736
+#: part/part.cpp:732
 #, kde-format
 msgid "Configure Okular…"
 msgstr "הגדרת Okular…"
 
-#: part/part.cpp:739
+#: part/part.cpp:735
 #, kde-format
 msgid "Configure Viewer…"
 msgstr "הגדרת המציג…"
 
-#: part/part.cpp:774
+#: part/part.cpp:771
 #, kde-format
 msgid "About Backend"
 msgstr "על המנגנון"
 
-#: part/part.cpp:779
+#: part/part.cpp:776
 #, kde-format
 msgid "Reloa&d"
 msgstr "&טעינה מחדש"
 
-#: part/part.cpp:781
+#: part/part.cpp:778
 #, kde-format
 msgid "Reload the current document from disk."
 msgstr "ריענון המסמך הנוכחי מהכונן."
 
-#: part/part.cpp:787
+#: part/part.cpp:784
 #, kde-format
 msgid "Close &Find Bar"
 msgstr "סגירת &סרגל החיפוש"
 
-#: part/part.cpp:792
+#: part/part.cpp:789
 #, kde-format
 msgid "Page Number"
 msgstr "מספר העמוד"
 
-#: part/part.cpp:796
+#: part/part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Configure Color Modes…"
 msgstr "הגדרת מצבי צבע…"
 
-#: part/part.cpp:835 part/part.cpp:3223
+#: part/part.cpp:833 part/part.cpp:3235
 #, kde-format
 msgid "Paste Annotation"
 msgstr "הדבקת פירוש"
 
-#: part/part.cpp:853
+#: part/part.cpp:851
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "בחירת כל הטקסט בעמוד הנוכחי"
 
-#: part/part.cpp:866
+#: part/part.cpp:864
 #, kde-format
 msgid "Show S&idebar"
 msgstr "הצגת סרגל &צד"
 
-#: part/part.cpp:875
+#: part/part.cpp:873
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "הצגת סרגל &עמוד"
 
-#: part/part.cpp:881
+#: part/part.cpp:879
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "הצגת לוח &חתימות"
 
-#: part/part.cpp:892
+#: part/part.cpp:890
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&קבצים משובצים"
 
-#: part/part.cpp:898
+#: part/part.cpp:896
 #, kde-format
 msgid "E&xport As"
 msgstr "יי&צוא כקובץ"
 
-#: part/part.cpp:910
+#: part/part.cpp:913
 #, kde-format
 msgid "S&hare"
 msgstr "&שיתוף"
 
-#: part/part.cpp:919
+#: part/part.cpp:922
 #, kde-format
 msgid "P&resentation"
 msgstr "&מצגת"
 
-#: part/part.cpp:926
+#: part/part.cpp:929
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "&פתיחת התיקייה המכילה"
 
-#: part/part.cpp:940
+#: part/part.cpp:943
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "יי&בוא PostScript כ־PDF…"
 
-#: part/part.cpp:944
+#: part/part.cpp:947
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "החלפת מצב מסך שחור"
 
-#: part/part.cpp:952
+#: part/part.cpp:955
 #, kde-format
 msgid "Erase Drawing"
 msgstr "מחיקת ציורים"
 
-#: part/part.cpp:957
+#: part/part.cpp:960
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "הגדרת פירושים…"
 
-#: part/part.cpp:962
+#: part/part.cpp:965
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "הצגת/השהיית מצגת"
 
-#: part/part.cpp:1118
+#: part/part.cpp:1117
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4555,71 +4643,71 @@ msgstr ""
 "ערכת את המסמך הפתוח אך לא ניתן לשמור סוג כזה של מסמך.\n"
 "השינויים ילכו לאיבוד עם סגירת Okular."
 
-#: part/part.cpp:1119
+#: part/part.cpp:1118
 #, kde-format
 msgid "Document can't be saved"
 msgstr "אי אפשר לשמור את המסמך"
 
-#: part/part.cpp:1148
+#: part/part.cpp:1147
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "לא ניתן לפתוח את ‚%1’ (%2) "
 
-#: part/part.cpp:1201
+#: part/part.cpp:1200
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "הטעינה של %1 בוטלה."
 
-#: part/part.cpp:1217
+#: part/part.cpp:1216
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "לא ניתן לפתוח את %1. הסיבה: %2"
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
 "using it."
 msgstr "היישום „ps2pdf” לא נמצא, ולכן Okular לא יכול לייבא קובצי PS."
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "ps2pdf לא נמצא"
 
-#: part/part.cpp:1316
+#: part/part.cpp:1315
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "קובצי PostScript‏ (%1)"
 
-#: part/part.cpp:1332
+#: part/part.cpp:1330
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "ייבוא קובץ PS כקובץ PDF (יכול לארוך זמן מה)…"
 
-#: part/part.cpp:1464
+#: part/part.cpp:1462
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "נא למלא את הסיסמה כדי לקרוא את המסמך: %1"
 
-#: part/part.cpp:1466
+#: part/part.cpp:1464
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "סיסמה שגויה. נא לנסות שוב: %1"
 
-#: part/part.cpp:1477
+#: part/part.cpp:1475
 #, kde-format
 msgid "Document Password"
 msgstr "סיסמת המסמך"
 
-#: part/part.cpp:1600
+#: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr "במסמך הזה יש טופסי XFA, כרגע <b>אין תמיכה</b> בהם."
 
-#: part/part.cpp:1607
+#: part/part.cpp:1605
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
@@ -4628,7 +4716,7 @@ msgstr ""
 "מסמך זה מכיל טפסים. ניתן ללחוץ על הלחצן כדי להשתמש בהם, או להשתמש בתפריט "
 "תצוגה -> הצגת טפסים."
 
-#: part/part.cpp:1624
+#: part/part.cpp:1622
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4637,7 +4725,7 @@ msgstr ""
 "כל יכולות העריכה והתפעול של המסמך הזה מושבתות. נא לשמור עותק ולפתוח אותו "
 "מחדש כדי לערוך את המסמך הזה."
 
-#: part/part.cpp:1743
+#: part/part.cpp:1754
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4646,27 +4734,27 @@ msgstr ""
 "המסמך רוצה למלא את המסך.\n"
 "לצאת מהמצב הרגיל ולעבור למצב מצגת?"
 
-#: part/part.cpp:1745
+#: part/part.cpp:1756
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "בקשה לשינוי מצב תצוגה"
 
-#: part/part.cpp:1746
+#: part/part.cpp:1757
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "כניסה למצב מצגת"
 
-#: part/part.cpp:1747
+#: part/part.cpp:1758
 #, kde-format
 msgid "Deny Request"
 msgstr "דחיית הבקשה"
 
-#: part/part.cpp:1837
+#: part/part.cpp:1848
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "לא ניתן לפתוח את %1. %2"
 
-#: part/part.cpp:1867
+#: part/part.cpp:1878
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4679,22 +4767,22 @@ msgstr ""
 "אחרת. טעינתו מחדש תחליף את השינויים שלא נשמרו בשינויים שנערכו בתוכנית השנייה."
 "<nl/><nl/>להמשיך לטעון את הקובץ מחדש?"
 
-#: part/part.cpp:1871 part/part.cpp:1881
+#: part/part.cpp:1882 part/part.cpp:1892
 #, kde-format
 msgid "File Changed"
 msgstr "קובץ נערך"
 
-#: part/part.cpp:1872
+#: part/part.cpp:1883
 #, kde-format
 msgid "Continue Reloading"
 msgstr "להמשיך לטעון מחדש"
 
-#: part/part.cpp:1873
+#: part/part.cpp:1884
 #, kde-format
 msgid "Abort Reloading"
 msgstr "ביטול טעינה מחדש"
 
-#: part/part.cpp:1877
+#: part/part.cpp:1888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4707,93 +4795,93 @@ msgstr ""
 "אחרת. סגירתו תחליף את השינויים שלא נשמרו בשינויים שנערכו בתוכנית השנייה.<nl/"
 "><nl/>להמשיך לסגור את הקובץ?"
 
-#: part/part.cpp:1882
+#: part/part.cpp:1893
 #, kde-format
 msgid "Continue Closing"
 msgstr "להמשיך לסגור"
 
-#: part/part.cpp:1883
+#: part/part.cpp:1894
 #, kde-format
 msgid "Abort Closing"
 msgstr "ביטול סגירה"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr "לשמור את השינויים שנערכו ב־„%1” או להשליך אותם?"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Close Document"
 msgstr "סגירת מסמך"
 
-#: part/part.cpp:2022
+#: part/part.cpp:2036
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
 "the embedded viewer."
 msgstr "הקישור מצביע על פעולת סגירת מסמך, אשר לא עובדת בשימוש במציג המשובץ."
 
-#: part/part.cpp:2028
+#: part/part.cpp:2042
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
 "the embedded viewer."
 msgstr "הקישור מצביע על פעולת יציאה מיישום, אשר לא עובדת בשימוש במציג המשובץ."
 
-#: part/part.cpp:2120 part/part.cpp:2142
+#: part/part.cpp:2134 part/part.cpp:2154
 #, kde-format
 msgid "Reloading the document…"
 msgstr "המסמך נטען מחדש…"
 
-#: part/part.cpp:2311 part/toc.cpp:36
+#: part/part.cpp:2323 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "תכנים"
 
-#: part/part.cpp:2340 part/signaturepanel.cpp:45
+#: part/part.cpp:2352 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "חתימות"
 
-#: part/part.cpp:2367
+#: part/part.cpp:2379
 #, kde-format
 msgid "Go to Page"
 msgstr "מעבר לעמוד"
 
-#: part/part.cpp:2390
+#: part/part.cpp:2402
 #, kde-format
 msgid "&Page:"
 msgstr "&עמוד:"
 
-#: part/part.cpp:2483
+#: part/part.cpp:2495
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "נא למלא שם לסימנייה:"
 
-#: part/part.cpp:2529
+#: part/part.cpp:2541
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "שינוי שם הסימנייה הזאת"
 
-#: part/part.cpp:2532
+#: part/part.cpp:2544
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "הסרת הסימנייה"
 
-#: part/part.cpp:2618 part/part.cpp:2619 part/part.cpp:3535
-#: part/signaturepartutils.cpp:273
+#: part/part.cpp:2630 part/part.cpp:2631 part/part.cpp:3585
+#: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2626 part/revisionviewer.cpp:44
+#: part/part.cpp:2638 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "שמירה בשם"
 
-#: part/part.cpp:2643
+#: part/part.cpp:2655
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4801,18 +4889,18 @@ msgid ""
 msgstr ""
 "בחרת לשמור ארכיון Okular ללא שם קובץ שמסתיים ב־‚%1’. זה אסור, שנבחר שם חדש?"
 
-#: part/part.cpp:2644
+#: part/part.cpp:2656
 #, kde-format
 msgid "Unsupported extension"
 msgstr "סיומת קובץ לא נתמכת"
 
-#: part/part.cpp:2645
+#: part/part.cpp:2657
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "בחירת שם חדש"
 
-#: part/part.cpp:2688
+#: part/part.cpp:2700
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4823,17 +4911,17 @@ msgstr ""
 "הקובץ <filename>%1</filename> נערך בתוכנית אחרת. בחירה בשמירה כעת תוביל "
 "לאובדן השינויים שנערכו בתוכנית השנייה. להמשיך?"
 
-#: part/part.cpp:2691 part/part.cpp:2710 part/part.cpp:2762
+#: part/part.cpp:2703 part/part.cpp:2722 part/part.cpp:2774
 #, kde-format
 msgid "Save - Warning"
 msgstr "שמירה - אזהרה"
 
-#: part/part.cpp:2693
+#: part/part.cpp:2705
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "שמירת עותק במקום אחר"
 
-#: part/part.cpp:2709
+#: part/part.cpp:2721
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -4843,12 +4931,12 @@ msgstr ""
 "המסמך הנוכחי מוגן בסיסמה.<br />כדי לשמור, יש לטעון את הקובץ מחדש. תופיע בקשה "
 "למילוי הסיסמה שוב והיסטוריית הביטול/שחזור שלך תלך לאיבוד.<br />להמשיך?"
 
-#: part/part.cpp:2736
+#: part/part.cpp:2748
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "לא ניתן לפתוח את הקובץ הזמני לשמירה."
 
-#: part/part.cpp:2749
+#: part/part.cpp:2761
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4858,7 +4946,7 @@ msgstr ""
 "לא ניתן לדרוס את <filename>%1</filename> כיוון שזה קובץ לקריאה בלבד. כדאי "
 "לנסות לשמור למקום אחר או לשנות את הרשאות הקובץ הזה."
 
-#: part/part.cpp:2761
+#: part/part.cpp:2773
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4867,22 +4955,22 @@ msgstr ""
 "לאחר שמירה, סוג המסמך הנוכחית דורש את טעינת הקובץ מחדש. היסטוריית "
 "הביטול/שחזור שלך תלך לאיבוד.<br />להמשיך?"
 
-#: part/part.cpp:2776 part/part.cpp:2845 part/part.cpp:2866 part/part.cpp:3550
+#: part/part.cpp:2788 part/part.cpp:2857 part/part.cpp:2878 part/part.cpp:3633
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr "לא ניתן לשמור את הקובץ ב־'%1'. ניתן לנסות לשמור אותו במיקום אחר."
 
-#: part/part.cpp:2789
+#: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
 msgstr "תוכני הטופס שמולאו"
 
-#: part/part.cpp:2792
+#: part/part.cpp:2804
 #, kde-format
 msgid "User annotations"
 msgstr "פירושי משתמש"
 
-#: part/part.cpp:2797
+#: part/part.cpp:2809
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4892,17 +4980,17 @@ msgstr ""
 "פעולה זו תשמור את השינויים אך סוג הקובץ הנוכחי לא תומך בשמירת הרכיבים הבאים. "
 "נא להשתמש בסוג <i>ארכיון מסמכים של Okular</i> כדי לשמור אותם."
 
-#: part/part.cpp:2801 part/part.cpp:2823
+#: part/part.cpp:2813 part/part.cpp:2835
 #, kde-format
 msgid "Warning"
 msgstr "אזהרה"
 
-#: part/part.cpp:2802 part/part.cpp:2824
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "שמירה כארכיון מסמכים של Okular…"
 
-#: part/part.cpp:2814
+#: part/part.cpp:2826
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4914,7 +5002,7 @@ msgstr ""
 "נא להשתמש בסוג <i>ארכיון מסמכים של Okular</i> כדי לשמור אותם. לחיצה על "
 "<i>המשך</i> תשמור את המסמך ותתעלם מהרכיבים האלה."
 
-#: part/part.cpp:2817
+#: part/part.cpp:2829
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4927,22 +5015,22 @@ msgstr ""
 "<i>המשך</i> תשמור את הקובץ, אך תגרום לאובדן הרכיבים האלה לרבות היסטוריית "
 "ביטול/שחזור."
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue"
 msgstr "להמשיך"
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue losing changes"
 msgstr "להמשיך על אף איבוד השינויים"
 
-#: part/part.cpp:2847
+#: part/part.cpp:2859
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "הקובץ לא ניתן לשמירה ב־'%1'. %2"
 
-#: part/part.cpp:2886
+#: part/part.cpp:2898
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -4953,7 +5041,7 @@ msgstr ""
 "\n"
 "המסמך לא קיים יותר."
 
-#: part/part.cpp:2922
+#: part/part.cpp:2934
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -4961,44 +5049,49 @@ msgid ""
 msgstr ""
 "לא ניתן לשמור את הקובץ ב־‚%1’. שגיאה: ‚%2’. ניתן לנסות לשמור אותו במקום אחר."
 
-#: part/part.cpp:3193
+#: part/part.cpp:3205
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "להרחיב את כל המקטע"
 
-#: part/part.cpp:3194
+#: part/part.cpp:3206
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "לצמצם את כל המקטע"
 
-#: part/part.cpp:3210
+#: part/part.cpp:3222
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "סנכרון תמונה ממוזערת עם העמוד"
 
-#: part/part.cpp:3242
+#: part/part.cpp:3254
 #, kde-format
 msgid "Tools"
 msgstr "כלים"
 
-#: part/part.cpp:3430
+#: part/part.cpp:3442
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "הקראה"
 
-#: part/part.cpp:3588
+#: part/part.cpp:3597
+#, kde-format
+msgid "Invalid options have been received."
+msgstr "התקבלו אפשרויות שגויות."
+
+#: part/part.cpp:3671
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "הדפסה"
 
-#: part/part.cpp:3651
+#: part/part.cpp:3728
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "הדפסת המסמך הזה אסורה."
 
-#: part/part.cpp:3664
+#: part/part.cpp:3741
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5006,7 +5099,7 @@ msgstr ""
 "לא ניתן להדפיס את המסמך. שגיאה לא ידועה. מומלץ לדווח זאת לאתר שבכתובת bugs."
 "kde.org"
 
-#: part/part.cpp:3666
+#: part/part.cpp:3743
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5015,17 +5108,17 @@ msgstr ""
 "לא ניתן להדפיס את המסמך. השגיאה המפורטת היא „%1”. מומלץ לדווח על זה מול bugs."
 "kde.org"
 
-#: part/part.cpp:3758
+#: part/part.cpp:3833
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "מעבר למיקום הקודם שהיית בו"
 
-#: part/part.cpp:3762
+#: part/part.cpp:3837
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "מעבר למיקום הבא שהיית בו"
 
-#: part/part.cpp:3787
+#: part/part.cpp:3862
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5034,7 +5127,7 @@ msgstr ""
 "<qt><strong>שגיאת קובץ!</strong> לא ניתן ליצור קובץ זמני <nobr><strong>%1</"
 "strong></nobr>.</qt>"
 
-#: part/part.cpp:3799
+#: part/part.cpp:3874
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5043,7 +5136,7 @@ msgstr ""
 "<qt><strong>שגיאת קובץ!</strong> לא ניתן לפתוח את הקובץ <nobr><strong>%1</"
 "strong></nobr> לפריסה. הקובץ לא יטען.</qt>"
 
-#: part/part.cpp:3803
+#: part/part.cpp:3878
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5055,7 +5148,7 @@ msgstr ""
 "לבדוק את הבעלות ואת ההרשאות בלחיצה ימנית על הקובץ במנהל הקבצים, לאחר מכן "
 "לבחור באפשרות ‚מאפיינים’ ואז בלשונית ‚הרשאות’ בחלון שנפתח.</qt>"
 
-#: part/part.cpp:3825
+#: part/part.cpp:3900
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5064,7 +5157,7 @@ msgstr ""
 "<qt><strong>שגיאת קובץ!</strong> לא ניתן לפרוש את הקובץ <nobr><strong>%1</"
 "strong></nobr>. הקובץ לא יטען.</qt>"
 
-#: part/part.cpp:3829
+#: part/part.cpp:3904
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5073,27 +5166,27 @@ msgstr ""
 "<qt>שגיאה זו מתרחשת בדרך כלל כשהקובץ פגום. על מנת לוודא זאת, ניתן לפרוש את "
 "הקובץ ידנית בעזרת כלי שורת־הפקודה.</qt>"
 
-#: part/part.cpp:3855
+#: part/part.cpp:3930
 #, kde-format
 msgid "No Bookmarks"
 msgstr "אין סימניות"
 
-#: part/part.cpp:3926
+#: part/part.cpp:4001
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "אירעה בעיה בשיתוף המסמך: %1"
 
-#: part/part.cpp:3926 part/part.cpp:3932
+#: part/part.cpp:4001 part/part.cpp:4007
 #, kde-format
 msgid "Share"
 msgstr "שיתוף"
 
-#: part/part.cpp:3930
+#: part/part.cpp:4005
 #, kde-format
 msgid "Document shared successfully"
 msgstr "המסמך שותף בהצלחה"
 
-#: part/part.cpp:3932
+#: part/part.cpp:4007
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "אפשר למצוא את המסמך המשותף תחת: <a href=\"%1\">%1</a>"
@@ -5236,34 +5329,34 @@ msgstr "מסך %1"
 msgid "Exit Presentation Mode"
 msgstr "יציאה ממצב מצגת"
 
-#: part/presentationwidget.cpp:373
+#: part/presentationwidget.cpp:407
 #, kde-format
 msgid "Title: %1"
 msgstr "כותרת: %1"
 
-#: part/presentationwidget.cpp:378
+#: part/presentationwidget.cpp:412
 #, kde-format
 msgid "Pages: %1"
 msgstr "עמודים: %1"
 
-#: part/presentationwidget.cpp:379
+#: part/presentationwidget.cpp:413
 #, kde-format
 msgid "Click to begin"
 msgstr "לחיצה להתחלה"
 
-#: part/presentationwidget.cpp:521
+#: part/presentationwidget.cpp:555
 #, kde-format
 msgctxt "For Presentation"
 msgid "Pause"
 msgstr "השהיה"
 
-#: part/presentationwidget.cpp:524
+#: part/presentationwidget.cpp:558
 #, kde-format
 msgctxt "For Presentation"
 msgid "Play"
 msgstr "ניגון"
 
-#: part/presentationwidget.cpp:1622
+#: part/presentationwidget.cpp:1675
 #, kde-format
 msgid ""
 "There are two ways of exiting presentation mode, you can press either ESC "
@@ -5274,7 +5367,7 @@ msgstr ""
 "ממקמים את סמן העכבר בפינה הימנית־עליונה. כמובן שניתן לעבור בין חלונות (Alt"
 "+TAB כברירת מחדל)"
 
-#: part/presentationwidget.cpp:1718
+#: part/presentationwidget.cpp:1771
 #, kde-format
 msgctxt ""
 "Reason for inhibiting the screensaver activation, when the presentation mode "
@@ -5591,10 +5684,16 @@ msgid "Choose..."
 msgstr "בחירה…"
 
 #. i18n: ectx: property (text), widget (QLabel, recentLabel)
-#: part/selectcertificatedialog.ui:135
+#: part/selectcertificatedialog.ui:136
 #, kde-format
 msgid "Recent backgrounds:"
 msgstr "רקעים אחרונים:"
+
+#. i18n: ectx: property (text), widget (QLabel, signatureTypeLabel)
+#: part/selectcertificatedialog.ui:152
+#, kde-format
+msgid "Signature Type"
+msgstr "סוג חתימה"
 
 #: part/side_reviews.cpp:64
 #, kde-format
@@ -5635,50 +5734,90 @@ msgstr "צמצום כל הרכיבים"
 msgid "Properties"
 msgstr "מאפיינים"
 
-#: part/signaturepartutils.cpp:181
+#: part/signaturepartutils.cpp:57
+#, kde-format
+msgctxt ""
+"This string is describing a default entry that generally shouldn't be shown "
+"to the user. To a point where it would be a coding bug somewhere to have it"
+msgid "NONE"
+msgstr "ללא"
+
+#: part/signaturepartutils.cpp:59
+#, kde-format
+msgctxt "Signature type"
+msgid "Adobe PKCS7 signature"
+msgstr "חתימת PKCS7 של Adobe"
+
+#: part/signaturepartutils.cpp:61
+#, kde-format
+msgctxt "Signature type"
+msgid "Basic eIDAS signature"
+msgstr "חתימת eIDAS בסיסית"
+
+#: part/signaturepartutils.cpp:63
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp"
+msgstr "חתימת eIDAS עם חותמת זמן"
+
+#: part/signaturepartutils.cpp:65
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp for long term validation"
+msgstr "חתימת eIDAS עם חותמת זמן לתיקוף למשך זמן ארוך"
+
+#: part/signaturepartutils.cpp:67
+#, kde-format
+msgctxt "Signature type"
+msgid ""
+"eIDAS signature with timestamp for long term validation and support for re-"
+"validation"
+msgstr "חתימת eIDAS עם חותמת זמן לתיקוף למשך זמן ארוך ותמיכה בתיקוף מחדש"
+
+#: part/signaturepartutils.cpp:222
 #, kde-format
 msgctxt "file types in a file open dialog"
 msgid "Images (%1)"
 msgstr "תמונות (%1)"
 
-#: part/signaturepartutils.cpp:182
+#: part/signaturepartutils.cpp:223
 #, kde-format
 msgid "Select background image"
 msgstr "בחירת תמונת רקע"
 
-#: part/signaturepartutils.cpp:187
+#: part/signaturepartutils.cpp:228
 #, kde-format
 msgid "Forget image"
 msgstr "לשכוח תמונה"
 
-#: part/signaturepartutils.cpp:188
+#: part/signaturepartutils.cpp:229
 #, kde-format
 msgid "Forget all images"
 msgstr "לשכוח את כל התמונות"
 
-#: part/signaturepartutils.cpp:231
+#: part/signaturepartutils.cpp:272
 #, kde-format
 msgid "Enter password/pin (if any) to unlock certificate: %1"
 msgstr "נא למלא סיסמה/קוד אישי (אם יש) לשחרור האישור: %1"
 
-#: part/signaturepartutils.cpp:256
+#: part/signaturepartutils.cpp:297
 #, kde-format
 msgid "Enter document password"
 msgstr "נא למלא סיסמה למסמך"
 
-#: part/signaturepartutils.cpp:283
+#: part/signaturepartutils.cpp:331
 #, kde-format
 msgid "Save Signed File As"
 msgstr "לשמור את הקובץ החתום בשם"
 
-#: part/signaturepartutils.cpp:285
+#: part/signaturepartutils.cpp:333
 #, kde-format
 msgctxt "Error message"
 msgid ""
 "The original file cannot be overwritten. Please choose a different filename."
 msgstr "לא ניתן לשכתב את הקובץ המקורי. נא לבחור שם קובץ אחר."
 
-#: part/signaturepartutils.h:62
+#: part/signaturepartutils.h:63
 #, kde-format
 msgctxt ""
 "Used when suggesting a new name for a digitally signed file. %1 is the old "
@@ -5763,30 +5902,30 @@ msgstr "PGP"
 msgid "Show bookmarked pages only"
 msgstr "הצגת דפים עם סימניות בלבד"
 
-#: part/videowidget.cpp:143
+#: part/videowidget.cpp:187
 #, kde-format
 msgctxt "start the movie playback"
 msgid "Play"
 msgstr "ניגון"
 
-#: part/videowidget.cpp:146
+#: part/videowidget.cpp:190
 #, kde-format
 msgctxt "pause the movie playback"
 msgid "Pause"
 msgstr "השהיה"
 
-#: part/videowidget.cpp:252
+#: part/videowidget.cpp:324
 #, kde-format
 msgctxt "stop the movie playback"
 msgid "Stop"
 msgstr "הפסקה"
 
-#: part/videowidget.cpp:501
+#: part/videowidget.cpp:587
 #, kde-format
 msgid "Videos not supported in this okular"
 msgstr "ב־okular הזה אין תמיכה בסרטונים"
 
-#: part/videowidget.cpp:505
+#: part/videowidget.cpp:591
 #, kde-format
 msgid "Videos not supported in this Okular"
 msgstr "ב־Okular הזה אין תמיכה בסרטונים"
@@ -5934,7 +6073,7 @@ msgstr "כבר יש עותק ייחודי פעיל של Okular. העותק הז�
 msgid "Unable to find the Okular component."
 msgstr "לא ניתן למצוא את הרכיב Okular."
 
-#: shell/shell.cpp:567
+#: shell/shell.cpp:569
 #, kde-format
 msgid ""
 "Click to open a file\n"
@@ -5943,69 +6082,69 @@ msgstr ""
 "לחיצה לפתיחת קובץ\n"
 "לחיצה והחזקה לפתיחת קובץ שנפתח לאחרונה"
 
-#: shell/shell.cpp:568
+#: shell/shell.cpp:570
 #, kde-format
 msgid ""
 "<b>Click</b> to open a file or <b>Click and hold</b> to select a recent file"
 msgstr ""
 "<b>לחיצה</b> לפתיחת קובץ או <b>לחיצה והחזקה</b> לפתיחת קובץ שנפתח לאחרונה"
 
-#: shell/shell.cpp:583
+#: shell/shell.cpp:585
 #, kde-format
 msgid "Next Tab"
 msgstr "הלשונית הבאה"
 
-#: shell/shell.cpp:589
+#: shell/shell.cpp:591
 #, kde-format
 msgid "Previous Tab"
 msgstr "הלשונית הקודמת"
 
-#: shell/shell.cpp:597
+#: shell/shell.cpp:599
 #, kde-format
 msgid "Switch to Tab %1"
 msgstr "מעבר ללשונית %1"
 
-#: shell/shell.cpp:613
+#: shell/shell.cpp:615
 #, kde-format
 msgid "Undo close tab"
 msgstr "ביטול סגירת לשונית"
 
-#: shell/shell.cpp:622
+#: shell/shell.cpp:624
 #, kde-format
 msgid "Lock Sidebar"
 msgstr "נעילת סרגל הצד"
 
-#: shell/shell.cpp:722
+#: shell/shell.cpp:724
 #, kde-format
 msgid "All files (*)"
 msgstr "כל הקבצים (*)"
 
-#: shell/shell.cpp:723
+#: shell/shell.cpp:725
 #, kde-format
 msgid "All supported files (%1)"
 msgstr "כל הקבצים הנתמכים (%1)"
 
-#: shell/shell.cpp:727
+#: shell/shell.cpp:729
 #, kde-format
 msgid "Open Document"
 msgstr "פתיחת מסמך"
 
-#: shell/shell.cpp:841
+#: shell/shell.cpp:843
 #, kde-format
 msgid "Confirm Close"
 msgstr "אישור סגירה"
 
-#: shell/shell.cpp:845
+#: shell/shell.cpp:847
 #, kde-format
 msgid "Close Tabs"
 msgstr "סגירת לשוניות"
 
-#: shell/shell.cpp:852
+#: shell/shell.cpp:854
 #, kde-format
 msgid "You are about to close %1 tabs. Are you sure you want to continue?"
 msgstr "פעולה זו תסגור %1 לשוניות. להמשיך?"
 
-#: shell/shell.cpp:854
+#: shell/shell.cpp:856
 #, kde-format
 msgid "Warn me when I attempt to close multiple tabs"
 msgstr "להזהיר אותי בעת ניסיון לסגור מספר לשוניות יחד"
@@ -6065,6 +6204,24 @@ msgstr "לשכוח הכול"
 msgid "Hide welcome screen"
 msgstr "הסתרת מסך קבלת הפנים"
 
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "A signature of this size may be too small to read. If you would like to "
+#~ "create a potentially more readable signature, press <interface>Start "
+#~ "over</interface> and draw a bigger rectangle."
+#~ msgstr ""
+#~ "חתימה בגודל הזה תהיה קטנה מכדי לקרוא. כדי ליצור חתימה שכנראה תהיה קריאה "
+#~ "יותר, יש ללחוץ על <interface>התחלה מחדש</interface> ולצייר מרובע גדול "
+#~ "יותר."
+
+#~ msgctxt "@action:button"
+#~ msgid "Start Over"
+#~ msgstr "התחלה מחדש"
+
+#~ msgctxt "@action:button"
+#~ msgid "Sign"
+#~ msgstr "חתימה"
+
 #~ msgid "Enter certificate password"
 #~ msgstr "מילוי סיסמת האישור"
 
@@ -6092,9 +6249,6 @@ msgstr "הסתרת מסך קבלת הפנים"
 
 #~ msgid "Modified: %1"
 #~ msgstr "שונה: %1"
-
-#~ msgid "Find..."
-#~ msgstr "חיפוש…"
 
 #~ msgid "Go To Page..."
 #~ msgstr "מעבר לעמוד…"
@@ -6149,10 +6303,6 @@ msgstr "הסתרת מסך קבלת הפנים"
 #~ msgctxt "Signature type"
 #~ msgid "Unknown"
 #~ msgstr "לא ידוע"
-
-#~ msgctxt "Signature type"
-#~ msgid "Unsigned signature"
-#~ msgstr "חתימה לא חתומה"
 
 #~ msgctxt "Suffix for the opacity level, eg '80%'"
 #~ msgid "%"

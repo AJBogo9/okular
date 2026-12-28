@@ -10,16 +10,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular_poppler\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
-"PO-Revision-Date: 2026-08-19 11:46+0200\n"
-"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"PO-Revision-Date: 2026-09-21 00:21+0200\n"
+"Last-Translator: Libor Filipek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -31,18 +31,18 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "lukas@kde.org,david@kolibac.cz"
 
-#: annots.cpp:587 formfields.cpp:535 generator_pdf.cpp:2183
-#: generator_pdf.cpp:2211
+#: annots.cpp:588 formfields.cpp:533 generator_pdf.cpp:2256
+#: generator_pdf.cpp:2284
 #, kde-format
 msgid "Failed writing temporary file"
 msgstr "Zápis dočasného souboru selhal"
 
-#: annots.cpp:603 formfields.cpp:557 generator_pdf.cpp:2234
+#: annots.cpp:604 formfields.cpp:555 generator_pdf.cpp:2307
 #, kde-format
 msgid "Failed removing file"
 msgstr "Odstranění souboru se nezdařilo"
 
-#: annots.cpp:607
+#: annots.cpp:608
 #, kde-format
 msgid "Failed renaming temporary file"
 msgstr "Přejmenování dočasného souboru selhalo"
@@ -78,7 +78,7 @@ msgid "Enhance thin lines:"
 msgstr "Zvýraznit tenké čáry:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EnhanceThinLines)
-#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1024
+#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1063
 #, kde-format
 msgid "No"
 msgstr "Ne"
@@ -102,19 +102,19 @@ msgid "Default scaling mode when printing:"
 msgstr "Výchozí režim škálování při tisku:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:100
+#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:129
 #, kde-format
 msgid "Fit to printable area"
 msgstr "Vyplnit tisknutelnou oblast"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:101
+#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:130
 #, kde-format
 msgid "Fit to full page"
 msgstr "Přizpůsobit plné stránce"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:102
+#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:131
 #, kde-format
 msgid "None; print original size"
 msgstr "Žádné. Vytisknout v původní velikosti."
@@ -193,28 +193,28 @@ msgstr "Dostupné certifikáty"
 msgid "&Load Signatures"
 msgstr "Načíst podp&isy"
 
-#: formfields.cpp:561 generator_pdf.cpp:2238
+#: formfields.cpp:559 generator_pdf.cpp:2311
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "Failed renaming temporary file: %1"
 msgstr "Přejmenování dočasného souboru selhalo: %1"
 
-#: generator_pdf.cpp:85
+#: generator_pdf.cpp:114
 #, kde-format
 msgid "PDF Options"
 msgstr "PDF možnosti"
 
-#: generator_pdf.cpp:87
+#: generator_pdf.cpp:116
 #, kde-format
 msgid "Print annotations"
 msgstr "Tisknout poznámky"
 
-#: generator_pdf.cpp:88
+#: generator_pdf.cpp:117
 #, kde-format
 msgid "Include annotations in the printed document"
 msgstr "Zahrnout poznámky do vytištěného dokumentu"
 
-#: generator_pdf.cpp:89
+#: generator_pdf.cpp:118
 #, kde-format
 msgid ""
 "Includes annotations in the printed document. You can disable this if you "
@@ -223,17 +223,17 @@ msgstr ""
 "Zahrne poznámky ve vytištěném dokumentu. Pokud si přejete vytisknout původní "
 "neanotovaný dokument, můžete tuto funkci vypnout."
 
-#: generator_pdf.cpp:91
+#: generator_pdf.cpp:120
 #, kde-format
 msgid "Force rasterization"
 msgstr "Vynutit rasterizaci"
 
-#: generator_pdf.cpp:92
+#: generator_pdf.cpp:121
 #, kde-format
 msgid "Rasterize into an image before printing"
 msgstr "Před tiskem rasterizovat do obrázku"
 
-#: generator_pdf.cpp:93
+#: generator_pdf.cpp:122
 #, kde-format
 msgid ""
 "Forces the rasterization of each page into an image before printing it. This "
@@ -244,53 +244,53 @@ msgstr ""
 "k o něco horším výsledkům, ale dá se to použít při tisku dokumentů, které se "
 "netisknou v pořádku."
 
-#: generator_pdf.cpp:103
+#: generator_pdf.cpp:132
 #, kde-format
 msgid "Scaling mode for the printed pages"
 msgstr "Režim škálování pro vytištěné stránky"
 
-#: generator_pdf.cpp:104
+#: generator_pdf.cpp:133
 #, kde-format
 msgid "Scale mode:"
 msgstr "Režim škálování:"
 
-#: generator_pdf.cpp:1022
+#: generator_pdf.cpp:1061
 #, kde-format
 msgctxt "PDF v. <version>"
 msgid "PDF v. %1.%2"
 msgstr "PDF v. %1.%2"
 
-#: generator_pdf.cpp:1022
+#: generator_pdf.cpp:1061
 #, kde-format
 msgid "Format"
 msgstr "Formát"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Encrypted"
 msgstr "Zašifrováno"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Unencrypted"
 msgstr "Nezašifrováno"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Security"
 msgstr "Bezpečnost"
 
-#: generator_pdf.cpp:1024
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Yes"
 msgstr "Ano"
 
-#: generator_pdf.cpp:1024
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Optimized"
 msgstr "Optimalizováno"
 
-#: generator_pdf.cpp:1488
+#: generator_pdf.cpp:1552
 #, kde-format
 msgid ""
 "Signed by: %1\n"
@@ -301,12 +301,12 @@ msgstr ""
 "\n"
 "Datum: %2"
 
-#: generator_pdf.cpp:1707
+#: generator_pdf.cpp:1775
 #, kde-format
 msgid "Using Poppler %1"
 msgstr "Používám Poppler %1"
 
-#: generator_pdf.cpp:1709
+#: generator_pdf.cpp:1777
 #, kde-format
 msgid ""
 "Using Poppler %1\n"
@@ -317,24 +317,24 @@ msgstr ""
 "\n"
 "Sestaveno s Poppler %2"
 
-#: generator_pdf.cpp:1744
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: generator_pdf.cpp:1744
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF Backend Configuration"
 msgstr "Nastavení podpůrné vrstvy PDF"
 
-#: generator_pdf.cpp:2258
+#: generator_pdf.cpp:2331
 #, kde-format
 msgid ""
 "Some errors were found in the document, Okular might not be able to show the "
 "content correctly"
 msgstr "V dokumentu byly nalezeny chyby. Okular jej nemusí zobrazit správně."
 
-#: pdfsettingswidget.cpp:116
+#: pdfsettingswidget.cpp:109
 #, kde-format
 msgctxt "@info Kind of a notice/warning"
 msgid ""
@@ -344,36 +344,36 @@ msgstr ""
 "Tyto podpisy fungují pouze mezi moderními verzemi Okularu s aktivovanou "
 "podpůrnou vrstvou založeným na GnuPG."
 
-#: pdfsettingswidget.cpp:117
+#: pdfsettingswidget.cpp:110
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Enable PGP Signatures"
 msgstr "Povolit podpisy PGP"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgctxt "Name of the person to whom the cerficate was issued"
 msgid "Issued to"
 msgstr "Vydáno pro"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgid "E-mail"
 msgstr "E-mail"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgctxt "Certificate expiration date"
 msgid "Expiration date"
 msgstr "Datum konce platnosti"
 
-#: pdfsettingswidget.cpp:152
+#: pdfsettingswidget.cpp:142
 #, kde-format
 msgctxt "@button"
 msgid "List certificates"
 msgstr "Seznam certifikátů"
 
-#: pdfsettingswidget.cpp:174
+#: pdfsettingswidget.cpp:164
 #, kde-format
 msgid ""
 "You are using a Poppler library built without NSS support.\n"
@@ -382,25 +382,24 @@ msgstr ""
 "Používáte knihovnu Poppler sestavenou bez podpory NSS.\n"
 "Přidání digitálních podpisů z tohoto důvodu není možné"
 
-#: pdfsettingswidget.cpp:198
+#: pdfsettingswidget.cpp:188
 #, kde-format
 msgctxt "certificate end validity"
 msgid "forever"
 msgstr "navždy"
 
-#: pdfsettingswidget.cpp:222
+#: pdfsettingswidget.cpp:212
 #, kde-format
 msgid "Restart needed"
 msgstr "Vyžadován restart"
 
-#: pdfsettingswidget.cpp:222
+#: pdfsettingswidget.cpp:212
 #, kde-format
 msgid "You need to restart Okular after changing the NSS directory settings"
 msgstr "Pro změnu nastavení adresáře NSS potřebujete restartovat Okular"
 
-#: pdfsignatureutils.cpp:236
-#, fuzzy, kde-format
-#| msgid "Enter password to open: %1"
+#: pdfsignatureutils.cpp:268 pdfsignatureutils.cpp:308
+#, kde-format
 msgctxt ""
 "%1 is the thing to open (hardware or software token, certificate DB,...)"
 msgid "Enter password to open: %1"

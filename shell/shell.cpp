@@ -28,7 +28,7 @@
 #include <KRecentFilesAction>
 #include <KSharedConfig>
 #include <KStandardAction>
-#if !defined(Q_OS_WIN) && !defined(Q_OS_OSX) && !defined(Q_OS_HAIKU)
+#if !defined(Q_OS_WIN) && !defined(Q_OS_MACOS) && !defined(Q_OS_HAIKU)
 #include <KStartupInfo>
 #include <KWindowInfo>
 #endif
@@ -445,7 +445,7 @@ bool Shell::canOpenDocs(int numDocs, int desktop)
         return false;
     }
 
-#if !defined(Q_OS_WIN) && !defined(Q_OS_OSX) && !defined(Q_OS_HAIKU)
+#if !defined(Q_OS_WIN) && !defined(Q_OS_MACOS) && !defined(Q_OS_HAIKU)
     const KWindowInfo winfo(window()->effectiveWinId(), NET::WMDesktop);
     if (winfo.desktop() != desktop) {
         return false;
@@ -486,6 +486,7 @@ void Shell::openUrl(const QUrl &url, const QString &serializedOptions)
         if (!isstdin) {
             if (openOk) {
                 m_recent->addUrl(url);
+                saveRecents();
             } else {
                 m_recent->removeUrl(url);
                 closeTab(activeTab);
@@ -554,6 +555,7 @@ void Shell::writeSettings()
 void Shell::saveRecents()
 {
     m_recent->saveEntries(KSharedConfig::openConfig()->group(RecentFilesGroupKey()));
+    KSharedConfig::openConfig()->sync();
 }
 
 void Shell::setupActions()
@@ -739,7 +741,7 @@ void Shell::fileOpen()
 
 void Shell::tryRaise(const QString &startupId)
 {
-#if !defined(Q_OS_WIN) && !defined(Q_OS_OSX) && !defined(Q_OS_HAIKU)
+#if !defined(Q_OS_WIN) && !defined(Q_OS_MACOS) && !defined(Q_OS_HAIKU)
     if (KWindowSystem::isPlatformWayland()) {
         KWindowSystem::setCurrentXdgActivationToken(startupId);
     } else if (KWindowSystem::isPlatformX11()) {
@@ -967,6 +969,7 @@ void Shell::openNewTab(const QUrl &url, const QString &serializedOptions)
         if (tabIndex >= 0) {
             setActiveTab(tabIndex);
             m_recent->addUrl(url);
+            saveRecents();
             return;
         }
     }
@@ -995,6 +998,7 @@ void Shell::openNewTab(const QUrl &url, const QString &serializedOptions)
 
     if (part->openUrl(url)) {
         m_recent->addUrl(url);
+        saveRecents();
     } else {
         setActiveTab(previousActiveTab);
         closeTab(m_tabs.size() - 1);
@@ -1203,6 +1207,5 @@ void Shell::readRecentFilesSettings()
     m_recent->loadEntries(KSharedConfig::openConfig()->group(RecentFilesGroupKey()));
 }
 
+#include "moc_shell.cpp"
 #include "shell.moc"
-
-/* kate: replace-tabs on; indent-width 4; */

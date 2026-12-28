@@ -792,11 +792,6 @@ Okular::TilesManager *PixmapRequestPrivate::tilesManager() const
     return mPage->d->tilesManager(mObserver);
 }
 
-PixmapRequestPrivate *PixmapRequestPrivate::get(const PixmapRequest *req)
-{
-    return req->d;
-}
-
 void PixmapRequestPrivate::swap()
 {
     std::swap(mWidth, mHeight);
@@ -893,6 +888,9 @@ ExportFormat ExportFormat::standardFormat(StandardExportFormat type)
     case HTML:
         return ExportFormat(QIcon::fromTheme(QStringLiteral("text-html")), i18nc("This is the document format", "HTML"), db.mimeTypeForName(QStringLiteral("text/html")));
         break;
+    case Image:
+        return ExportFormat(QIcon::fromTheme(QStringLiteral("image-x-generic")), i18n("&Image"), db.mimeTypeForName(QStringLiteral("image/*")));
+        break;
     }
     return ExportFormat();
 }
@@ -927,4 +925,4 @@ QDebug operator<<(QDebug str, const Okular::PixmapRequest &req)
     return str;
 }
 
-/* kate: replace-tabs on; indent-width 4; */
+#include "moc_generator.cpp"

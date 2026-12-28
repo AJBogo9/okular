@@ -23,6 +23,7 @@
 #include "core/document.h"
 #include "core/observer.h"
 #include "core/view.h"
+#include "okularpart_export.h"
 #include "pageviewutils.h"
 #include <QAbstractScrollArea>
 #include <QList>
@@ -57,7 +58,7 @@ class QNativeGestureEvent;
  * @short display of course :-)
  * ...
  */
-class PageView : public QAbstractScrollArea, public Okular::DocumentObserver, public Okular::View
+class OKULARPART_EXPORT PageView : public QAbstractScrollArea, public Okular::DocumentObserver, public Okular::View
 {
     Q_OBJECT
 
@@ -158,9 +159,7 @@ public Q_SLOTS:
     void slotFormChanged(int pageNumber);
 
     void externalKeyPressEvent(QKeyEvent *e);
-#if HAVE_NEW_SIGNATURE_API
     PageView::FinishSigningResult finishSigning();
-#endif
 
 Q_SIGNALS:
     void rightClick(const Okular::Page *, const QPoint);
@@ -231,6 +230,9 @@ private:
     void updateZoomActionsEnabledStatus();
     // update view mode (single, facing...)
     void updateViewMode(const int nr);
+    bool previewViewportForLink(const Okular::Action *link, Okular::DocumentViewport *viewport) const;
+    void updateLinkPreview(const Okular::ObjectRect *linkObject, const QPoint eventPos);
+    void hideLinkPreview();
     void textSelectionClear();
     // updates cursor
     void updateCursor(const QPoint p);
@@ -298,8 +300,6 @@ private Q_SLOTS:
     void slotDragScroll();
     // show the welcome message
     void slotShowWelcome();
-    // activated by left click timer
-    void slotShowSizeAllCursor();
 
     void slotHandleWebShortcutAction();
     void slotConfigureWebShortcuts();
@@ -349,5 +349,3 @@ private Q_SLOTS:
 };
 
 #endif
-
-/* kate: replace-tabs on; indent-width 4; */

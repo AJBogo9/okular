@@ -1,15 +1,15 @@
 cmake_minimum_required(VERSION 3.22)
 
 # KDE Application Version, managed by release script
-set (RELEASE_SERVICE_VERSION_MAJOR "26")
-set (RELEASE_SERVICE_VERSION_MINOR "11")
+set (RELEASE_SERVICE_VERSION_MAJOR "27")
+set (RELEASE_SERVICE_VERSION_MINOR "03")
 set (RELEASE_SERVICE_VERSION_MICRO "70")
 set (RELEASE_SERVICE_VERSION "${RELEASE_SERVICE_VERSION_MAJOR}.${RELEASE_SERVICE_VERSION_MINOR}.${RELEASE_SERVICE_VERSION_MICRO}")
 
 project(okular VERSION ${RELEASE_SERVICE_VERSION})
 
-set(QT_REQUIRED_VERSION "6.6.0") # Remember to update the QT_DEPRECATED_WARNINGS_SINCE below
-set(KF_REQUIRED_VERSION "5.240.0") # Remember to update the KF_DEPRECATED_WARNINGS_SINCE below
+set(QT_REQUIRED_VERSION "6.8.0") # Remember to update the QT_DEPRECATED_WARNINGS_SINCE below
+set(KF_REQUIRED_VERSION "6.13.0") # Remember to update the KF_DEPRECATED_WARNINGS_SINCE below
 
 set(OKULAR_UI "" CACHE STRING "Which Okular user interface to build. Possible values: desktop, mobile, both. Default: desktop (except on Android, where it is 'mobile')")
 
@@ -109,6 +109,7 @@ find_package(KF6 ${KF_REQUIRED_VERSION} REQUIRED COMPONENTS
     Config
     ConfigWidgets
     CoreAddons
+    Crash
     I18n
     KIO
     ThreadWeaver
@@ -154,7 +155,7 @@ if (BUILD_DESKTOP)
         set(HAVE_DBUS 1)
     endif()
 
-    find_package(KF6 ${KF_REQUIRED_VERSION} REQUIRED COMPONENTS Parts ColorScheme Crash IconThemes TextWidgets WidgetsAddons)
+    find_package(KF6 ${KF_REQUIRED_VERSION} REQUIRED COMPONENTS Parts ColorScheme IconThemes TextWidgets WidgetsAddons)
 
     find_package(KF6Purpose)
     set_okular_optional_package_properties(KF6Purpose PROPERTIES
@@ -177,9 +178,9 @@ if (BUILD_DESKTOP)
 endif()
 
 if (BUILD_MOBILE)
-    find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED COMPONENTS Qml Quick)
-    find_package(KF6Kirigami2)
-    set_package_properties(KF6Kirigami2 PROPERTIES
+    find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED COMPONENTS Qml Quick QuickControls2)
+    find_package(KF6Kirigami)
+    set_package_properties(KF6Kirigami PROPERTIES
         DESCRIPTION "A QtQuick based components set"
         PURPOSE "Required at runtime by the mobile app"
         TYPE RUNTIME
@@ -204,20 +205,22 @@ if(NOT WIN32 AND NOT ANDROID AND NOT APPLE AND NOT HAIKU)
 else()
     set(HAVE_X11 FALSE)
 endif()
-find_package(Phonon4Qt6 CONFIG)
-set_okular_optional_package_properties(Phonon4Qt6 PROPERTIES
-    PURPOSE "Required for documents with audio or video elements")
-if (Phonon4Qt6_FOUND)
-    set(HAVE_PHONON 1)
+
+find_package(Qt6MultimediaWidgets ${QT_REQUIRED_VERSION} CONFIG)
+set_okular_optional_package_properties(Qt6::MultimediaWidgets PROPERTIES
+    PURPOSE "Required for documents with audio or video elements.")
+
+if (TARGET Qt6::MultimediaWidgets)
+    set(HAVE_MULTIMEDIA 1)
 else()
-    set(HAVE_PHONON 0)
+    set(HAVE_MULTIMEDIA 0)
 endif()
 
 set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} ${CMAKE_SOURCE_DIR}/cmake/modules)
 
 find_package(ZLIB REQUIRED)
 
-find_package(Poppler "24.08.0" COMPONENTS Qt6)
+find_package(Poppler "25.03.0" COMPONENTS Qt6)
 set_okular_optional_package_properties(Poppler PROPERTIES
         PURPOSE "Support for PDF files in okular.")
 
@@ -271,22 +274,10 @@ set_okular_optional_package_properties(Discount PROPERTIES
         PURPOSE "Support for Markdown documents in Okular.")
 
 add_definitions(-DTRANSLATION_DOMAIN="okular")
-add_definitions(-DQT_DEPRECATED_WARNINGS_SINCE=0x060600)
-add_definitions(-DKF_DEPRECATED_WARNINGS_SINCE=0x05F000)
+add_definitions(-DQT_DEPRECATED_WARNINGS_SINCE=0x060800)
+add_definitions(-DKF_DEPRECATED_WARNINGS_SINCE=0x060D00)
 
-if (Poppler_VERSION VERSION_LESS 24.10.0)
-    add_definitions(-DHAVE_NEW_SIGNATURE_API=0)
-else()
-    add_definitions(-DHAVE_NEW_SIGNATURE_API=1)
-endif()
-
-if (Poppler_VERSION VERSION_LESS 24.12.0)
-    add_definitions(-DHAVE_AUTOMATIC_SIGNATURE_FONT_SIZE=0)
-else()
-    add_definitions(-DHAVE_AUTOMATIC_SIGNATURE_FONT_SIZE=1)
-endif()
-
-include_directories(${CMAKE_CURRENT_SOURCE_DIR} ${PHONON_INCLUDES} core/synctex ${CMAKE_BINARY_DIR}/core)
+include_directories(${CMAKE_CURRENT_SOURCE_DIR} core/synctex ${CMAKE_BINARY_DIR}/core)
 
 option(BUILD_COVERAGE "Build the project with gcov support" OFF)
 
@@ -455,8 +446,8 @@ PUBLIC  # these are included from the installed headers
     Qt6::PrintSupport
     Qt6::Widgets
 )
-if (Phonon4Qt6_FOUND)
-    target_link_libraries(okularcore PRIVATE Phonon::phonon4qt6)
+if (TARGET Qt6::MultimediaWidgets)
+    target_link_libraries(okularcore PRIVATE Qt6::MultimediaWidgets)
 endif()
 
 
@@ -482,7 +473,7 @@ if (TARGET Qt6::Qml)
     target_link_libraries(okularcore PRIVATE Qt6::Qml)
 endif()
 
-set_target_properties(okularcore PROPERTIES VERSION 4.0.0 SOVERSION 4 OUTPUT_NAME Okular6Core EXPORT_NAME Core)
+set_target_properties(okularcore PROPERTIES VERSION 5.0.0 SOVERSION 5 OUTPUT_NAME Okular6Core EXPORT_NAME Core)
 
 install(TARGETS okularcore EXPORT Okular6Targets ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
 
@@ -529,6 +520,7 @@ if(BUILD_DESKTOP)
     part/colormodemenu.cpp
     part/cursorwraphelper.cpp
     part/drawingtoolactions.cpp
+    part/exportimagedialog.cpp
     part/fileprinterpreview.cpp
     part/findbar.cpp
     part/formwidgets.cpp
@@ -553,7 +545,6 @@ if(BUILD_DESKTOP)
     part/searchwidget.cpp
     part/sidebar.cpp
     part/side_reviews.cpp
-    part/snapshottaker.cpp
     part/thumbnaillist.cpp
     part/toc.cpp
     part/toggleactionmenu.cpp
@@ -597,8 +588,8 @@ target_link_libraries(okularpart okularcore
 if (TARGET Qt6::DBus)
     target_link_libraries(okularpart Qt6::DBus)
 endif()
-if (Phonon4Qt6_FOUND)
-   target_link_libraries(okularpart Phonon::phonon4qt6)
+if (TARGET Qt6::MultimediaWidgets)
+    target_link_libraries(okularpart Qt6::MultimediaWidgets)
 endif()
 
 if(KF6Wallet_FOUND)

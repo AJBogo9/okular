@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpdf\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
 "PO-Revision-Date: 2026-05-10 15:19+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -133,112 +133,112 @@ msgstr "ஃபாபியோ டியுர்சோ"
 msgid "Annotation improvements"
 msgstr "குறிப்புகளில் முன்னேற்றங்கள்"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Go to page %1"
 msgstr "%1-வது பக்கத்துக்கு செல்"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Open external file"
 msgstr "வெளிக் கோப்பைத் திற"
 
-#: core/action.cpp:197
+#: core/action.cpp:184
 #, kde-format
 msgid "Execute '%1'…"
 msgstr "'%1' தனை இயக்கு…"
 
-#: core/action.cpp:294
+#: core/action.cpp:281
 #, kde-format
 msgid "First Page"
 msgstr "முதல் பக்கம்"
 
-#: core/action.cpp:296 part/presentationwidget.cpp:184
+#: core/action.cpp:283 part/presentationwidget.cpp:184
 #, kde-format
 msgid "Previous Page"
 msgstr "முந்தைய பக்கம்"
 
-#: core/action.cpp:298 part/presentationwidget.cpp:201
+#: core/action.cpp:285 part/presentationwidget.cpp:201
 #, kde-format
 msgid "Next Page"
 msgstr "அடுத்த பக்கம்"
 
-#: core/action.cpp:300
+#: core/action.cpp:287
 #, kde-format
 msgid "Last Page"
 msgstr "கடைசி பக்கம்"
 
-#: core/action.cpp:302
+#: core/action.cpp:289
 #, kde-format
 msgid "Back"
 msgstr "பின்னே"
 
-#: core/action.cpp:304
+#: core/action.cpp:291
 #, kde-format
 msgid "Forward"
 msgstr "முன்னே"
 
-#: core/action.cpp:306
+#: core/action.cpp:293
 #, kde-format
 msgid "Quit"
 msgstr "வெளியேறு"
 
-#: core/action.cpp:308
+#: core/action.cpp:295
 #, kde-format
 msgid "Start Presentation"
 msgstr "வில்லைக்காட்சியைத் துவக்கு"
 
-#: core/action.cpp:310
+#: core/action.cpp:297
 #, kde-format
 msgid "End Presentation"
 msgstr "வில்லைக்காட்சியை நிறுத்து"
 
-#: core/action.cpp:312
+#: core/action.cpp:299
 #, kde-format
 msgid "Find…"
 msgstr "தேடு…"
 
-#: core/action.cpp:314
+#: core/action.cpp:301
 #, kde-format
 msgid "Go To Page…"
 msgstr "பக்கத்துக்கு செல்…"
 
-#: core/action.cpp:365
+#: core/action.cpp:352
 #, kde-format
 msgid "Play sound…"
 msgstr "ஒலியை இயக்கு…"
 
-#: core/action.cpp:433 core/action.cpp:549
+#: core/action.cpp:420 core/action.cpp:536
 #, kde-format
 msgid "JavaScript Script"
 msgstr "JavaScript சிறுநிரல்"
 
-#: core/action.cpp:483
+#: core/action.cpp:470
 #, kde-format
 msgid "Play movie…"
 msgstr "நிகழ்படத்தை இயக்கு…"
 
-#: core/action.cpp:554
+#: core/action.cpp:541
 #, kde-format
 msgid "Play movie"
 msgstr "ஒளிக்காட்சியை இயக்கு"
 
-#: core/action.cpp:556
+#: core/action.cpp:543
 #, kde-format
 msgid "Stop movie"
 msgstr "ஒளிக்காட்சியை நிறுத்து"
 
-#: core/action.cpp:558
+#: core/action.cpp:545
 #, kde-format
 msgid "Pause movie"
 msgstr "ஒளிக்காட்சியை இடைநிறுத்து"
 
-#: core/action.cpp:560
+#: core/action.cpp:547
 #, kde-format
 msgid "Resume movie"
 msgstr "ஒளிக்காட்சியைத் தொடர்"
 
-#: core/audioplayer.cpp:315
+#: core/audioplayer.cpp:366
 #, kde-format
 msgid "This Okular is built without audio support"
 msgstr "இந்த ஆக்குலர், ஒலி ஆதரவு இல்லாமல் தொகுக்கப்பட்டுள்ளது"
@@ -257,65 +257,65 @@ msgstr ""
 "<qt><b>%1</b> (%2).<br /> என்ற மைம்வகைக்கு ஒன்றுக்கு மேற்பட்ட பின்நிலைகள் "
 "கண்டுபிடிக்கப்பட்டன<br /><br />எதைப் பயன்படுத்த வேண்டுமென்று தேர்ந்தெடுங்கள்:</qt>"
 
-#: core/document.cpp:199
+#: core/document.cpp:200
 #, kde-format
 msgctxt "@info %1 is a page size"
 msgid "Most pages are %1."
 msgstr "பெரும்பாலான பக்கங்கள் %1 -ஆக உள்ளன."
 
-#: core/document.cpp:220
+#: core/document.cpp:221
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Portrait %1"
 msgstr "செங்குத்தான %1"
 
-#: core/document.cpp:222
+#: core/document.cpp:223
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Landscape %1"
 msgstr "கிடைமட்டமான %1"
 
-#: core/document.cpp:245
+#: core/document.cpp:246
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 in (%3)"
 msgstr "%1 x %2 அங்குலம் (%3)"
 
-#: core/document.cpp:247
+#: core/document.cpp:248
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 mm (%3)"
 msgstr "%1 x %2 மி.மீ. (%3)"
 
-#: core/document.cpp:1672
+#: core/document.cpp:1702
 #, kde-format
 msgid "Continuing search from beginning"
 msgstr "ஆரம்பத்திலிருந்து தேடல் தொடர்கிறது"
 
-#: core/document.cpp:1675
+#: core/document.cpp:1705
 #, kde-format
 msgid "Continuing search from bottom"
 msgstr "கடைசியிலிருந்து தேடல் தொடர்கிறது"
 
-#: core/document.cpp:2396
+#: core/document.cpp:2424
 #, kde-format
 msgid ""
 "Can not find a plugin which is able to handle the document being passed."
 msgstr "கொடுத்த ஆவணத்தைக் கையாளக் கூடிய செருகுநிரலைக் கண்டுபிடிக்க முடியவில்லை."
 
-#: core/document.cpp:2817
+#: core/document.cpp:2845
 #, kde-format
 msgctxt "Unsupported action"
 msgid "Signing not implemented for this document type"
 msgstr "இவ்வகையான ஆவணங்களுக்கு கையொப்பமிடுவதை ஆக்குலர் ஆதரிக்காது"
 
-#: core/document.cpp:3531
+#: core/document.cpp:3574
 #, kde-format
 msgctxt "remove a collection of annotations from the page"
 msgid "remove annotations"
 msgstr "குறிப்புகளை நீக்கு"
 
-#: core/document.cpp:4123 core/document.cpp:4129
+#: core/document.cpp:4160 core/document.cpp:4166
 #, kde-format
 msgid ""
 "The document is trying to execute an external application and, for your "
@@ -324,52 +324,52 @@ msgstr ""
 "இந்த ஆவணம் ஒரு வெளி செயலியை இயக்க முயற்சிக்கிறது. உங்கள் பாதுகாப்புக்காக ஆக்குலர் இதை "
 "அனுமதிக்காது."
 
-#: core/document.cpp:4139
+#: core/document.cpp:4176
 #, kde-format
 msgid "No application found for opening file of mimetype %1."
 msgstr "மைம்வகை %1 கொண்ட கோப்பை திறப்பதற்கு எந்த செயலியும் கண்டுபிடிக்கப்படவில்லை."
 
-#: core/document.cpp:4799
+#: core/document.cpp:4802
 #, kde-format
 msgid "Could not open a temporary file"
 msgstr "தற்காலிக கோப்பைத் திறக்க முடியவில்லை"
 
-#: core/document.cpp:4801
+#: core/document.cpp:4804
 #, kde-format
 msgid "Print conversion failed"
 msgstr "அச்சிடுவதற்காக மாற்றுதல் தோல்வியடைந்தது"
 
-#: core/document.cpp:4803
+#: core/document.cpp:4806
 #, kde-format
 msgid "Printing process crashed"
 msgstr "அச்சிடும் பணி முறிவடைந்தது"
 
-#: core/document.cpp:4805
+#: core/document.cpp:4808
 #, kde-format
 msgid "Printing process could not start"
 msgstr "அச்சிடும் பணியைத் துவக்க முடியவில்லை"
 
-#: core/document.cpp:4807
+#: core/document.cpp:4810
 #, kde-format
 msgid "Printing to file failed"
 msgstr "கோப்புக்கு அச்சிடுதல் தோல்வியடைந்தது"
 
-#: core/document.cpp:4809
+#: core/document.cpp:4812
 #, kde-format
 msgid "Printer was in invalid state"
 msgstr "அச்சுப்பொறி செல்லுபடியாகாத நிலையில் இருந்தது"
 
-#: core/document.cpp:4811
+#: core/document.cpp:4814
 #, kde-format
 msgid "Unable to find file to print"
 msgstr "அச்சிட வேண்டிய கோப்பைக் கண்டுபிடிக்க முடியவில்லை"
 
-#: core/document.cpp:4813
+#: core/document.cpp:4816
 #, kde-format
 msgid "There was no file to print"
 msgstr "அச்சிட எந்தக் கோப்பும் இல்லை"
 
-#: core/document.cpp:4815
+#: core/document.cpp:4818
 #, kde-format
 msgid ""
 "Could not find a suitable binary for printing. Make sure CUPS lpr binary is "
@@ -378,92 +378,92 @@ msgstr ""
 "அச்சிட பயன்படும் நிரலைக் கண்டுபிடிக்க முடியவில்லை. CUPS lpr நிரல் உள்ளதா என்று "
 "சரிபாருங்கள்"
 
-#: core/document.cpp:4817
+#: core/document.cpp:4820
 #, kde-format
 msgid "The page print size is invalid"
 msgstr "அச்சிட வேண்டிய பக்க அளவு செல்லுபடியாகாதது"
 
-#: core/document.cpp:5473 part/part.cpp:1141
+#: core/document.cpp:5459 part/part.cpp:1140
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "'%1'-ஐ திறக்க முடியவில்லை. அப்படி ஒரு கோப்பு இல்லை"
 
-#: core/document.cpp:5982
+#: core/document.cpp:5968
 #, kde-format
 msgid "Title"
 msgstr "தலைப்பு"
 
-#: core/document.cpp:5985
+#: core/document.cpp:5971
 #, kde-format
 msgid "Subject"
 msgstr "பொருள்"
 
-#: core/document.cpp:5988
+#: core/document.cpp:5974
 #, kde-format
 msgid "Description"
 msgstr "விவரணம்"
 
-#: core/document.cpp:5991
+#: core/document.cpp:5977
 #, kde-format
 msgid "Author"
 msgstr "இயற்றியவர்"
 
-#: core/document.cpp:5994
+#: core/document.cpp:5980
 #, kde-format
 msgid "Creator"
 msgstr "உருவாக்கியது"
 
-#: core/document.cpp:5997
+#: core/document.cpp:5983
 #, kde-format
 msgid "Producer"
 msgstr "தயாரித்தது"
 
-#: core/document.cpp:6000
+#: core/document.cpp:5986
 #, kde-format
 msgid "Copyright"
 msgstr "பதிப்புரிமை"
 
-#: core/document.cpp:6003
+#: core/document.cpp:5989 part/exportimagedialog.cpp:61
 #, kde-format
 msgid "Pages"
 msgstr "பக்கங்கள்"
 
-#: core/document.cpp:6006
+#: core/document.cpp:5992
 #, kde-format
 msgid "Created"
 msgstr "உருவாக்கப்பட்டது"
 
-#: core/document.cpp:6009
+#: core/document.cpp:5995
 #, kde-format
 msgid "Modified"
 msgstr "மாற்றப்பட்டது"
 
-#: core/document.cpp:6012
+#: core/document.cpp:5998
 #, kde-format
 msgid "MIME Type"
 msgstr "மைம் வகை"
 
-#: core/document.cpp:6015
+#: core/document.cpp:6001
 #, kde-format
 msgid "Category"
 msgstr "வகை"
 
-#: core/document.cpp:6018
+#: core/document.cpp:6004
 #, kde-format
 msgid "Keywords"
 msgstr "முதன்மைச்சொற்கள்"
 
-#: core/document.cpp:6021
+#: core/document.cpp:6007
 #, kde-format
 msgid "File Path"
 msgstr "கோப்பிற்கான பாதை"
 
-#: core/document.cpp:6024
+#: core/document.cpp:6010
 #, kde-format
 msgid "File Size"
 msgstr "கோப்பின் அளவு"
 
-#: core/document.cpp:6027
+#: core/document.cpp:6013
 #, kde-format
 msgid "Page Size"
 msgstr "பக்கங்களின் அளவு"
@@ -534,27 +534,32 @@ msgctxt "Edit the state of a group of form buttons"
 msgid "edit form button states"
 msgstr "படிவ பட்டன் நிலைகளைத் திருத்து"
 
-#: core/generator.cpp:790
+#: core/generator.cpp:785
 #, kde-format
 msgid "Plain &Text…"
 msgstr "சாதாரண உரை…"
 
-#: core/generator.cpp:793
+#: core/generator.cpp:788
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: core/generator.cpp:797
+#: core/generator.cpp:792
 #, kde-format
 msgctxt "This is the document format"
 msgid "OpenDocument Text"
 msgstr "OpenDocument Text"
 
-#: core/generator.cpp:800
+#: core/generator.cpp:795
 #, kde-format
 msgctxt "This is the document format"
 msgid "HTML"
 msgstr "HTML"
+
+#: core/generator.cpp:798
+#, kde-format
+msgid "&Image"
+msgstr ""
 
 #: core/printoptionswidget.cpp:19
 #, kde-format
@@ -576,17 +581,17 @@ msgstr "முழுப் பக்கத்துக்கு பொருத�
 msgid "Scale mode:"
 msgstr "அளவுமாற்ற முறை:"
 
-#: core/script/js_app.cpp:206
+#: core/script/js_app.cpp:203
 #, kde-format
 msgid "Do not show this message again"
 msgstr "இந்த செய்தியை மறுபடியும் காட்டாதே"
 
-#: core/signatureutils.cpp:19 part/signaturepropertiesdialog.cpp:34
+#: core/signatureutils.cpp:21 part/signaturepropertiesdialog.cpp:34
 #, kde-format
 msgid "Not Available"
 msgstr "கிட்டவில்லை"
 
-#: core/signatureutils.cpp:508
+#: core/signatureutils.cpp:522
 #, kde-format
 msgctxt "signing error"
 msgid ""
@@ -594,7 +599,7 @@ msgid ""
 "been removed or the signature store changed"
 msgstr ""
 
-#: core/signatureutils.cpp:511
+#: core/signatureutils.cpp:525
 #, kde-format
 msgctxt "%1 is a error code"
 msgid ""
@@ -604,24 +609,24 @@ msgstr ""
 "உள்ளக கையொப்ப சிக்கல். இதைத் தூண்டும் முறையை விவரிக்கும் பிழையறிக்கையை சமர்பிக்கவும். "
 "சிக்கல் எண்: %1"
 
-#: core/signatureutils.cpp:513
+#: core/signatureutils.cpp:527
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid "Could not sign the document: <filename>%1</filename>"
 msgstr "இக்கோப்பிற்கு கையொப்பமிட முடியவில்லை: <filename>%1</filename>"
 
-#: core/signatureutils.cpp:515
+#: core/signatureutils.cpp:529
 #, kde-format
 msgid "Signing cancelled by user"
 msgstr "கையொப்பமிடுவதை பயனர் ரத்து செய்தார்"
 
-#: core/signatureutils.cpp:517
+#: core/signatureutils.cpp:531
 #, fuzzy, kde-format
 #| msgid "Could not sign. Wrong passphrase"
 msgid "Signing failed: Wrong passphrase"
 msgstr "கையொப்பமிட முடியவில்லை. தவறான கடவுச்சொல்"
 
-#: core/signatureutils.cpp:519
+#: core/signatureutils.cpp:533
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid ""
@@ -631,7 +636,15 @@ msgstr ""
 "<filename>%1</filename> என்ற இடத்தில் கையொப்பமிட்ட ஆவணத்தை சேமிக்க முடியவில்லை. "
 "அவ்வடைவில் எழுதும் அனுமதி உள்ளதா என சரிபார்க்கவும்."
 
-#: core/signatureutils.cpp:521
+#: core/signatureutils.cpp:535
+#, kde-format
+msgctxt ""
+"Unlikely error; user can choose a signature/key-combo and everything "
+"possible should be valid combinations"
+msgid "Unsupported signature type for current certificate"
+msgstr ""
+
+#: core/signatureutils.cpp:537
 #, kde-format
 msgid "Unknown signing error"
 msgstr "கையொப்பமிடுவதில் தெரியாத சிக்கல்"
@@ -715,19 +728,19 @@ msgid "Value"
 msgstr "மதிப்பு"
 
 #: gui/guiutils.cpp:39 part/editannottooldialog.cpp:88
-#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1484
+#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1343
 #, kde-format
 msgid "Pop-up Note"
 msgstr "தெரித்தெழும் குறிப்பு"
 
 #: gui/guiutils.cpp:43 part/editannottooldialog.cpp:96
-#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1500
+#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1359
 #, kde-format
 msgid "Typewriter"
 msgstr "தட்டச்சுப்பொறி"
 
 #: gui/guiutils.cpp:46 part/editannottooldialog.cpp:89
-#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1482
+#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1341
 #, kde-format
 msgid "Inline Note"
 msgstr "ஒருங்கிணைந்த குறிப்பு"
@@ -749,7 +762,7 @@ msgid "Straight Line with Comment"
 msgstr "விளக்கவுரையுடன் கூடிய நேர் கோடு"
 
 #: gui/guiutils.cpp:59 part/editannottooldialog.cpp:91
-#: part/pageviewannotator.cpp:1494
+#: part/pageviewannotator.cpp:1353
 #, kde-format
 msgid "Straight Line"
 msgstr "நேர் கோடு"
@@ -760,7 +773,7 @@ msgid "Polygon with Comment"
 msgstr "விளக்கவுரையுடன் கூடிய பலகோணம்"
 
 #: gui/guiutils.cpp:63 part/editannottooldialog.cpp:92
-#: part/pageviewannotator.cpp:1486
+#: part/pageviewannotator.cpp:1345
 #, kde-format
 msgid "Polygon"
 msgstr "பலகோணம்"
@@ -771,7 +784,7 @@ msgid "Rectangle with Comment"
 msgstr "விளக்கவுரையுடன் கூடிய செவ்வகம்"
 
 #: gui/guiutils.cpp:71 part/annotationwidgets.cpp:700
-#: part/pageviewannotator.cpp:1488
+#: part/pageviewannotator.cpp:1347
 #, kde-format
 msgid "Rectangle"
 msgstr "செவ்வகம்"
@@ -782,7 +795,7 @@ msgid "Ellipse with Comment"
 msgstr "விளக்கவுரையுடன் கூடிய நீள்வட்டம்"
 
 #: gui/guiutils.cpp:74 part/annotationwidgets.cpp:701
-#: part/pageviewannotator.cpp:1476
+#: part/pageviewannotator.cpp:1335
 #, kde-format
 msgid "Ellipse"
 msgstr "நீள்வட்டம்"
@@ -803,7 +816,7 @@ msgid "Squiggle with Comment"
 msgstr "குறிப்புடன் கூடிய சுருள் கொடு"
 
 #: gui/guiutils.cpp:87 part/annotationwidgets.cpp:654
-#: part/pageviewannotator.cpp:1490
+#: part/pageviewannotator.cpp:1349
 #, kde-format
 msgid "Squiggle"
 msgstr "சுருள் கொடு"
@@ -814,7 +827,7 @@ msgid "Underline with Comment"
 msgstr "குறிப்புடன் கூடிய அடிக்கோடு"
 
 #: gui/guiutils.cpp:91 part/annotationwidgets.cpp:655
-#: part/pageviewannotator.cpp:1498
+#: part/pageviewannotator.cpp:1357
 #, kde-format
 msgid "Underline"
 msgstr "அடிக்கோடு"
@@ -835,7 +848,7 @@ msgid "Stamp with Comment"
 msgstr "குறிப்புடன் கூடிய முத்திரை"
 
 #: gui/guiutils.cpp:102 part/editannottooldialog.cpp:95
-#: part/pageviewannotator.cpp:1492
+#: part/pageviewannotator.cpp:1351
 #, kde-format
 msgid "Stamp"
 msgstr "முத்திரை"
@@ -846,7 +859,7 @@ msgid "Freehand Line with Comment"
 msgstr "குறிப்புடன் கூடிய கைமுறைக் கோடு"
 
 #: gui/guiutils.cpp:106 part/editannottooldialog.cpp:90
-#: part/pageviewannotator.cpp:1480
+#: part/pageviewannotator.cpp:1339
 #, kde-format
 msgid "Freehand Line"
 msgstr "கைமுறைக் கோடு"
@@ -901,7 +914,7 @@ msgctxt "Unknown author"
 msgid "Unknown"
 msgstr "தெரியாதவர்"
 
-#: gui/guiutils.cpp:189 part/presentationwidget.cpp:376
+#: gui/guiutils.cpp:189 part/presentationwidget.cpp:410
 #, kde-format
 msgid "Author: %1"
 msgstr "இயற்றியவர்: %1"
@@ -1663,12 +1676,12 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "பக்கம் %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3207
+#: part/annotationmodel.cpp:324 part/part.cpp:3219
 #, kde-format
 msgid "Page %1"
 msgstr "பக்கம் %1"
 
-#: part/annotationpopup.cpp:127
+#: part/annotationpopup.cpp:128
 #, kde-format
 msgctxt "Menu title"
 msgid "Annotation"
@@ -1676,68 +1689,78 @@ msgid_plural "%1 Annotations"
 msgstr[0] "குறிப்பு"
 msgstr[1] "%1 குறிப்புகள்"
 
-#: part/annotationpopup.cpp:129 part/annotationpopup.cpp:199
+#: part/annotationpopup.cpp:130 part/annotationpopup.cpp:200
 #, kde-format
 msgid "&Open Pop-up Note"
 msgstr "தெரித்தெழும் குறிப்பைத் &திற"
 
-#: part/annotationpopup.cpp:137 part/annotationpopup.cpp:206
-#: part/bookmarklist.cpp:263 part/part.cpp:2288 part/part.cpp:3213
+#: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
+#: part/bookmarklist.cpp:263 part/part.cpp:2300 part/part.cpp:3225
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "நினைவுக்குறியை நீக்கு"
 
-#: part/annotationpopup.cpp:141 part/annotationpopup.cpp:209 part/part.cpp:3215
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3227
 #, kde-format
 msgid "Add Bookmark"
 msgstr "நினைவுக்குறியை சேர்"
 
-#: part/annotationpopup.cpp:146 part/annotationpopup.cpp:213
+#: part/annotationpopup.cpp:147 part/annotationpopup.cpp:214
 #, fuzzy, kde-format
 #| msgid "Copy"
 msgctxt "@action"
 msgid "Copy"
 msgstr "நகலெடு"
 
-#: part/annotationpopup.cpp:150 part/annotationpopup.cpp:217
+#: part/annotationpopup.cpp:151 part/annotationpopup.cpp:218
 #, kde-format
 msgid "Paste"
 msgstr "ஒட்டு"
 
-#: part/annotationpopup.cpp:155 part/annotationpopup.cpp:222
+#: part/annotationpopup.cpp:156 part/annotationpopup.cpp:223
 #, kde-format
 msgid "Copy Text to Clipboard"
 msgstr "பிடிப்புப்பலகைக்கு உரையை நகல் எடு"
 
-#: part/annotationpopup.cpp:159 part/annotationpopup.cpp:226
-#: part/pageview.cpp:2588 part/pageview.cpp:2940 part/pageview.cpp:2942
-#: part/pageview.cpp:3102 part/pageview.cpp:3163 part/pageview.cpp:3165
+#: part/annotationpopup.cpp:160 part/annotationpopup.cpp:227
+#: part/pageview.cpp:2798 part/pageview.cpp:3150 part/pageview.cpp:3152
+#: part/pageview.cpp:3312 part/pageview.cpp:3373 part/pageview.cpp:3375
 #, kde-format
 msgid "Copy forbidden by DRM"
 msgstr "DRM-ஆல் நகலெடுத்தல் தடைசெய்யப்பட்டது"
 
-#: part/annotationpopup.cpp:164 part/annotationpopup.cpp:231
+#: part/annotationpopup.cpp:165 part/annotationpopup.cpp:232
 #, kde-format
 msgid "&Delete"
 msgstr "&நீக்கு"
 
-#: part/annotationpopup.cpp:178 part/annotationpopup.cpp:235 part/part.cpp:750
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:746
 #: part/propertiesdialog.cpp:54
 #, kde-format
 msgid "&Properties"
 msgstr "&பண்புகள்"
 
-#: part/annotationpopup.cpp:185 part/annotationpopup.cpp:241
+#: part/annotationpopup.cpp:186 part/annotationpopup.cpp:242
 #, kde-format
 msgctxt "%1 is the name of the file to open"
 msgid "&Open '%1'…"
 msgstr "'%1' தனை திற…"
 
-#: part/annotationpopup.cpp:189 part/annotationpopup.cpp:245
+#: part/annotationpopup.cpp:190 part/annotationpopup.cpp:246
 #, kde-format
 msgctxt "%1 is the name of the file to save"
 msgid "&Save '%1'…"
 msgstr "'%1' தனை சேமி…"
+
+#: part/annotationpopup.cpp:256 part/pageview.cpp:4852
+#, kde-format
+msgid "Play this Sound"
+msgstr "இந்த ஒலியை இயக்கு"
+
+#: part/annotationpopup.cpp:259 part/pageview.cpp:4854
+#, kde-format
+msgid "Stop Sound"
+msgstr "ஒலியை நிறுத்து"
 
 #: part/annotationpropertiesdialog.cpp:54
 #, kde-format
@@ -2135,11 +2158,12 @@ msgid "Shape fill:"
 msgstr "வடிவத்தை நிரப்பு:"
 
 #: part/annotationwidgets.cpp:651 part/annotationwidgets.cpp:685
+#: part/exportimagedialog.cpp:40
 #, kde-format
 msgid "Type:"
 msgstr "வகை:"
 
-#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1496
+#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1355
 #, kde-format
 msgid "Strike out"
 msgstr "குறுக்குக்கோடு"
@@ -2309,12 +2333,12 @@ msgstr "அனைத்து ஆவணங்களுக்கும் கா�
 msgid "Search…"
 msgstr "தேடு…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3195
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3207
 #, kde-format
 msgid "Expand All"
 msgstr "அனைத்தையும் விரி"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3196
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3208
 #, kde-format
 msgid "Collapse All"
 msgstr "அனைத்தையும் சுருக்கு"
@@ -2324,8 +2348,8 @@ msgstr "அனைத்தையும் சுருக்கு"
 msgid "Go to This Bookmark"
 msgstr "இந்த புத்தகக்குறிக்கு செல்"
 
-#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:692
-#: part/part.cpp:2483
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:688
+#: part/part.cpp:2495
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "நினைவுக்குறியின் பெயரை மாற்று"
@@ -2698,31 +2722,31 @@ msgctxt "&label:listbox Config dialog, accessibility page"
 msgid "Text-to-speech voice:"
 msgstr "உரையைப் பேச்சாக்குவதற்கான குரல்:"
 
-#: part/dlgannotations.cpp:25
+#: part/dlgannotations.cpp:26
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Full Annotation Toolbar"
 msgstr "முழுதான குறிப்பு கருவிப்பட்டை"
 
-#: part/dlgannotations.cpp:26
+#: part/dlgannotations.cpp:27
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Quick Annotation Toolbar"
 msgstr "விரை குறிப்பு கருவிப்பட்டை"
 
-#: part/dlgannotations.cpp:28
+#: part/dlgannotations.cpp:29
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "Annotation toolbar:"
 msgstr "குறிப்பு கருவிப்பட்டை:"
 
-#: part/dlgannotations.cpp:34
+#: part/dlgannotations.cpp:35
 #, kde-format
 msgctxt "@label:textbox Config dialog, annotations page"
 msgid "Author:"
 msgstr "இயற்றியவர்:"
 
-#: part/dlgannotations.cpp:38
+#: part/dlgannotations.cpp:39
 #, kde-format
 msgctxt "@info Config dialog, annotations page"
 msgid ""
@@ -2733,7 +2757,13 @@ msgstr ""
 "<b>குறிப்பு:</b> இங்குள்ள விவரங்கள் குறிப்புகளுக்கு மட்டும் பயன்படுத்தப்படும். நீங்கள் "
 "ஆவணங்களில் குறிப்புகள் இட்டால், இந்த விவரங்கள் ஆவணத்தில் சேமிக்கப்படும்."
 
-#: part/dlgannotations.cpp:48
+#: part/dlgannotations.cpp:46
+#, kde-format
+msgctxt "@option:check Config dialog, annotations page"
+msgid "Prefill new annotations with the selected text."
+msgstr ""
+
+#: part/dlgannotations.cpp:56
 #, kde-format
 msgctxt ""
 "@label Config dialog, annotations page, heading line for Quick Annotations "
@@ -2833,115 +2863,115 @@ msgctxt "@label:textbox Config dialog, editor page"
 msgid "Command:"
 msgstr "கட்டளை:"
 
-#: part/dlggeneral.cpp:35
+#: part/dlggeneral.cpp:91
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Use smooth scrolling"
 msgstr "சீரான உருளலை பயன்படுத்து"
 
-#: part/dlggeneral.cpp:37
+#: part/dlggeneral.cpp:93
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Appearance:"
 msgstr "தோற்றம்:"
 
-#: part/dlggeneral.cpp:41
+#: part/dlggeneral.cpp:97
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show scrollbars"
 msgstr "உருள் பட்டைகளைக் காட்டு"
 
-#: part/dlggeneral.cpp:48
+#: part/dlggeneral.cpp:104
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Link the thumbnails with the page"
 msgstr "சிறுபடங்களைப் பக்கத்துடன் இணை"
 
-#: part/dlggeneral.cpp:55
+#: part/dlggeneral.cpp:111
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show hints and info messages"
 msgstr "குறிப்புகள் மற்றும் தகவல் செய்திகளைக் காட்டு"
 
-#: part/dlggeneral.cpp:61
+#: part/dlggeneral.cpp:117
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Notify about embedded files, forms, or signatures"
 msgstr "உட்பொதிந்த கோப்புகள், படிவங்கள், அல்லது கையொப்பங்களைப் பற்றி தெரிவி"
 
-#: part/dlggeneral.cpp:68
+#: part/dlggeneral.cpp:124
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Display document title in titlebar if available"
 msgstr "ஆவணத் தலைப்பு கிடைத்தால் தலைப்புப்பட்டையில் காட்டு"
 
-#: part/dlggeneral.cpp:74
+#: part/dlggeneral.cpp:130
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display file name only"
 msgstr "கோப்பின் பெயரை மட்டும் காட்டு"
 
-#: part/dlggeneral.cpp:75
+#: part/dlggeneral.cpp:131
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display full file path"
 msgstr "கோப்பின் முழு பாதையை காட்டு"
 
-#: part/dlggeneral.cpp:77
+#: part/dlggeneral.cpp:133
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "When not displaying document title:"
 msgstr "ஆவணத்தின் தலைப்பைக் காட்டாதபோது"
 
-#: part/dlggeneral.cpp:92
+#: part/dlggeneral.cpp:148
 #, kde-format
 msgctxt "@label:listbox Config dialog, general page"
 msgid "Use custom background color:"
 msgstr "வேறு பின்னணி நிறத்தைப் பயன்படுத்து:"
 
-#: part/dlggeneral.cpp:114
+#: part/dlggeneral.cpp:170
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Program features:"
 msgstr "செயலியின் அம்சங்கள்:"
 
-#: part/dlggeneral.cpp:121
+#: part/dlggeneral.cpp:177
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open new files in tabs"
 msgstr "புதியக் கோப்புகளைக் கீற்றுகளில் திற"
 
-#: part/dlggeneral.cpp:126
+#: part/dlggeneral.cpp:182
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Switch to existing tab if file is already open"
 msgstr "கோப்பு ஏற்கனவே திறக்கப்பட்டிருந்தால் அந்த கீற்றுக்கே தாவு"
 
-#: part/dlggeneral.cpp:139
+#: part/dlggeneral.cpp:195
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Obey DRM limitations"
 msgstr "DRM கட்டுப்பாடுகளைப் பின்பற்று"
 
-#: part/dlggeneral.cpp:148
+#: part/dlggeneral.cpp:204
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Reload document on file change"
 msgstr "கோப்பு மாறினால் ஆவணத்தை மீளேற்று"
 
-#: part/dlggeneral.cpp:155
+#: part/dlggeneral.cpp:211
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show backend selection dialog"
 msgstr "பின்நிலைத் தேர்வு சாளரத்தைக் காட்டு"
 
-#: part/dlggeneral.cpp:162
+#: part/dlggeneral.cpp:218
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Right to left reading direction"
 msgstr "வலதிலிருந்து இடதாக படிக்கும் முறை"
 
-#: part/dlggeneral.cpp:168
+#: part/dlggeneral.cpp:224
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid ""
@@ -2951,49 +2981,49 @@ msgstr ""
 "இயல்பாக தொடர்ச்சியான காட்சிமுறையில் ஓர் கோப்பைத் திறக்க வேண்டுமா என முடிவு செய்ய "
 "அக்கோப்பிலுள்ள விவரங்களைப் பயன்படுத்து"
 
-#: part/dlggeneral.cpp:178
+#: part/dlggeneral.cpp:236
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "For files without file information, open in continuous mode by default"
 msgstr "காட்சிமுறையைக் குறிப்பிடா கோப்புகளை இயல்பாக தொடர்ச்சியான பயன்முறையில் திற"
 
-#: part/dlggeneral.cpp:180
+#: part/dlggeneral.cpp:238
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open in continuous mode by default"
 msgstr "இயல்பாக தொடர்ச்சியான பயன்முறையில் திற"
 
-#: part/dlggeneral.cpp:188
+#: part/dlggeneral.cpp:246
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Continue from last viewed page"
 msgstr "கடைசியாகப் பார்த்த பக்கத்திலிருந்து தொடர்"
 
-#: part/dlggeneral.cpp:195
+#: part/dlggeneral.cpp:253
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "When using Browse Tool, wrap cursor at screen edges"
 msgstr "உலாவல் கருவி திரையின் ஓரத்தைத் தாண்டும்போது, மறு ஓரத்திற்கு கொண்டுசெல்"
 
-#: part/dlggeneral.cpp:203
+#: part/dlggeneral.cpp:261
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Items in recent history:"
 msgstr "சமீப வரலாற்றிலுள்ள உருப்படிகள்:"
 
-#: part/dlggeneral.cpp:218
+#: part/dlggeneral.cpp:276
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Overview columns:"
 msgstr "மேலோட்ட நெடுவரிசைகள்:"
 
-#: part/dlggeneral.cpp:225
+#: part/dlggeneral.cpp:283
 #, kde-format
 msgctxt "@item:spinbox Config dialog, general page, page overlap factor"
 msgid "%v%"
 msgstr "%v%"
 
-#: part/dlggeneral.cpp:226
+#: part/dlggeneral.cpp:284
 #, kde-format
 msgctxt "@info:tooltip Config dialog, general page"
 msgid ""
@@ -3003,49 +3033,61 @@ msgstr ""
 "Page Up/Down விசைகளை அழுத்துப் பிறகு தற்போதைய காட்சிப் பகுதியில் எவ்வளவு இன்னும் "
 "காணப்படும் என்பதைத் தீர்மானிக்கும்."
 
-#: part/dlggeneral.cpp:228
+#: part/dlggeneral.cpp:286
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Page Up/Down overlap:"
 msgstr "பக்கம் மேலே/கீழே நகரும்போது மேற்படிதல்:"
 
-#: part/dlggeneral.cpp:233
+#: part/dlggeneral.cpp:293
+#, kde-format
+msgctxt "@info:tooltip Config dialog, general page"
+msgid "Defines the vertical spacing between pages in continuous mode."
+msgstr ""
+
+#: part/dlggeneral.cpp:295
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Vertical page spacing:"
+msgstr ""
+
+#: part/dlggeneral.cpp:300
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, custom zoom factor"
 msgid "%v%"
 msgstr "%v%"
 
-#: part/dlggeneral.cpp:237
+#: part/dlggeneral.cpp:304
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "100%"
 msgstr "100%"
 
-#: part/dlggeneral.cpp:238
+#: part/dlggeneral.cpp:305
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Width"
 msgstr "அகலம் படி"
 
-#: part/dlggeneral.cpp:239
+#: part/dlggeneral.cpp:306
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Page"
 msgstr "பக்க அளவுபடி"
 
-#: part/dlggeneral.cpp:240
+#: part/dlggeneral.cpp:307
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Auto Fit"
 msgstr "தானியக்கம்"
 
-#: part/dlggeneral.cpp:241
+#: part/dlggeneral.cpp:308
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Custom"
 msgstr "தனிப்பயன்"
 
-#: part/dlggeneral.cpp:242
+#: part/dlggeneral.cpp:309
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid ""
@@ -3055,7 +3097,7 @@ msgstr ""
 "இதற்கு முன்பு திறக்கப்படாத கோப்புகளுக்கான உருப்பெருக்க அளவை இது நிர்ணயிக்கும். இதற்கு "
 "முன்பு திறந்துள்ள கோப்புகளுக்கு முந்தைய உருப்பெருக்கம் இடப்படும்."
 
-#: part/dlggeneral.cpp:246
+#: part/dlggeneral.cpp:313
 #, kde-format
 msgctxt "label:listbox Config dialog, general page, default zoom"
 msgid "Default zoom:"
@@ -3572,6 +3614,94 @@ msgctxt "@action:inmenu"
 msgid "&Open…"
 msgstr "திற…"
 
+#: part/exportimagedialog.cpp:41
+#, fuzzy, kde-format
+#| msgid "PGP"
+msgid "PNG"
+msgstr "PGP"
+
+#: part/exportimagedialog.cpp:44
+#, kde-format
+msgid "Output path:"
+msgstr ""
+
+#: part/exportimagedialog.cpp:48
+#, fuzzy, kde-format
+#| msgid "Find..."
+msgid "..."
+msgstr "தேடு..."
+
+#: part/exportimagedialog.cpp:50
+#, kde-format
+msgid ""
+"The images would be exported in a subfolder in this path of the same name as "
+"the file"
+msgstr ""
+
+#: part/exportimagedialog.cpp:54
+#, fuzzy, kde-format
+#| msgid "E&xport As"
+msgid "Export range"
+msgstr "&இவ்வாறு ஏற்றுமதி செய்"
+
+#: part/exportimagedialog.cpp:57
+#, fuzzy, kde-format
+#| msgid "E&xport As"
+msgid "Export all"
+msgstr "&இவ்வாறு ஏற்றுமதி செய்"
+
+#: part/exportimagedialog.cpp:59
+#, fuzzy, kde-format
+#| msgid "Pages"
+msgid "Pages from"
+msgstr "பக்கங்கள்"
+
+#: part/exportimagedialog.cpp:60
+#, fuzzy, kde-format
+#| msgctxt "stop the movie playback"
+#| msgid "Stop"
+msgid "to"
+msgstr "நிறுத்து"
+
+#: part/exportimagedialog.cpp:111
+#, fuzzy, kde-format
+#| msgid "Export…"
+msgid "Export"
+msgstr "ஏற்றுமதி…"
+
+#: part/exportimagedialog.cpp:130
+#, fuzzy, kde-format
+#| msgid "Forget image"
+msgid "Export Image"
+msgstr "படத்தை மற"
+
+#: part/exportimagedialog.cpp:225
+#, fuzzy, kde-format
+#| msgid "Could not save file %1."
+msgid "Failed to save a file %1"
+msgstr "%1 என்ற கோப்பை சேமிக்க முடியவில்லை."
+
+#: part/exportimagedialog.cpp:225 part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed"
+msgstr ""
+
+#: part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed creating folder to save images to: %1"
+msgstr ""
+
+#: part/exportimagedialog.cpp:255
+#, fuzzy, kde-format
+#| msgid "Forget image"
+msgid "Exporting images"
+msgstr "படத்தை மற"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Cancel"
+msgstr ""
+
 #: part/fileprinterpreview.cpp:113
 #, kde-format
 msgid "Could not load print preview part"
@@ -3640,23 +3770,23 @@ msgstr "தற்போதைய பக்கத்திலிருந்த�
 msgid "Find as you type"
 msgstr "தட்டச்சிடும்போதே கண்டுபிடி"
 
-#: part/formwidgets.cpp:874
+#: part/formwidgets.cpp:872
 #, kde-format
 msgid "All Files (*)"
 msgstr "அனைத்து கோப்புகள் (*)"
 
-#: part/formwidgets.cpp:1284
+#: part/formwidgets.cpp:1282
 #, kde-format
 msgctxt "Digital signature"
 msgid "Signature placeholder (Click to Sign)"
 msgstr "கையொப்ப கொள்ளிடம் (கையொப்பமிட கிளிக் செய்யவும்)"
 
-#: part/formwidgets.cpp:1350 part/signaturepanel.cpp:97
+#: part/formwidgets.cpp:1348 part/signaturepanel.cpp:97
 #, kde-format
 msgid "&Sign…"
 msgstr "கையொப்பமிடு…"
 
-#: part/formwidgets.cpp:1354 part/signaturepropertiesdialog.cpp:43
+#: part/formwidgets.cpp:1352 part/signaturepropertiesdialog.cpp:43
 #, kde-format
 msgid "Signature Properties"
 msgstr "கையொப்பத்தின் பண்புகள்"
@@ -3678,7 +3808,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "சுருங்குறித் தொடர்"
 
-#: part/layers.cpp:33 part/part.cpp:2331
+#: part/layers.cpp:33 part/part.cpp:2343
 #, kde-format
 msgid "Layers"
 msgstr "அடுக்குகள்"
@@ -3689,304 +3819,304 @@ msgctxt "Layouted like: '5 [pages] of 10'"
 msgid "of"
 msgstr "/"
 
-#: part/pageview.cpp:533
+#: part/pageview.cpp:729
 #, kde-format
 msgid "Zoom"
 msgstr "உருப்பெருக்கம்"
 
-#: part/pageview.cpp:545
+#: part/pageview.cpp:741
 #, kde-format
 msgid "Zoom to 100%"
 msgstr "உருப்பெருக்கத்தை 100% ஆக்கு"
 
-#: part/pageview.cpp:556
+#: part/pageview.cpp:752
 #, kde-format
 msgid "Rotate &Right"
 msgstr "&வலதுபுறமாக திருப்பு"
 
-#: part/pageview.cpp:557
+#: part/pageview.cpp:753
 #, kde-format
 msgctxt "Rotate right"
 msgid "Right"
 msgstr "வலது"
 
-#: part/pageview.cpp:561
+#: part/pageview.cpp:757
 #, kde-format
 msgid "Rotate &Left"
 msgstr "&இடதுபுறமாக திருப்பு"
 
-#: part/pageview.cpp:562
+#: part/pageview.cpp:758
 #, kde-format
 msgctxt "Rotate left"
 msgid "Left"
 msgstr "இடது"
 
-#: part/pageview.cpp:566
+#: part/pageview.cpp:762
 #, kde-format
 msgid "Original Orientation"
 msgstr "இயல்பான நோக்குநிலை"
 
-#: part/pageview.cpp:572
+#: part/pageview.cpp:768
 #, kde-format
 msgid "&Trim View"
 msgstr "காட்சியை &வெட்டு"
 
-#: part/pageview.cpp:576
+#: part/pageview.cpp:772
 #, kde-format
 msgid "&Trim Margins"
 msgstr "விளிம்புகளை &வெட்டு"
 
-#: part/pageview.cpp:583
+#: part/pageview.cpp:779
 #, kde-format
 msgid "Trim To &Selection"
 msgstr "&தேர்ந்தெடுக்காதவற்றை வெட்டு"
 
-#: part/pageview.cpp:589
+#: part/pageview.cpp:785
 #, kde-format
 msgid "Fit &Width"
 msgstr "&அகலப் பொருத்தம்"
 
-#: part/pageview.cpp:593
+#: part/pageview.cpp:789
 #, kde-format
 msgid "Fit &Page"
 msgstr "&பக்கப் பொருத்தம்"
 
-#: part/pageview.cpp:597
+#: part/pageview.cpp:793
 #, kde-format
 msgid "&Auto Fit"
 msgstr "&தானியக்க பொருத்தம்"
 
-#: part/pageview.cpp:601
+#: part/pageview.cpp:797
 #, kde-format
 msgid "Fit Wi&ndow to Page"
 msgstr "&சாளரத்தை பக்கத்துக்கு பொருத்து"
 
-#: part/pageview.cpp:608
+#: part/pageview.cpp:804
 #, kde-format
 msgid "&View Mode"
 msgstr "&பார்வை முறை"
 
-#: part/pageview.cpp:620
+#: part/pageview.cpp:816
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Single Page"
 msgstr "&ஒரு பக்கம்"
 
-#: part/pageview.cpp:621
+#: part/pageview.cpp:817
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Facing Pages"
 msgstr "&எதிர் பக்கங்கள்"
 
-#: part/pageview.cpp:622
+#: part/pageview.cpp:818
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Facing Pages (&Center First Page)"
 msgstr "எதிர் பக்கங்கள் (&முதல் பக்கத்தை நடுப்படுத்து)"
 
-#: part/pageview.cpp:625
+#: part/pageview.cpp:821
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Overview"
 msgstr "&மேலோட்டம்"
 
-#: part/pageview.cpp:637
+#: part/pageview.cpp:833
 #, kde-format
 msgid "&Continuous"
 msgstr "&தொடர்ச்சியாக"
 
-#: part/pageview.cpp:644
+#: part/pageview.cpp:840
 #, kde-format
 msgctxt "@action page layout"
 msgid "Use Right to Left Reading Direction"
 msgstr "வலதிலிருந்து இடதாக படிக்குமாறு அமை"
 
-#: part/pageview.cpp:653
+#: part/pageview.cpp:849
 #, kde-format
 msgid "&Browse"
 msgstr "&உலாவு"
 
-#: part/pageview.cpp:661
+#: part/pageview.cpp:857
 #, kde-format
 msgid "&Zoom"
 msgstr "&உருப்பெருக்கம்"
 
-#: part/pageview.cpp:681
+#: part/pageview.cpp:877
 #, kde-format
 msgid "Area &Selection"
 msgstr "பரப்பளவைத் &தேர்ந்தெடுத்தல்"
 
-#: part/pageview.cpp:688
+#: part/pageview.cpp:884
 #, kde-format
 msgid "&Text Selection"
 msgstr "&உரையைத் தேர்ந்தெடுத்தல்"
 
-#: part/pageview.cpp:695
+#: part/pageview.cpp:891
 #, kde-format
 msgid "T&able Selection"
 msgstr "&அட்டவணையைத் தேர்ந்தெடுத்தல்"
 
-#: part/pageview.cpp:702
+#: part/pageview.cpp:898
 #, kde-format
 msgid "&Magnifier"
 msgstr "உ&ருப்பெருக்கி"
 
-#: part/pageview.cpp:711
+#: part/pageview.cpp:907
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tools"
 msgstr "தேர்ந்தெடுக்கும் கருவிகள்"
 
-#: part/pageview.cpp:737
+#: part/pageview.cpp:933
 #, kde-format
 msgid "Digitally &Sign…"
 msgstr "எண்மமுறையில் கையொப்பமிடு…"
 
-#: part/pageview.cpp:743
+#: part/pageview.cpp:939
 #, kde-format
 msgid "Speak Whole Document"
 msgstr "முழு ஆவணத்தைப் பேச்சாக்கு"
 
-#: part/pageview.cpp:748
+#: part/pageview.cpp:944
 #, kde-format
 msgid "Speak From Current Page"
 msgstr "தற்போதைய பக்கத்திலிருந்து பேச்சாக்கு"
 
-#: part/pageview.cpp:753
+#: part/pageview.cpp:949
 #, kde-format
 msgid "Speak Current Page"
 msgstr "தற்போதைய பக்கத்தைப் பேச்சாக்கு"
 
-#: part/pageview.cpp:758
+#: part/pageview.cpp:954
 #, kde-format
 msgid "Stop Speaking"
 msgstr "பேசுவதை நிறுத்து"
 
-#: part/pageview.cpp:763
+#: part/pageview.cpp:959
 #, kde-format
 msgid "Pause/Resume Speaking"
 msgstr "பேசுவதை இடைநிறுத்து/தொடர்"
 
-#: part/pageview.cpp:775
+#: part/pageview.cpp:971
 #, kde-format
 msgid "Scroll Up"
 msgstr "மேலே செல்"
 
-#: part/pageview.cpp:781
+#: part/pageview.cpp:977
 #, kde-format
 msgid "Scroll Down"
 msgstr "கீழே செல்"
 
-#: part/pageview.cpp:787
+#: part/pageview.cpp:983
 #, kde-format
 msgid "Scroll Page Up"
 msgstr "ஒரு பக்க அளவு மேலே செல்"
 
-#: part/pageview.cpp:793
+#: part/pageview.cpp:989
 #, kde-format
 msgid "Scroll Page Down"
 msgstr "ஒரு பக்க அளவு கீழே செல்"
 
-#: part/pageview.cpp:799
+#: part/pageview.cpp:995
 #, kde-format
 msgid "Show Forms"
 msgstr "படிவங்களைக் காட்டு"
 
-#: part/pageview.cpp:1311
+#: part/pageview.cpp:1512
 #, kde-format
 msgid " Loaded a one-page document."
 msgid_plural " Loaded a %1-page document."
 msgstr[0] " ஒரு பக்கத்தைக் கொண்ட ஆவணம் ஏற்றப்பட்டது."
 msgstr[1] " %1 பக்கங்களைக் கொண்ட ஆவணம் ஏற்றப்பட்டது."
 
-#: part/pageview.cpp:2582
+#: part/pageview.cpp:2792
 #, kde-format
 msgid "Copy Table Contents to Clipboard"
 msgstr "அட்டவணையின் உள்ளடக்கத்தைப் பிடிப்புப்பலகைக்கு நகலெடு"
 
-#: part/pageview.cpp:2932
+#: part/pageview.cpp:3142
 #, kde-format
 msgid "Text (1 character)"
 msgid_plural "Text (%1 characters)"
 msgstr[0] "உரை (1 எழுத்து)"
 msgstr[1] "உரை (%1 எழுத்துகள்)"
 
-#: part/pageview.cpp:2933 part/pageview.cpp:2955
+#: part/pageview.cpp:3143 part/pageview.cpp:3165
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "பிடிப்புப்பலகைக்கு நகல் எடு"
 
-#: part/pageview.cpp:2935 part/pageview.cpp:3154 part/part.cpp:843
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:841
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "உரையின் நகலெடு (வரிமுடிவுகள் இல்லாமல்)"
 
-#: part/pageview.cpp:2946 part/pageview.cpp:3158
+#: part/pageview.cpp:3156 part/pageview.cpp:3368
 #, kde-format
 msgid "Speak Text"
 msgstr "உரையைப் பேச்சாக்கு"
 
-#: part/pageview.cpp:2954
+#: part/pageview.cpp:3164
 #, kde-format
 msgid "Image (%1 × %2 pixels)"
 msgstr "படம் (%1 × %2 பிக்செல்கள்)"
 
-#: part/pageview.cpp:2956
+#: part/pageview.cpp:3166
 #, kde-format
 msgid "Save to File…"
 msgstr "கோப்புக்கு சேமி…"
 
-#: part/pageview.cpp:2976
+#: part/pageview.cpp:3186
 #, kde-format
 msgid "Image [%1 × %2] copied to clipboard."
 msgstr "படம் [%1 × %2] பிடிப்புப்பலகைக்கு நகலெடுக்கப்பட்டது."
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Save file"
 msgstr "கோப்பை சேமி"
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Images (*.png *.jpeg)"
 msgstr "படங்கள் (*.png *.jpeg)"
 
-#: part/pageview.cpp:2981
+#: part/pageview.cpp:3191
 #, kde-format
 msgid "File not saved."
 msgstr "கோப்பை சேமிக்கவில்லை."
 
-#: part/pageview.cpp:2992
+#: part/pageview.cpp:3202
 #, kde-format
 msgid "Image [%1 × %2] saved to %3 file."
 msgstr "படம் [%1 × %2] %3 என்ற கோப்புக்கு சேமிக்கப்பட்டது."
 
-#: part/pageview.cpp:3153
+#: part/pageview.cpp:3363
 #, kde-format
 msgid "Copy Text"
 msgstr "உரையை நகலெடு"
 
-#: part/pageview.cpp:3176
+#: part/pageview.cpp:3386
 #, kde-format
 msgid "Go to '%1'"
 msgstr "'%1' என்பதற்கு செல்"
 
-#: part/pageview.cpp:4207 part/part.cpp:3218
+#: part/pageview.cpp:4433 part/part.cpp:3230
 #, kde-format
 msgid "Fit Width"
 msgstr "அகலம் படி"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Fit Page"
 msgstr "பக்க அளவுபடி"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Auto Fit"
 msgstr "தானியக்கம்"
 
-#: part/pageview.cpp:4230
+#: part/pageview.cpp:4456
 #, kde-format
 msgctxt ""
 "Zoom percentage value %1 will be replaced by the actual zoom factor value, "
@@ -3995,69 +4125,59 @@ msgctxt ""
 msgid "%1%"
 msgstr "%1%"
 
-#: part/pageview.cpp:4513
+#: part/pageview.cpp:4809
 #, kde-format
 msgid "Search for '%1' with"
 msgstr "'%1' என்பதற்கு இதைக்கொண்டு தேடு"
 
-#: part/pageview.cpp:4527
+#: part/pageview.cpp:4823
 #, kde-format
 msgid "Configure Web Shortcuts…"
 msgstr "இணைய சுருக்குவழிகளை அமை…"
 
-#: part/pageview.cpp:4553
+#: part/pageview.cpp:4849
 #, kde-format
 msgid "Follow This Link"
 msgstr "இந்த இணைப்புக்கு செல்"
 
-#: part/pageview.cpp:4556
-#, kde-format
-msgid "Play this Sound"
-msgstr "இந்த ஒலியை இயக்கு"
-
-#: part/pageview.cpp:4558
-#, kde-format
-msgid "Stop Sound"
-msgstr "ஒலியை நிறுத்து"
-
-#: part/pageview.cpp:4564
+#: part/pageview.cpp:4860
 #, kde-format
 msgid "Copy Link Address"
 msgstr "இணைப்பின் முகவரியை நகலெடு"
 
-#: part/pageview.cpp:4621
+#: part/pageview.cpp:4917
 #, kde-format
 msgid "Search for '%1' in this document"
 msgstr "'%1' என்பதற்கு இந்த ஆவணத்தில் தேடு"
 
-#: part/pageview.cpp:5153
+#: part/pageview.cpp:5450
 #, kde-format
 msgid "Welcome"
 msgstr "நல்வரவு"
 
-#: part/pageview.cpp:5279
+#: part/pageview.cpp:5571
 #, kde-format
 msgid "Select zooming area. Right-click to zoom out."
 msgstr ""
 "பெரிதாக்க வேண்டிய பரப்பை தேர்ந்தெடுங்கள். உருப்பெருக்கத்தை ரத்து செய்ய வலது-க்ளிக் "
 "செய்யுங்கள்."
 
-#: part/pageview.cpp:5294
+#: part/pageview.cpp:5586
 #, kde-format
 msgid "Click to see the magnified view."
 msgstr "பெரிதாக்கப்பட்ட காட்சியைக் காண க்ளிக் செய்யுங்கள்."
 
-#: part/pageview.cpp:5311
+#: part/pageview.cpp:5603
 #, kde-format
 msgid "Draw a rectangle around the text/graphics to copy."
 msgstr "உரை/படங்களை நகலெடுக்க, அவற்றைச் சுற்றி ஒரு செவ்வகத்தை வரையுங்கள்."
 
-#: part/pageview.cpp:5327
+#: part/pageview.cpp:5619
 #, kde-format
 msgid "Select text"
 msgstr "உரையைத் தேர்ந்தெடு"
 
-#: part/pageview.cpp:5343
+#: part/pageview.cpp:5635
 #, kde-format
 msgid ""
 "Draw a rectangle around the table, then click near edges to divide up; press "
@@ -4066,7 +4186,7 @@ msgstr ""
 "அட்டவணையைச் சுற்றி ஒரு செவ்வகத்தை வரைந்து, அதை பிரிக்க ஓரங்களில் க்ளிக் செய்யுங்கள்; "
 "நிராகரிக்க Esc விசையை அழுத்துங்கள்."
 
-#: part/pageview.cpp:5358 part/pageview.cpp:5366
+#: part/pageview.cpp:5650 part/pageview.cpp:5658
 #, kde-format
 msgid ""
 "All your signing certificates are invalid. In case signing worked before, "
@@ -4075,17 +4195,17 @@ msgstr ""
 "உங்கள் கையொப்ப சான்றிதழ்கள் அனைத்தும் செல்லுபடியாகாதவை. இதற்கு முன்னர் நீங்கள் வெற்றிகரமாக "
 "கையொப்பமிட்டிருந்தால், உங்கள் சான்றிதழ்கள் காலாவதியாகியுள்ளனவா என பார்க்கவும்."
 
-#: part/pageview.cpp:5359
+#: part/pageview.cpp:5651
 #, kde-format
 msgid "No valid certificates"
 msgstr "செல்லுபடியாகும் சான்றிதழ்கள் இல்லை"
 
-#: part/pageview.cpp:5360 part/pageview.cpp:5375
+#: part/pageview.cpp:5652 part/pageview.cpp:5667
 #, kde-format
 msgid "Open Certificate Manager"
 msgstr "சான்றிதழ் மேலாளியைத் திற"
 
-#: part/pageview.cpp:5371
+#: part/pageview.cpp:5663
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>Launch Certificate Manager "
@@ -4096,12 +4216,12 @@ msgstr ""
 "சான்றிதழ் மேலாளியைத் திறக்கவும்.<br/>மேலும் விவரங்களுக்கு,கையேட்டின் <a href="
 "\"%1\">டிஜிட்டலாக கையொப்பமிடல்</a> என்ற பகுதியைப் பார்க்கவும்."
 
-#: part/pageview.cpp:5374 part/pageview.cpp:5386
+#: part/pageview.cpp:5666 part/pageview.cpp:5678
 #, kde-format
 msgid "No certificates found"
 msgstr "எந்த சான்றிதழும் கண்டுபிடிக்கப்படவில்லை"
 
-#: part/pageview.cpp:5384
+#: part/pageview.cpp:5676
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>For more information, "
@@ -4111,17 +4231,17 @@ msgstr ""
 "கையொப்ப சான்றிதழ்கள் எதுவும் இல்லை.<br/>மேலும் விவரங்களுக்கு,கையேட்டின் <a href="
 "\"%1\">டிஜிட்டலாக கையொப்பமிடல்</a> என்ற பகுதியை பாருங்கள்."
 
-#: part/pageview.cpp:5409
+#: part/pageview.cpp:5699
 #, kde-format
 msgid "You have unsaved changes. Please save the document before signing it."
 msgstr "சேமிக்கப்படாத மாற்றங்கள் உள்ளன. கையொப்பம் இடுவதற்கு முன் ஆவணத்தை சேமியுங்கள்."
 
-#: part/pageview.cpp:5432
+#: part/pageview.cpp:5722
 #, kde-format
 msgid "Draw a rectangle to insert the signature field"
 msgstr "கையொப்பப் புலத்தை நுழைக்க ஒரு செவ்வகத்தை வரையுங்கள்"
 
-#: part/pageview.cpp:5582
+#: part/pageview.cpp:5872
 #, kde-format
 msgid "Draw a rectangle around the page area you wish to keep visible"
 msgstr ""
@@ -4138,7 +4258,7 @@ msgstr "புதிய உரைக் குறிப்பு"
 msgid "Text of the new note:"
 msgstr "புதிய குறிப்பின் உரை:"
 
-#: part/pageviewannotator.cpp:409
+#: part/pageviewannotator.cpp:408
 #, kde-format
 msgid ""
 "Signed by: %1\n"
@@ -4149,129 +4269,105 @@ msgstr ""
 "\n"
 "தேதி: %2"
 
-#: part/pageviewannotator.cpp:486
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"A signature of this size may be too small to read. If you would like to "
-"create a potentially more readable signature, press <interface>Start over</"
-"interface> and draw a bigger rectangle."
-msgstr ""
-"இவ்வளவு சிறிய கையொப்பம் படிப்பதற்கு கடினமானதாக இருக்கலாம். இதைவிட பெரிய கையொப்பத்தை "
-"உருவாக்க  வேண்டுமெனில், <interface>மறுபடியும் தொடங்கு</interface> என்பதை அழுத்தி "
-"இதைவிட பெரிய செவ்வகத்தை வரையுங்கள்."
-
-#: part/pageviewannotator.cpp:488
-#, kde-format
-msgctxt "@action:button"
-msgid "Start Over"
-msgstr "மறுபடியும் தொடங்கு"
-
-#: part/pageviewannotator.cpp:489
-#, kde-format
-msgctxt "@action:button"
-msgid "Sign"
-msgstr "கையொப்பம் இடு"
-
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name"
 msgstr "இயற்றியவரின் பெயர்"
 
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name for the annotation:"
 msgstr "குறிப்பை இயற்றியவரின் பெயரை உள்ளிடுங்கள்:"
 
-#: part/pageviewannotator.cpp:1395
+#: part/pageviewannotator.cpp:1254
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw an ellipse (drag to select a zone)"
 msgstr "நீள்வட்டத்தை வரை (ஒரு பகுதியை தேர்வு செய்ய இழுக்கவும்)"
 
-#: part/pageviewannotator.cpp:1397
+#: part/pageviewannotator.cpp:1256
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Highlight text"
 msgstr "உரையை முன்னிலைப்படுத்து"
 
-#: part/pageviewannotator.cpp:1399
+#: part/pageviewannotator.cpp:1258
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a freehand line"
 msgstr "கைமுறைக் கோட்டை வரை"
 
-#: part/pageviewannotator.cpp:1401
+#: part/pageviewannotator.cpp:1260
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Inline Text Annotation (drag to select a zone)"
 msgstr "ஒருங்கிணைந்த உரைக் குறிப்பு (ஒரு பகுதியைத் தேர்வு செய்ய இழுக்கவும்)"
 
-#: part/pageviewannotator.cpp:1403
+#: part/pageviewannotator.cpp:1262
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a pop-up note"
 msgstr "தெரித்தெழும் குறிப்பை இடுங்கள்"
 
-#: part/pageviewannotator.cpp:1405
+#: part/pageviewannotator.cpp:1264
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a polygon (click on the first point to close it)"
 msgstr "பலகோணத்தை வரையுங்கள் (மூட முதல் புள்ளியில் க்ளிக் செய்யுங்கள்)"
 
-#: part/pageviewannotator.cpp:1407
+#: part/pageviewannotator.cpp:1266
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a rectangle"
 msgstr "செவ்வகத்தை வரை"
 
-#: part/pageviewannotator.cpp:1409
+#: part/pageviewannotator.cpp:1268
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Squiggle text"
 msgstr "சுருள் உரை"
 
-#: part/pageviewannotator.cpp:1411
+#: part/pageviewannotator.cpp:1270
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a stamp symbol"
 msgstr "ஒரு சின்னத்தை முத்திரையாக இடு"
 
-#: part/pageviewannotator.cpp:1413
+#: part/pageviewannotator.cpp:1272
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a straight line"
 msgstr "நேர் கோட்டை வரை"
 
-#: part/pageviewannotator.cpp:1415
+#: part/pageviewannotator.cpp:1274
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Strike out text"
 msgstr "உரையை குறுக்கடி"
 
-#: part/pageviewannotator.cpp:1417
+#: part/pageviewannotator.cpp:1276
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Underline text"
 msgstr "உரைக்கு அடிக்கோடிடு"
 
-#: part/pageviewannotator.cpp:1419
+#: part/pageviewannotator.cpp:1278
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Typewriter Annotation (drag to select a zone)"
 msgstr "தட்டச்சுப்பொறி குறிப்பு (ஒரு பகுதியைத் தேர்வு செய்ய இழுக்கவும்)"
 
-#: part/pageviewannotator.cpp:1478
+#: part/pageviewannotator.cpp:1337
 #, kde-format
 msgid "Highlighter"
 msgstr "எடுப்பாக்கி"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Add favorite annotation"
 msgstr "பிடித்த குறிப்பை சேர்த்தல்"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Custom annotation name:"
 msgstr "விரும்பும் குறிப்புப் பெயர்:"
@@ -4352,7 +4448,7 @@ msgid ""
 "printed. For important documents, please verify both."
 msgstr ""
 
-#: part/part.cpp:480
+#: part/part.cpp:479
 #, kde-format
 msgid ""
 "Signing in progress. You can adjust the position and size of the signature"
@@ -4360,206 +4456,206 @@ msgstr ""
 "கையொப்பமிடுவது செயலிலுள்ளது. கையொப்பத்தின் இருப்பிடத்தையும் அளவையும் நீங்கள் "
 "மாற்றியமைக்கலாம்."
 
-#: part/part.cpp:482
+#: part/part.cpp:481
 #, kde-format
 msgctxt "@action:button finish the signing process"
 msgid "Finish Signing"
 msgstr "கையொப்பமிடுவதை முடி"
 
-#: part/part.cpp:655
+#: part/part.cpp:651
 #, kde-format
 msgctxt "Previous page"
 msgid "Previous"
 msgstr "முந்தையது"
 
-#: part/part.cpp:656
+#: part/part.cpp:652
 #, kde-format
 msgid "Go back to the Previous Page"
 msgstr "முந்தைய பக்கத்துக்கு செல்"
 
-#: part/part.cpp:657
+#: part/part.cpp:653
 #, kde-format
 msgid "Moves to the previous page of the document"
 msgstr "ஆவணத்தின் முந்தைய பக்கத்திற்கு செல்லும்"
 
-#: part/part.cpp:664
+#: part/part.cpp:660
 #, kde-format
 msgctxt "Next page"
 msgid "Next"
 msgstr "அடுத்தது"
 
-#: part/part.cpp:665
+#: part/part.cpp:661
 #, kde-format
 msgid "Advance to the Next Page"
 msgstr "அடுத்தப் பக்கத்திற்கு செல்"
 
-#: part/part.cpp:666
+#: part/part.cpp:662
 #, kde-format
 msgid "Moves to the next page of the document"
 msgstr "ஆவணத்தின் அடுத்த பக்கத்திற்கு செல்லும்"
 
-#: part/part.cpp:674
+#: part/part.cpp:670
 #, kde-format
 msgid "Beginning of the document"
 msgstr "ஆவணத்தின் தொடக்கம்"
 
-#: part/part.cpp:675
+#: part/part.cpp:671
 #, kde-format
 msgid "Moves to the beginning of the document"
 msgstr "ஆவணத்தின் தொடக்கத்திற்கு செல்லும்"
 
-#: part/part.cpp:679
+#: part/part.cpp:675
 #, kde-format
 msgid "End of the document"
 msgstr "ஆவணத்தின் முடிவு"
 
-#: part/part.cpp:680
+#: part/part.cpp:676
 #, kde-format
 msgid "Moves to the end of the document"
 msgstr "ஆவணத்தின் முடிவிற்கு செல்லும்"
 
-#: part/part.cpp:694
+#: part/part.cpp:690
 #, kde-format
 msgid "Rename the current bookmark"
 msgstr "தற்போதைய நினைவுக்குறிக்கு மறுபெயரிடு"
 
-#: part/part.cpp:698
+#: part/part.cpp:694
 #, kde-format
 msgid "Previous Bookmark"
 msgstr "முந்தைய நினைவுக்குறி"
 
-#: part/part.cpp:700
+#: part/part.cpp:696
 #, kde-format
 msgid "Go to the previous bookmark"
 msgstr "முந்தைய நினைவுக்குறிக்கு செல்"
 
-#: part/part.cpp:704
+#: part/part.cpp:700
 #, kde-format
 msgid "Next Bookmark"
 msgstr "அடுத்த நினைவுக்குறி"
 
-#: part/part.cpp:706
+#: part/part.cpp:702
 #, kde-format
 msgid "Go to the next bookmark"
 msgstr "அடுத்த நினைவுக்குறிக்கு செல்"
 
-#: part/part.cpp:736
+#: part/part.cpp:732
 #, kde-format
 msgid "Configure Okular…"
 msgstr "ஆக்குலரை அமை…"
 
-#: part/part.cpp:739
+#: part/part.cpp:735
 #, kde-format
 msgid "Configure Viewer…"
 msgstr "காட்டியை அமை…"
 
-#: part/part.cpp:774
+#: part/part.cpp:771
 #, kde-format
 msgid "About Backend"
 msgstr "பின்நிலையைப் பற்றி"
 
-#: part/part.cpp:779
+#: part/part.cpp:776
 #, kde-format
 msgid "Reloa&d"
 msgstr "&மீளேற்று"
 
-#: part/part.cpp:781
+#: part/part.cpp:778
 #, kde-format
 msgid "Reload the current document from disk."
 msgstr "தற்போதைய ஆவணத்தை வட்டிலிருந்து மீளேற்று."
 
-#: part/part.cpp:787
+#: part/part.cpp:784
 #, kde-format
 msgid "Close &Find Bar"
 msgstr "&தேடல் பட்டையை மூடு"
 
-#: part/part.cpp:792
+#: part/part.cpp:789
 #, kde-format
 msgid "Page Number"
 msgstr "பக்க எண்"
 
-#: part/part.cpp:796
+#: part/part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Configure Color Modes…"
 msgstr "நிறப் பயன்முறைகளை அமை…"
 
-#: part/part.cpp:835 part/part.cpp:3223
+#: part/part.cpp:833 part/part.cpp:3235
 #, kde-format
 msgid "Paste Annotation"
 msgstr "குறிப்பை ஒட்டு"
 
-#: part/part.cpp:853
+#: part/part.cpp:851
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "இந்த பக்கத்தில் உள்ள அனைத்து சொற்களையும் தேர்ந்தெடு"
 
-#: part/part.cpp:866
+#: part/part.cpp:864
 #, kde-format
 msgid "Show S&idebar"
 msgstr "&ஓரப்பட்டையைக் காட்டு"
 
-#: part/part.cpp:875
+#: part/part.cpp:873
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "ப&க்கம் பட்டையைக் காட்டு"
 
-#: part/part.cpp:881
+#: part/part.cpp:879
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "கை&யொப்பங்கள் பலகையைக் காட்டு"
 
-#: part/part.cpp:892
+#: part/part.cpp:890
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&உட்பொதிந்த கோப்புகள்"
 
-#: part/part.cpp:898
+#: part/part.cpp:896
 #, kde-format
 msgid "E&xport As"
 msgstr "&இவ்வாறு ஏற்றுமதி செய்"
 
-#: part/part.cpp:910
+#: part/part.cpp:913
 #, kde-format
 msgid "S&hare"
 msgstr "பகி&ர்"
 
-#: part/part.cpp:919
+#: part/part.cpp:922
 #, kde-format
 msgid "P&resentation"
 msgstr "&வில்லைக்காட்சி"
 
-#: part/part.cpp:926
+#: part/part.cpp:929
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "கொ&ண்டுள்ள அடைவைத் திற"
 
-#: part/part.cpp:940
+#: part/part.cpp:943
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "PostScript-ஐ PDF-ஆக இறக்குமதி செய்…"
 
-#: part/part.cpp:944
+#: part/part.cpp:947
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr " "
 
-#: part/part.cpp:952
+#: part/part.cpp:955
 #, kde-format
 msgid "Erase Drawing"
 msgstr "வரைந்ததை அழி"
 
-#: part/part.cpp:957
+#: part/part.cpp:960
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "குறிப்புகளை அமை…"
 
-#: part/part.cpp:962
+#: part/part.cpp:965
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "வில்லைக்காட்சியை இயக்கு/இடைநிறுத்து"
 
-#: part/part.cpp:1118
+#: part/part.cpp:1117
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4569,27 +4665,27 @@ msgstr ""
 "திறந்துள்ள ஆவணத்தை திருத்தியுள்ளீர்கள், ஆனால் இவ்வகையான ஆவணத்தை சேமிக்க முடியாது.\n"
 "ஆக்குலரை மூடும்போது உங்கள் மாற்றங்களை இழப்பீர்கள்."
 
-#: part/part.cpp:1119
+#: part/part.cpp:1118
 #, kde-format
 msgid "Document can't be saved"
 msgstr "ஆவணத்தை சேமிக்க முடியாது"
 
-#: part/part.cpp:1148
+#: part/part.cpp:1147
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "'%1' (%2) என்பதை திறக்க முடியவில்லை"
 
-#: part/part.cpp:1201
+#: part/part.cpp:1200
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "%1 என்பதை ஏற்றுதல் கைவிடப்பட்டது"
 
-#: part/part.cpp:1217
+#: part/part.cpp:1216
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "%1 என்பதை திறக்க முடியவில்லை. காரணம்: %2"
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4598,46 +4694,46 @@ msgstr ""
 "\"ps2pdf\" என்ற நிரல் கண்டுபிடிக்கப்படாததால், ஆக்குலரால் அதைக் கொண்டு PS கோப்புகளை "
 "இறக்குமதி செய்ய முடியாது."
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "ps2pdf கண்டுபிடிக்கப்படவில்லை"
 
-#: part/part.cpp:1316
+#: part/part.cpp:1315
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "PostScript கோப்புகள் (%1)"
 
-#: part/part.cpp:1332
+#: part/part.cpp:1330
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "PS கோப்பு PDF-ஆக இறக்குமதி செய்யப்படுகிறது (இதற்கு நேரம் ஆகலாம்)…"
 
-#: part/part.cpp:1464
+#: part/part.cpp:1462
 #, fuzzy, kde-format
 #| msgid "Please enter the password to read the document:"
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "ஆவணத்தை படிக்க கடவுச்சொல்லை உள்ளிடுங்கள்:"
 
-#: part/part.cpp:1466
+#: part/part.cpp:1464
 #, fuzzy, kde-format
 #| msgid "Incorrect password. Try again:"
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "தவறான கடவுச்சொல். மறுபடியும் முயற்சியுங்கள்:"
 
-#: part/part.cpp:1477
+#: part/part.cpp:1475
 #, kde-format
 msgid "Document Password"
 msgstr "ஆவணத்திற்கான கடவுச்சொல்"
 
-#: part/part.cpp:1600
+#: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr "இந்த ஆவணத்தில் தற்போது <b>ஆதரிக்கப்படாத</b> XFA படிவங்கள் உள்ளன."
 
-#: part/part.cpp:1607
+#: part/part.cpp:1605
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
@@ -4646,7 +4742,7 @@ msgstr ""
 "இந்த ஆவணத்தில் படிவங்கள் உள்ளன. அவற்றைப் பயன்படுத்த பட்டனை அழுத்துங்கள், அல்லது பார்வை -> "
 "படிவங்களைக் காட்டு என்பதை பயன்படுத்துங்கள்."
 
-#: part/part.cpp:1624
+#: part/part.cpp:1622
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4655,7 +4751,7 @@ msgstr ""
 "இந்த ஆவணத்தை மாற்றக்கூடிய அனைத்து அம்சங்களும் முடக்கபட்டுள்ளன. இந்த ஆவணத்தை திருத்த, "
 "தயவுசெய்து ஒரு நகலை சேமித்து அதைத் திறவுங்கள்."
 
-#: part/part.cpp:1743
+#: part/part.cpp:1754
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4664,27 +4760,27 @@ msgstr ""
 "இந்த ஆவணம் முழுத்திரையில் காண்பிக்குமாறு கோருகிறது.\n"
 "சாதாரண பயன்முறையை விட்டு வில்லைக்காட்சி பயன்முறையில் நுழைய வேண்டுமா?"
 
-#: part/part.cpp:1745
+#: part/part.cpp:1756
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "பார்வை பயன்முறையை மாற்ற கோரிக்கை"
 
-#: part/part.cpp:1746
+#: part/part.cpp:1757
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "வில்லைக்காட்சி பயன்முறையில் நுழை"
 
-#: part/part.cpp:1747
+#: part/part.cpp:1758
 #, kde-format
 msgid "Deny Request"
 msgstr "கோரிக்கையை மறு"
 
-#: part/part.cpp:1837
+#: part/part.cpp:1848
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "%1 என்பதை திறக்க முடியவில்லை. %2"
 
-#: part/part.cpp:1867
+#: part/part.cpp:1878
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4697,22 +4793,22 @@ msgstr ""
 "வேறொரு நிரல் மாற்றியுள்ளது. மீளேற்றினால், சேமிக்கப்படா மாற்றங்களை இழப்பீர். <nl/><nl/"
 ">கோப்பை மீளேற்றுவதை தொடர வேண்டுமா?"
 
-#: part/part.cpp:1871 part/part.cpp:1881
+#: part/part.cpp:1882 part/part.cpp:1892
 #, kde-format
 msgid "File Changed"
 msgstr "கோப்பு மாறிவிட்டது"
 
-#: part/part.cpp:1872
+#: part/part.cpp:1883
 #, kde-format
 msgid "Continue Reloading"
 msgstr "மீளெற்றுவதைத் தொடர்"
 
-#: part/part.cpp:1873
+#: part/part.cpp:1884
 #, kde-format
 msgid "Abort Reloading"
 msgstr "மீளேற்றுவதைக் கைவிடு"
 
-#: part/part.cpp:1877
+#: part/part.cpp:1888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4725,29 +4821,29 @@ msgstr ""
 "வேறொரு நிரல் மாற்றியுள்ளது. மூடினால், சேமிக்கப்படா மாற்றங்களை இழப்பீர். <nl/><nl/>கோப்பை "
 "மூடுவதை தொடர வேண்டுமா?"
 
-#: part/part.cpp:1882
+#: part/part.cpp:1893
 #, kde-format
 msgid "Continue Closing"
 msgstr "மூடுவதைத் தொடர்"
 
-#: part/part.cpp:1883
+#: part/part.cpp:1894
 #, kde-format
 msgid "Abort Closing"
 msgstr "மூடுவதைக் கைவிடு"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr ""
 "\"%1\" என்பதற்கு உங்கள் மாற்றங்களை சேமிக்க விரும்புகிறீர்களா, அல்லது அவற்றைக் கைவிட "
 "விரும்புகிறீர்களா?"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Close Document"
 msgstr "ஆவணத்தை மூடு"
 
-#: part/part.cpp:2022
+#: part/part.cpp:2036
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
@@ -4756,7 +4852,7 @@ msgstr ""
 "உட்பொதிந்த காட்டியைப் பயன்படுத்தும்போது வேலை செய்யாத 'ஆவணத்தை மூடு' என்ற செயலை இந்த "
 "இணைப்பு இயக்க பார்க்கிறது."
 
-#: part/part.cpp:2028
+#: part/part.cpp:2042
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
@@ -4765,59 +4861,59 @@ msgstr ""
 "உட்பொதிந்த காட்டியைப் பயன்படுத்தும்போது வேலை செய்யாத 'செயலியை மூடு' என்ற செயலை இந்த "
 "இணைப்பு இயக்க பார்க்கிறது."
 
-#: part/part.cpp:2120 part/part.cpp:2142
+#: part/part.cpp:2134 part/part.cpp:2154
 #, kde-format
 msgid "Reloading the document…"
 msgstr "ஆவணம் மீளேற்றப்படுகிறது…"
 
-#: part/part.cpp:2311 part/toc.cpp:36
+#: part/part.cpp:2323 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "பொருளடக்கம்"
 
-#: part/part.cpp:2340 part/signaturepanel.cpp:45
+#: part/part.cpp:2352 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "கையொப்பங்கள்"
 
-#: part/part.cpp:2367
+#: part/part.cpp:2379
 #, kde-format
 msgid "Go to Page"
 msgstr "பக்கத்துக்கு செல் "
 
-#: part/part.cpp:2390
+#: part/part.cpp:2402
 #, kde-format
 msgid "&Page:"
 msgstr "&பக்கம்:"
 
-#: part/part.cpp:2483
+#: part/part.cpp:2495
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "நினைவுக்குறியின் புதிய பெயரை உள்ளிடுங்கள்:"
 
-#: part/part.cpp:2529
+#: part/part.cpp:2541
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "இந்த நினைவுக்குறிக்கு மறுபெயரிடு"
 
-#: part/part.cpp:2532
+#: part/part.cpp:2544
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "இந்த நினைவுக்குறியை நீக்கு"
 
-#: part/part.cpp:2618 part/part.cpp:2619 part/part.cpp:3535
-#: part/signaturepartutils.cpp:273
+#: part/part.cpp:2630 part/part.cpp:2631 part/part.cpp:3585
+#: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2626 part/revisionviewer.cpp:44
+#: part/part.cpp:2638 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "இவ்வாறு சேமி"
 
-#: part/part.cpp:2643
+#: part/part.cpp:2655
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4826,18 +4922,18 @@ msgstr ""
 "'%1'-இல் முடியாத பெயரில் ஆக்குலர் காப்பகத்தை சேமிக்க பார்க்கிறீர்கள். இது ஆதரிக்கப்படாத‍து. "
 "புதிய பெயரை தேர்ந்தெடுக்க விரும்புகிறீர்களா?"
 
-#: part/part.cpp:2644
+#: part/part.cpp:2656
 #, kde-format
 msgid "Unsupported extension"
 msgstr "ஆதரிக்கபடாத வகைப்பெயர்"
 
-#: part/part.cpp:2645
+#: part/part.cpp:2657
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "புதிய பெயரைத் தேர்ந்தெடு"
 
-#: part/part.cpp:2688
+#: part/part.cpp:2700
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4848,17 +4944,17 @@ msgstr ""
 "<filename>%1</filename> எனும் கோப்பு, வேறொரு நிரலால் மாற்றப்பட்டுள்ளது. சேமித்தால், "
 "அந்த நிரல் செய்த மாற்றங்களை இழப்பீர். உறுதியாக தொடர வேண்டுமா?"
 
-#: part/part.cpp:2691 part/part.cpp:2710 part/part.cpp:2762
+#: part/part.cpp:2703 part/part.cpp:2722 part/part.cpp:2774
 #, kde-format
 msgid "Save - Warning"
 msgstr "சேமிப்பு - எச்சரிக்கை"
 
-#: part/part.cpp:2693
+#: part/part.cpp:2705
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "வேறிடத்தில் நகலாக சேமி"
 
-#: part/part.cpp:2709
+#: part/part.cpp:2721
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -4869,12 +4965,12 @@ msgstr ""
 "மறுபடியும் கடவுச்சொல் கேட்கப்படும், மேலும் உங்கள் செயல்நீக்கல்/மீளச்செயல் வரலாற்றை இழப்பீர்கள்."
 "<br />தொடர விரும்புகிறீர்களா?"
 
-#: part/part.cpp:2736
+#: part/part.cpp:2748
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "சேமிப்பதற்கு தற்காலிக கோப்பை திறக்க முடியவில்லை."
 
-#: part/part.cpp:2749
+#: part/part.cpp:2761
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4885,7 +4981,7 @@ msgstr ""
 "முடியவில்லை. வேறொரு இடத்தில் சேமிக்க முயற்சியுங்கள், அல்லது அக்கோப்பின் அனுமதிகளை "
 "மாற்றுங்கள்."
 
-#: part/part.cpp:2761
+#: part/part.cpp:2773
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4894,22 +4990,22 @@ msgstr ""
 "சேமித்த பிறகு, தற்போதைய ஆவணப் படிவம் மீளேற்றலைக் கட்டாயப்படுத்துகிறது. உங்கள் செயல்நீக்கல்/"
 "மீளச்செயல் வரலாறு இழக்கப்படும்.<br />தொடர விரும்புகிறீர்களா?"
 
-#: part/part.cpp:2776 part/part.cpp:2845 part/part.cpp:2866 part/part.cpp:3550
+#: part/part.cpp:2788 part/part.cpp:2857 part/part.cpp:2878 part/part.cpp:3633
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr "கோப்பை '%1' என்பதில் சேமிக்க முடியவில்லை. வேறொரு இடத்தில் சேமிக்க முயற்சியுங்கள்."
 
-#: part/part.cpp:2789
+#: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
 msgstr "நிரப்பப்பட்ட படிவ உள்ளடக்கம்"
 
-#: part/part.cpp:2792
+#: part/part.cpp:2804
 #, kde-format
 msgid "User annotations"
 msgstr "பயனர் குறிப்புகள்"
 
-#: part/part.cpp:2797
+#: part/part.cpp:2809
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4920,17 +5016,17 @@ msgstr ""
 "சேமித்தலை ஆதரிக்காது. அவற்றை சேமிக்க <i>Okular document archive</i> என்ற கோப்பு "
 "வகையை பயன்படுத்துங்கள்."
 
-#: part/part.cpp:2801 part/part.cpp:2823
+#: part/part.cpp:2813 part/part.cpp:2835
 #, kde-format
 msgid "Warning"
 msgstr "எச்சரிக்கை"
 
-#: part/part.cpp:2802 part/part.cpp:2824
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "ஆக்குலர் ஆவணக் காப்பகமாக சேமி…"
 
-#: part/part.cpp:2814
+#: part/part.cpp:2826
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4943,7 +5039,7 @@ msgstr ""
 "வகையை பயன்படுத்துங்கள். இந்த உருப்படிகளை கைவிட்டு ஆவணத்தை சேமிக்க <i>தொடர்</i> என்பதை "
 "அழுத்துங்கள்."
 
-#: part/part.cpp:2817
+#: part/part.cpp:2829
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4956,22 +5052,22 @@ msgstr ""
 "வகையை பயன்படுத்துங்கள். <i>தொடர்</i> என்பதை அழுத்தினால் ஆவணம் சேமிக்கப்படும், ஆனால் இந்த "
 "உருப்படிகளையும் செயல்நீக்க வரலாற்றையும் இழப்பீர்கள்."
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue"
 msgstr "தொடர்"
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue losing changes"
 msgstr "மாற்றங்களைக் கைவிட்டுத் தொடர்"
 
-#: part/part.cpp:2847
+#: part/part.cpp:2859
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "கோப்பை '%1' என்பதில் சேமிக்க முடியவில்லை. %2"
 
-#: part/part.cpp:2886
+#: part/part.cpp:2898
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -4982,7 +5078,7 @@ msgstr ""
 "\n"
 "அந்த ஆவணம் இப்போது இல்லை."
 
-#: part/part.cpp:2922
+#: part/part.cpp:2934
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -4991,44 +5087,49 @@ msgstr ""
 "'%1' என்ற இடத்தில் கோப்பை சேமிக்க முடியவில்லை. சிக்கல்: '%2'. வேறு இடத்தில் சேமிக்க "
 "முயற்சியுங்கள்."
 
-#: part/part.cpp:3193
+#: part/part.cpp:3205
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "முழுப் பிரிவை விரி"
 
-#: part/part.cpp:3194
+#: part/part.cpp:3206
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "முழுப் பிரிவை சுருக்கு"
 
-#: part/part.cpp:3210
+#: part/part.cpp:3222
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "சிறுபடத்தை பக்கத்துடன் ஒத்திசைய செய்"
 
-#: part/part.cpp:3242
+#: part/part.cpp:3254
 #, kde-format
 msgid "Tools"
 msgstr "கருவிகள்"
 
-#: part/part.cpp:3430
+#: part/part.cpp:3442
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "உரையைப் பேச்சாக்குதல்"
 
-#: part/part.cpp:3588
+#: part/part.cpp:3597
+#, kde-format
+msgid "Invalid options have been received."
+msgstr ""
+
+#: part/part.cpp:3671
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "அச்சிடு"
 
-#: part/part.cpp:3651
+#: part/part.cpp:3728
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "இந்த ஆவணத்தை அச்சிட அனுமதி இல்லை."
 
-#: part/part.cpp:3664
+#: part/part.cpp:3741
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5036,7 +5137,7 @@ msgstr ""
 "ஆவணத்தை அச்சிட முடியவில்லை. தெரியாத சிக்கல். bugs.kde.org என்ற இணையதளத்தில் "
 "தெரிவியுங்கள்."
 
-#: part/part.cpp:3666
+#: part/part.cpp:3743
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5045,17 +5146,17 @@ msgstr ""
 "ஆவணத்தை அச்சிட முடியவில்லை. விவரமான பிழை \"%1\" ஆகும். bugs.kde.org என்ற "
 "இணையதளத்தில் தெரிவியுங்கள்."
 
-#: part/part.cpp:3758
+#: part/part.cpp:3833
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "நீங்கள் முன்பிருந்த இடத்திற்கு செல்லும்"
 
-#: part/part.cpp:3762
+#: part/part.cpp:3837
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "நீங்கள் பிறகு இருந்த இடத்திற்கு செல்லும்"
 
-#: part/part.cpp:3787
+#: part/part.cpp:3862
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5064,7 +5165,7 @@ msgstr ""
 "<qt><strong>கோப்பு சிக்கல்!</strong><nobr><strong>%1</strong></nobr> என்ற "
 "தற்காலிக கோப்பை உருவாக்க முடியவில்லை.</qt>"
 
-#: part/part.cpp:3799
+#: part/part.cpp:3874
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5073,7 +5174,7 @@ msgstr ""
 "<qt><strong>கோப்பில் சிக்கல்!</strong><nobr><strong>%1</strong></nobr> என்கிற "
 "கோப்பை விரிவாக்கத்திற்கு திறக்க முடியவில்லை. அக்கோப்பு ஏற்றப்படாது.</qt>"
 
-#: part/part.cpp:3803
+#: part/part.cpp:3878
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5086,7 +5187,7 @@ msgstr ""
 "தேர்ந்தெடுத்து, திறக்கப்படும் சாளரத்தில் 'அனுமதிகள்' என்ற கீற்றுக்கு சென்றால், உரிமையாளர் "
 "மற்றும் அனுமதிகளை நீங்கள் பார்க்கலாம்.</qt>"
 
-#: part/part.cpp:3825
+#: part/part.cpp:3900
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5095,7 +5196,7 @@ msgstr ""
 "<qt><strong>கோப்பில் சிக்கல்!</strong><nobr><strong>%1</strong></nobr> என்கிற "
 "கோப்பை விரிவாக்க முடியவில்லை. அக்கோப்பு ஏற்றப்படாது.</qt>"
 
-#: part/part.cpp:3829
+#: part/part.cpp:3904
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5104,27 +5205,27 @@ msgstr ""
 "<qt>பெரும்பாலும், கோப்பில் உள்ள பிழையால் இச்சிக்கல் நேரும். அதை உறுதி செய்ய விரும்பினால், "
 "ஏதேனும் முனைய நிரலை கொண்டு கோப்பை விரிவாக்க முயற்சியுங்கள்.</qt>"
 
-#: part/part.cpp:3855
+#: part/part.cpp:3930
 #, kde-format
 msgid "No Bookmarks"
 msgstr "நினைவுக்குறிகள் இல்லை"
 
-#: part/part.cpp:3926
+#: part/part.cpp:4001
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "ஆவணத்தைப் பகிர்வதில் சிக்கல் ஏற்பட்டது: %1"
 
-#: part/part.cpp:3926 part/part.cpp:3932
+#: part/part.cpp:4001 part/part.cpp:4007
 #, kde-format
 msgid "Share"
 msgstr "பகிர்"
 
-#: part/part.cpp:3930
+#: part/part.cpp:4005
 #, kde-format
 msgid "Document shared successfully"
 msgstr "ஆவணம் வெற்றிகரமாக பகிரப்பட்டது"
 
-#: part/part.cpp:3932
+#: part/part.cpp:4007
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "பகிரப்பட்ட ஆவணத்தை நீங்கள் <a href=\"%1\">%1</a> என்ற இடத்தில் பார்க்கலாம்."
@@ -5268,34 +5369,34 @@ msgstr "காட்சிக் கருவி %1"
 msgid "Exit Presentation Mode"
 msgstr "வில்லைக்காட்சி பயன்முறையிலிருந்து வெளியேறு"
 
-#: part/presentationwidget.cpp:373
+#: part/presentationwidget.cpp:407
 #, kde-format
 msgid "Title: %1"
 msgstr "தலைப்பு: %1"
 
-#: part/presentationwidget.cpp:378
+#: part/presentationwidget.cpp:412
 #, kde-format
 msgid "Pages: %1"
 msgstr "பக்கங்கள்: %1"
 
-#: part/presentationwidget.cpp:379
+#: part/presentationwidget.cpp:413
 #, kde-format
 msgid "Click to begin"
 msgstr "துவக்க க்ளிக் செய்யவும்"
 
-#: part/presentationwidget.cpp:521
+#: part/presentationwidget.cpp:555
 #, kde-format
 msgctxt "For Presentation"
 msgid "Pause"
 msgstr "பொறு"
 
-#: part/presentationwidget.cpp:524
+#: part/presentationwidget.cpp:558
 #, kde-format
 msgctxt "For Presentation"
 msgid "Play"
 msgstr "தானாக முன்னே செல்"
 
-#: part/presentationwidget.cpp:1622
+#: part/presentationwidget.cpp:1675
 #, kde-format
 msgid ""
 "There are two ways of exiting presentation mode, you can press either ESC "
@@ -5306,7 +5407,7 @@ msgstr ""
 "அழுத்தலாம், அல்லது மேல்-வலது ஓரத்தில் சுட்டிக்குறியை வைக்கும்போது தோன்றும் 'வெளியேறு' "
 "பட்டனை அழுத்துலாம்.வேறு சாளரங்களுக்கும் நீங்கள் செல்லலாம் (இயல்பாக Alt+TAB)."
 
-#: part/presentationwidget.cpp:1718
+#: part/presentationwidget.cpp:1771
 #, kde-format
 msgctxt ""
 "Reason for inhibiting the screensaver activation, when the presentation mode "
@@ -5623,10 +5724,17 @@ msgid "Choose..."
 msgstr "தேர்ந்தெடு..."
 
 #. i18n: ectx: property (text), widget (QLabel, recentLabel)
-#: part/selectcertificatedialog.ui:135
+#: part/selectcertificatedialog.ui:136
 #, kde-format
 msgid "Recent backgrounds:"
 msgstr "சமீப பின்புலங்கள்:"
+
+#. i18n: ectx: property (text), widget (QLabel, signatureTypeLabel)
+#: part/selectcertificatedialog.ui:152
+#, fuzzy, kde-format
+#| msgid "Signature Type: %1"
+msgid "Signature Type"
+msgstr "கையொப்ப வகை: %1"
 
 #: part/side_reviews.cpp:64
 #, kde-format
@@ -5668,51 +5776,95 @@ msgstr "அனைத்து உருப்படிகளையும் ச�
 msgid "Properties"
 msgstr "பண்புகள்"
 
-#: part/signaturepartutils.cpp:181
+#: part/signaturepartutils.cpp:57
+#, kde-format
+msgctxt ""
+"This string is describing a default entry that generally shouldn't be shown "
+"to the user. To a point where it would be a coding bug somewhere to have it"
+msgid "NONE"
+msgstr ""
+
+#: part/signaturepartutils.cpp:59
+#, fuzzy, kde-format
+#| msgctxt "Digital signature type"
+#| msgid "Adobe PKCS7 Sha1"
+msgctxt "Signature type"
+msgid "Adobe PKCS7 signature"
+msgstr "Adobe PKCS7 Sha1"
+
+#: part/signaturepartutils.cpp:61
+#, fuzzy, kde-format
+#| msgctxt "Signature type"
+#| msgid "Unsigned signature"
+msgctxt "Signature type"
+msgid "Basic eIDAS signature"
+msgstr "எண்மக்கையொப்பமிடா கையொப்பம்"
+
+#: part/signaturepartutils.cpp:63
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp"
+msgstr ""
+
+#: part/signaturepartutils.cpp:65
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp for long term validation"
+msgstr ""
+
+#: part/signaturepartutils.cpp:67
+#, kde-format
+msgctxt "Signature type"
+msgid ""
+"eIDAS signature with timestamp for long term validation and support for re-"
+"validation"
+msgstr ""
+
+#: part/signaturepartutils.cpp:222
 #, kde-format
 msgctxt "file types in a file open dialog"
 msgid "Images (%1)"
 msgstr "படங்கள் (%1)"
 
-#: part/signaturepartutils.cpp:182
+#: part/signaturepartutils.cpp:223
 #, kde-format
 msgid "Select background image"
 msgstr "பின்புலப் படத்தை தேர்ந்தெடுத்தல்"
 
-#: part/signaturepartutils.cpp:187
+#: part/signaturepartutils.cpp:228
 #, kde-format
 msgid "Forget image"
 msgstr "படத்தை மற"
 
-#: part/signaturepartutils.cpp:188
+#: part/signaturepartutils.cpp:229
 #, kde-format
 msgid "Forget all images"
 msgstr "அனைத்துப் படங்களையும் மற"
 
-#: part/signaturepartutils.cpp:231
+#: part/signaturepartutils.cpp:272
 #, fuzzy, kde-format
 #| msgid "Enter password (if any) to unlock certificate: %1"
 msgid "Enter password/pin (if any) to unlock certificate: %1"
 msgstr "%1 என்ற சான்றிதழை திறப்பதற்கான கடவுச்சொல்லை (இருந்தால்) உள்ளிடுங்கள்"
 
-#: part/signaturepartutils.cpp:256
+#: part/signaturepartutils.cpp:297
 #, kde-format
 msgid "Enter document password"
 msgstr "ஆவணத்திற்கான கடவுச்சொல்லை உள்ளிடுங்கள்"
 
-#: part/signaturepartutils.cpp:283
+#: part/signaturepartutils.cpp:331
 #, kde-format
 msgid "Save Signed File As"
 msgstr "கையொப்பமிட்ட கோப்பை இவ்வாறு சேமி"
 
-#: part/signaturepartutils.cpp:285
+#: part/signaturepartutils.cpp:333
 #, kde-format
 msgctxt "Error message"
 msgid ""
 "The original file cannot be overwritten. Please choose a different filename."
 msgstr ""
 
-#: part/signaturepartutils.h:62
+#: part/signaturepartutils.h:63
 #, kde-format
 msgctxt ""
 "Used when suggesting a new name for a digitally signed file. %1 is the old "
@@ -5797,30 +5949,30 @@ msgstr "PGP"
 msgid "Show bookmarked pages only"
 msgstr "நினைவுக்குறியிட்ட பக்கங்களை மட்டும் காட்டு"
 
-#: part/videowidget.cpp:143
+#: part/videowidget.cpp:187
 #, kde-format
 msgctxt "start the movie playback"
 msgid "Play"
 msgstr "இயக்கு"
 
-#: part/videowidget.cpp:146
+#: part/videowidget.cpp:190
 #, kde-format
 msgctxt "pause the movie playback"
 msgid "Pause"
 msgstr "பொறு"
 
-#: part/videowidget.cpp:252
+#: part/videowidget.cpp:324
 #, kde-format
 msgctxt "stop the movie playback"
 msgid "Stop"
 msgstr "நிறுத்து"
 
-#: part/videowidget.cpp:501
+#: part/videowidget.cpp:587
 #, kde-format
 msgid "Videos not supported in this okular"
 msgstr "இந்த ஆக்குலரில் ஒளிக்காட்சிகள் ஆதரிக்கப்படா"
 
-#: part/videowidget.cpp:505
+#: part/videowidget.cpp:591
 #, kde-format
 msgid "Videos not supported in this Okular"
 msgstr "இந்த ஆக்குலரில் ஒளிக்காட்சிகள் ஆதரிக்கப்படா"
@@ -5970,7 +6122,7 @@ msgstr ""
 msgid "Unable to find the Okular component."
 msgstr "ஆக்குலர் கூறை கண்டுபிடிக்க முடியவில்லை."
 
-#: shell/shell.cpp:567
+#: shell/shell.cpp:569
 #, kde-format
 msgid ""
 "Click to open a file\n"
@@ -5979,7 +6131,7 @@ msgstr ""
 "கோப்பைத் திறக்க க்ளிக் செய்யுங்கள்\n"
 "சமீப கோப்பைத் திறக்க க்ளிக் செய்து பிடித்திருங்கள்"
 
-#: shell/shell.cpp:568
+#: shell/shell.cpp:570
 #, kde-format
 msgid ""
 "<b>Click</b> to open a file or <b>Click and hold</b> to select a recent file"
@@ -5987,62 +6139,62 @@ msgstr ""
 "கோப்பைத் திறக்க <b>க்ளிக்</b> செய்யுங்கள், அல்லது சமீப கோப்பைத் திறக்க <b>க்ளிக் செய்து "
 "பிடித்திருங்கள்</b>."
 
-#: shell/shell.cpp:583
+#: shell/shell.cpp:585
 #, kde-format
 msgid "Next Tab"
 msgstr "அடுத்த கீற்று"
 
-#: shell/shell.cpp:589
+#: shell/shell.cpp:591
 #, kde-format
 msgid "Previous Tab"
 msgstr "முந்தைய கீற்று"
 
-#: shell/shell.cpp:597
+#: shell/shell.cpp:599
 #, kde-format
 msgid "Switch to Tab %1"
 msgstr "%1 கீற்றுக்கு தாவு"
 
-#: shell/shell.cpp:613
+#: shell/shell.cpp:615
 #, kde-format
 msgid "Undo close tab"
 msgstr "கீற்றை மூடியதை செயல்நீக்கு"
 
-#: shell/shell.cpp:622
+#: shell/shell.cpp:624
 #, kde-format
 msgid "Lock Sidebar"
 msgstr "ஓரப்பட்டையைப் பூட்டு"
 
-#: shell/shell.cpp:722
+#: shell/shell.cpp:724
 #, kde-format
 msgid "All files (*)"
 msgstr "அனைத்து கோப்புகள் (*)"
 
-#: shell/shell.cpp:723
+#: shell/shell.cpp:725
 #, kde-format
 msgid "All supported files (%1)"
 msgstr "ஆதரிக்கப்படும் அனைத்து கோப்புகள் (%1)"
 
-#: shell/shell.cpp:727
+#: shell/shell.cpp:729
 #, kde-format
 msgid "Open Document"
 msgstr "ஆவணத்தைத் திறத்தல்"
 
-#: shell/shell.cpp:841
+#: shell/shell.cpp:843
 #, kde-format
 msgid "Confirm Close"
 msgstr "மூடுவதை உறுதிசெய்க"
 
-#: shell/shell.cpp:845
+#: shell/shell.cpp:847
 #, kde-format
 msgid "Close Tabs"
 msgstr "கீற்றுகளை மூடு"
 
-#: shell/shell.cpp:852
+#: shell/shell.cpp:854
 #, kde-format
 msgid "You are about to close %1 tabs. Are you sure you want to continue?"
 msgstr "%1 கீற்றுகளை மூடப் போகிறீர்கள். உறுதியாக தொடர வேண்டுமா?"
 
-#: shell/shell.cpp:854
+#: shell/shell.cpp:856
 #, kde-format
 msgid "Warn me when I attempt to close multiple tabs"
 msgstr "பல கீற்றுகளை மூட முயற்சிக்கும்போது என்னை எச்சரி"
@@ -6102,6 +6254,24 @@ msgstr "அனைத்தையும் மற"
 msgid "Hide welcome screen"
 msgstr "வரவேற்புத்திரையை மறை"
 
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "A signature of this size may be too small to read. If you would like to "
+#~ "create a potentially more readable signature, press <interface>Start "
+#~ "over</interface> and draw a bigger rectangle."
+#~ msgstr ""
+#~ "இவ்வளவு சிறிய கையொப்பம் படிப்பதற்கு கடினமானதாக இருக்கலாம். இதைவிட பெரிய "
+#~ "கையொப்பத்தை உருவாக்க  வேண்டுமெனில், <interface>மறுபடியும் தொடங்கு</interface> "
+#~ "என்பதை அழுத்தி இதைவிட பெரிய செவ்வகத்தை வரையுங்கள்."
+
+#~ msgctxt "@action:button"
+#~ msgid "Start Over"
+#~ msgstr "மறுபடியும் தொடங்கு"
+
+#~ msgctxt "@action:button"
+#~ msgid "Sign"
+#~ msgstr "கையொப்பம் இடு"
+
 #~ msgid "Enter certificate password"
 #~ msgstr "சான்றிதழுக்கான கடவுச்சொல்லை உள்ளிடுங்கள்"
 
@@ -6129,9 +6299,6 @@ msgstr "வரவேற்புத்திரையை மறை"
 
 #~ msgid "Modified: %1"
 #~ msgstr "மாற்றப்பட்டது: %1"
-
-#~ msgid "Find..."
-#~ msgstr "தேடு..."
 
 #~ msgid "Go To Page..."
 #~ msgstr "பக்கத்துக்கு செல்..."
@@ -6189,10 +6356,6 @@ msgstr "வரவேற்புத்திரையை மறை"
 #~ msgctxt "Signature type"
 #~ msgid "Unknown"
 #~ msgstr "தெரியாதது"
-
-#~ msgctxt "Signature type"
-#~ msgid "Unsigned signature"
-#~ msgstr "எண்மக்கையொப்பமிடா கையொப்பம்"
 
 #~ msgctxt "Suffix for the opacity level, eg '80%'"
 #~ msgid "%"

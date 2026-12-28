@@ -26,6 +26,7 @@
 #include <QDesktopServices>
 #include <QElapsedTimer>
 #include <QEvent>
+#include <QFrame>
 #include <QGestureEvent>
 #include <QImage>
 #include <QInputDialog>
@@ -59,6 +60,7 @@
 #include <QAction>
 #include <QDebug>
 #include <QIcon>
+#include <QStyle>
 
 // system includes
 #include <array>
@@ -71,6 +73,7 @@
 #include "annotwindow.h"
 #include "colormodemenu.h"
 #include "core/annotations.h"
+#include "core/signatureutils.h"
 #include "cursorwraphelper.h"
 #include "formwidgets.h"
 #include "gui/debug_ui.h"
@@ -142,6 +145,163 @@ TableSelectionPart::TableSelectionPart(PageViewItem *item_p, const Okular::Norma
     , rectInSelection(rectInSelection_p)
 {
 }
+
+class LinkPreviewWidget : public QWidget, public Okular::DocumentObserver
+{
+    Q_OBJECT
+
+public:
+    LinkPreviewWidget(Okular::Document *document, QWidget *parent)
+        : QWidget(parent)
+        , m_document(document)
+    {
+        auto linkPreviewBorderWidth = style()->pixelMetric(QStyle::PM_ToolTipLabelFrameWidth);
+        setObjectName(QStringLiteral("OkularInternalLinkPreview"));
+        setContentsMargins(linkPreviewBorderWidth, linkPreviewBorderWidth, linkPreviewBorderWidth, linkPreviewBorderWidth);
+        setAttribute(Qt::WA_TransparentForMouseEvents);
+        hide();
+
+        m_document->addObserver(this);
+    }
+
+    ~LinkPreviewWidget() override
+    {
+        m_document->removeObserver(this);
+    }
+
+    void preview(const Okular::Page *page, const Okular::DocumentViewport &viewport, QSize fullPageSize, QSize previewSize, QPoint previewPos)
+    {
+        m_page = page;
+        m_viewport = viewport;
+        m_fullPageSize = fullPageSize;
+        m_requestedSize = previewSize;
+        m_requestedPosition = previewPos;
+        m_crop = cropForPreview();
+
+        resize(previewSize);
+        move(previewPos);
+
+        requestPixmap();
+        if (page->hasPixmap(this, m_fullPageSize.width(), m_fullPageSize.height(), m_crop)) {
+            show();
+            update();
+        } else {
+            hide();
+        }
+    }
+
+    void cancel()
+    {
+        hide();
+        m_page = nullptr;
+        m_viewport = Okular::DocumentViewport();
+        m_crop = Okular::NormalizedRect();
+    }
+
+    void notifySetup(const QList<Okular::Page *> &, int setupFlags) override
+    {
+        if (setupFlags & Okular::DocumentObserver::DocumentChanged) {
+            cancel();
+        }
+    }
+
+    void notifyPageChanged(int pageNumber, int changedFlags) override
+    {
+        if (!m_page || pageNumber != (int)m_page->number()) {
+            return;
+        }
+
+        if (changedFlags & Okular::DocumentObserver::Pixmap) {
+            if (m_page->hasPixmap(this, m_fullPageSize.width(), m_fullPageSize.height(), m_crop)) {
+                resize(m_requestedSize);
+                move(m_requestedPosition);
+                show();
+                update();
+            }
+        }
+    }
+
+    void notifyContentsCleared(int changedFlags) override
+    {
+        if (changedFlags & Okular::DocumentObserver::Pixmap) {
+            cancel();
+        }
+    }
+
+    bool canUnloadPixmap(int pageNumber) const override
+    {
+        return !m_page || pageNumber != (int)m_page->number() || !isVisible();
+    }
+
+protected:
+    void paintEvent(QPaintEvent *event) override
+    {
+        Q_UNUSED(event);
+
+        QPainter p(this);
+        p.fillRect(rect(), palette().color(QPalette::Shadow));
+
+        if (!m_page) {
+            p.fillRect(contentsRect(), palette().color(QPalette::Base));
+            return;
+        }
+
+        const QRect contents = contentsRect();
+        p.setClipRect(contents);
+        p.translate(contents.topLeft());
+        PagePainter::paintCroppedPageOnPainter(&p, m_page, this, pageflags, m_fullPageSize.width(), m_fullPageSize.height(), QRect(QPoint(0, 0), contents.size()), m_crop, nullptr);
+        p.translate(-contents.topLeft());
+        p.setClipping(false);
+    }
+
+private:
+    Okular::NormalizedRect cropForPreview() const
+    {
+        const QSize contentsSize = contentsRect().size();
+        if (!m_page || m_fullPageSize.isEmpty() || contentsSize.isEmpty()) {
+            return Okular::NormalizedRect();
+        }
+
+        const double targetX = m_viewport.rePos.enabled ? normClamp(m_viewport.rePos.normalizedX, 0.5) : 0.5;
+        const double targetY = m_viewport.rePos.enabled ? normClamp(m_viewport.rePos.normalizedY, 0.0) : 0.0;
+        const double cropWidth = qMin(1.0, (double)contentsSize.width() / (double)m_fullPageSize.width());
+        const double cropHeight = qMin(1.0, (double)contentsSize.height() / (double)m_fullPageSize.height());
+
+        double left = targetX - cropWidth * 0.5;
+        double top = targetY - cropHeight * 0.3;
+        left = qBound(0.0, left, 1.0 - cropWidth);
+        top = qBound(0.0, top, 1.0 - cropHeight);
+
+        return Okular::NormalizedRect(left, top, left + cropWidth, top + cropHeight);
+    }
+
+    void requestPixmap()
+    {
+        if (!m_page || m_fullPageSize.isEmpty()) {
+            return;
+        }
+
+        if (m_page->hasPixmap(this, m_fullPageSize.width(), m_fullPageSize.height(), m_crop)) {
+            return;
+        }
+
+        auto *request = new Okular::PixmapRequest(this, m_page->number(), m_fullPageSize.width(), m_fullPageSize.height(), devicePixelRatioF(), PAGEVIEW_LINK_PREVIEW_PRIO, Okular::PixmapRequest::Asynchronous);
+        request->setNormalizedRect(m_crop);
+        if (m_page->hasTilesManager(this)) {
+            request->setTile(true);
+        }
+
+        m_document->requestPixmaps({request});
+    }
+
+    Okular::Document *m_document = nullptr;
+    const Okular::Page *m_page = nullptr;
+    Okular::DocumentViewport m_viewport;
+    QSize m_fullPageSize;
+    QSize m_requestedSize;
+    QPoint m_requestedPosition;
+    Okular::NormalizedRect m_crop;
+};
 
 // structure used internally by PageView for data storage
 class PageViewPrivate
@@ -229,9 +389,6 @@ public:
     QPoint dragScrollVector;
     QTimer dragScrollTimer;
 
-    // left click depress
-    QTimer leftClickTimer;
-
     // Triple-click detection for line selection
     QElapsedTimer lastDoubleClickTime;
     QPoint lastDoubleClickPos;
@@ -282,6 +439,9 @@ public:
 
     // Keep track of mouse over link object
     const Okular::ObjectRect *mouseOverLinkObject = nullptr;
+    const Okular::ObjectRect *linkPreviewObject = nullptr;
+    LinkPreviewWidget *linkPreviewWidget = nullptr;
+    QTimer linkPreviewTimer;
 
     QScroller *scroller = nullptr;
 
@@ -314,9 +474,7 @@ public:
     // The remaining scroll from the previous zoom event
     QPointF remainingScroll;
     SignaturePartUtils::SigningInformation signingInfo;
-#if HAVE_NEW_SIGNATURE_API
     Okular::SignatureAnnotation *signatureAnnotation = nullptr;
-#endif
 };
 
 PageViewPrivate::PageViewPrivate(PageView *qq)
@@ -379,6 +537,44 @@ PageView::PageView(QWidget *parent, Okular::Document *document)
     d->messageWindow = new PageViewMessage(this);
     d->setting_viewCols = Okular::Settings::viewColumns();
     d->rtl_Mode = Okular::Settings::rtlReadingDirection();
+    d->linkPreviewWidget = new LinkPreviewWidget(document, viewport());
+    d->linkPreviewTimer.setSingleShot(true);
+    connect(&d->linkPreviewTimer, &QTimer::timeout, this, [this]() {
+        if (!d->linkPreviewObject) {
+            return;
+        }
+
+        const Okular::Action *action = static_cast<const Okular::Action *>(d->linkPreviewObject->object());
+        Okular::DocumentViewport destViewport;
+        if (!previewViewportForLink(action, &destViewport)) {
+            hideLinkPreview();
+            return;
+        }
+
+        const PageViewItem *destItem = d->items.value(destViewport.pageNumber);
+        if (!destItem || !d->linkPreviewWidget) {
+            hideLinkPreview();
+            return;
+        }
+
+        const int margin = 8;
+        const int viewportWidth = viewport()->width();
+        const int viewportHeight = viewport()->height();
+        const int availableWidth = qMax(1, viewportWidth - 2 * margin);
+        const int availableHeight = qMax(1, viewportHeight - 2 * margin);
+        const QSize previewSize(availableWidth, qMin(qMax(80, viewportHeight / 2), availableHeight));
+
+        const QPoint cursorPos = viewport()->mapFromGlobal(QCursor::pos());
+        int x = cursorPos.x() - previewSize.width() / 2;
+        int y = cursorPos.y() + 18;
+        x = qBound(margin, x, qMax(margin, viewportWidth - previewSize.width() - margin));
+        if (y + previewSize.height() + margin > viewportHeight) {
+            y = cursorPos.y() - previewSize.height() - 18;
+        }
+        y = qBound(margin, y, qMax(margin, viewportHeight - previewSize.height() - margin));
+
+        d->linkPreviewWidget->preview(destItem->page(), destViewport, QSize(destItem->uncroppedWidth(), destItem->uncroppedHeight()), previewSize, QPoint(x, y));
+    });
 
     d->trimBoundingBox = Okular::NormalizedRect(); // Null box
 
@@ -412,6 +608,8 @@ PageView::PageView(QWidget *parent, Okular::Document *document)
             d->aViewContinuous->setChecked(Okular::Settings::viewContinuous());
         }
     });
+
+    connect(Okular::Settings::self(), &Okular::Settings::rowSpacingChanged, this, &PageView::slotRelayoutPages);
 
     d->delayResizeEventTimer = new QTimer(this);
     d->delayResizeEventTimer->setSingleShot(true);
@@ -499,9 +697,6 @@ PageView::PageView(QWidget *parent, Okular::Document *document)
 
     connect(&d->dragScrollTimer, &QTimer::timeout, this, &PageView::slotDragScroll);
 
-    d->leftClickTimer.setSingleShot(true);
-    connect(&d->leftClickTimer, &QTimer::timeout, this, &PageView::slotShowSizeAllCursor);
-
     // set a corner button to resize the view to the page size
     //    QPushButton * resizeButton = new QPushButton( viewport() );
     //    resizeButton->setPixmap( SmallIcon("crop") );
@@ -543,6 +738,7 @@ PageView::~PageView()
     qDeleteAll(annowindows);
 
     // delete all widgets
+    delete d->linkPreviewWidget;
     qDeleteAll(d->items);
     delete d->formsWidgetController;
     d->document->removeObserver(this);
@@ -1233,6 +1429,8 @@ void PageView::createAnnotationsVideoWidgets(PageViewItem *item, const QList<Oku
 // BEGIN DocumentObserver inherited methods
 void PageView::notifySetup(const QList<Okular::Page *> &pageSet, int setupFlags)
 {
+    hideLinkPreview();
+
     bool documentChanged = setupFlags & Okular::DocumentObserver::DocumentChanged;
     const bool allowfillforms = d->document->isAllowed(Okular::AllowFillForms);
 
@@ -1333,6 +1531,9 @@ void PageView::notifySetup(const QList<Okular::Page *> &pageSet, int setupFlags)
                 w->setVisibility(false);
                 w->setCanBeFilled(allowfillforms);
                 item->formWidgets().insert(w);
+                if (ff->type() == Okular::FormField::FormText && ff->isReadOnly()) {
+                    continue;
+                }
                 hasformwidgets = true;
             }
         }
@@ -1496,6 +1697,8 @@ void PageView::notifyViewportChanged(bool smoothMove)
 
 void PageView::slotRealNotifyViewportChanged(bool smoothMove)
 {
+    hideLinkPreview();
+
     // if we are the one changing viewport, skip this notify
     if (d->blockViewport) {
         qCDebug(OkularScrollTrace).nospace() << "SCROLLTRACE vpchange t=" << d->viewClock.nsecsElapsed() / 1000 << " DROPPED (blockViewport) page=" << d->document->viewport().pageNumber;
@@ -1642,6 +1845,8 @@ void PageView::notifyPageChanged(int pageNumber, int changedFlags)
 
 void PageView::notifyContentsCleared(int changedFlags)
 {
+    hideLinkPreview();
+
     // if pixmaps were cleared, re-ask them
     if (changedFlags & DocumentObserver::Pixmap) {
         QMetaObject::invokeMethod(this, "slotRequestVisiblePixmaps", Qt::QueuedConnection);
@@ -2147,6 +2352,7 @@ void PageView::drawTableDividers(QPainter *screenPainter)
 
 void PageView::resizeEvent(QResizeEvent *e)
 {
+    hideLinkPreview();
     qCDebug(OkularScrollTrace).nospace() << "SCROLLTRACE resize t=" << d->viewClock.nsecsElapsed() / 1000 << " " << e->oldSize().width() << "x" << e->oldSize().height() << " -> " << e->size().width() << "x" << e->size().height()
                                          << " vbar=" << verticalScrollBar()->isVisible() << " hbar=" << horizontalScrollBar()->isVisible() << " scroller=" << int(d->scroller->state());
 
@@ -2368,6 +2574,8 @@ void PageView::mouseMoveEvent(QMouseEvent *e)
 
     // if holding mouse mid button, perform zoom
     if (e->buttons() & Qt::MiddleButton) {
+        hideLinkPreview();
+
         int deltaY = d->mouseMidLastY - e->globalPosition().y();
         d->mouseMidLastY = e->globalPosition().y();
 
@@ -2404,7 +2612,6 @@ void PageView::mouseMoveEvent(QMouseEvent *e)
     switch (d->mouseMode) {
     case Okular::Settings::EnumMouseMode::Browse: {
         if (leftButton) {
-            d->leftClickTimer.stop();
             if (d->mouseAnnotation->isActive()) {
                 // if left button pressed and annotation is focused, forward move event
                 d->mouseAnnotation->routeMouseMoveEvent(pageItem, eventPos, leftButton);
@@ -2489,6 +2696,8 @@ void PageView::mouseMoveEvent(QMouseEvent *e)
 
 void PageView::mousePressEvent(QMouseEvent *e)
 {
+    hideLinkPreview();
+
     // don't perform any mouse action when no document is shown
     if (d->items.isEmpty()) {
         return;
@@ -2559,7 +2768,7 @@ void PageView::mousePressEvent(QMouseEvent *e)
                 if (!d->pinchZoomActive) {
                     d->scroller->handleInput(QScroller::InputPress, e->pos(), e->timestamp());
                 }
-                d->leftClickTimer.start(QApplication::doubleClickInterval() + 10);
+                setCursor(Qt::ClosedHandCursor);
             }
         }
     } break;
@@ -2725,10 +2934,10 @@ void PageView::mousePressEvent(QMouseEvent *e)
 
 void PageView::mouseReleaseEvent(QMouseEvent *e)
 {
+    hideLinkPreview();
+
     // stop the drag scrolling
     d->dragScrollTimer.stop();
-
-    d->leftClickTimer.stop();
 
     const bool leftButton = e->button() == Qt::LeftButton;
     const bool rightButton = e->button() == Qt::RightButton;
@@ -3457,6 +3666,10 @@ void PageView::mouseDoubleClickEvent(QMouseEvent *e)
                 openAnnotationWindow(ann, pageItem->pageNumber());
             }
         }
+
+        if (d->mouseMode == Okular::Settings::EnumMouseMode::Browse && !d->mouseOnRect) {
+            setCursor(Qt::ClosedHandCursor);
+        }
     }
 }
 
@@ -3568,6 +3781,10 @@ void PageView::wheelEvent(QWheelEvent *e)
 
 bool PageView::viewportEvent(QEvent *e)
 {
+    if (e->type() == QEvent::Leave) {
+        hideLinkPreview();
+    }
+
     if (e->type() == QEvent::ToolTip
         // Show tool tips only for those modes that change the cursor
         // to a hand when hovering over the link.
@@ -3591,6 +3808,12 @@ bool PageView::viewportEvent(QEvent *e)
             }
 
             if (link) {
+                Okular::DocumentViewport destViewport;
+                if (previewViewportForLink(link, &destViewport)) {
+                    e->accept();
+                    return true;
+                }
+
                 QRect r = rect->boundingRect(pageItem->uncroppedWidth(), pageItem->uncroppedHeight());
                 r.translate(pageItem->uncroppedGeometry().topLeft());
                 r.translate(-contentAreaPosition());
@@ -3610,6 +3833,7 @@ bool PageView::viewportEvent(QEvent *e)
 
 void PageView::scrollContentsBy(int dx, int dy)
 {
+    hideLinkPreview();
     qCDebug(OkularScrollTrace).nospace() << "SCROLLTRACE move t=" << d->viewClock.nsecsElapsed() / 1000 << " dx=" << dx << " dy=" << dy << " value=" << verticalScrollBar()->value();
 
     const QRect r = viewport()->rect();
@@ -3772,7 +3996,7 @@ void PageView::drawDocumentOnPainter(const QRect contentsRect, QPainter *p)
         p->translate(itemGeometry.left(), itemGeometry.top());
 
         // draw the page outline (black border and bottom-right shadow)
-        if (!itemGeometry.contains(contentsRect)) {
+        if (!itemGeometry.contains(contentsRect) && Okular::Settings::rowSpacing() > 0) {
             const int itemWidth = itemGeometry.width();
             const int itemHeight = itemGeometry.height();
             // draw simple outline
@@ -4030,7 +4254,7 @@ void PageView::updateSelection(const QPoint pos)
         for (int p : std::as_const(pagesWithSelectionSet)) {
             d->document->setPageTextSelection(p, std::move(selections[p - first]), palette().color(QPalette::Active, QPalette::Highlight));
         }
-        d->pagesWithTextSelection = pagesWithSelectionSet;
+        d->pagesWithTextSelection = std::move(pagesWithSelectionSet);
     }
 }
 
@@ -4106,7 +4330,6 @@ void PageView::selectionClear(const ClearMode mode)
 
 // const to be used for both zoomFactorFitMode function and slotRelayoutPages.
 static const int kcolWidthMargin = 6;
-static const int krowHeightMargin = 12;
 
 double PageView::zoomFactorFitMode(ZoomMode mode)
 {
@@ -4117,8 +4340,9 @@ double PageView::zoomFactorFitMode(ZoomMode mode)
     const bool facingCentered = Okular::Settings::viewMode() == Okular::Settings::EnumViewMode::FacingFirstCentered || (Okular::Settings::viewMode() == Okular::Settings::EnumViewMode::Facing && pageCount == 1);
     const bool overrideCentering = facingCentered && pageCount < 3;
     const int nCols = overrideCentering ? 1 : viewColumns();
+    const int rowHeightMargin = Okular::Settings::rowSpacing();
     const int colWidth = viewport()->width() / nCols - kcolWidthMargin;
-    const double rowHeight = viewport()->height() - krowHeightMargin;
+    const double rowHeight = viewport()->height() - rowHeightMargin;
     const PageViewItem *currentItem = d->items[qMax(0, (int)d->document->currentPage())];
     // prevent segmentation fault when opening a new document;
     if (!currentItem) {
@@ -4369,6 +4593,66 @@ void PageView::updateViewMode(const int nr)
     }
 }
 
+bool PageView::previewViewportForLink(const Okular::Action *link, Okular::DocumentViewport *viewport) const
+{
+    if (!link || link->actionType() != Okular::Action::Goto) {
+        return false;
+    }
+
+    const auto *gotoAction = static_cast<const Okular::GotoAction *>(link);
+    if (gotoAction->isExternal()) {
+        return false;
+    }
+
+    Okular::DocumentViewport destViewport = gotoAction->destViewport();
+    if (!destViewport.isValid() && !gotoAction->destinationName().isEmpty()) {
+        destViewport = Okular::DocumentViewport(d->document->metaData(QStringLiteral("NamedViewport"), gotoAction->destinationName()).toString());
+    }
+
+    if (!destViewport.isValid() || destViewport.pageNumber < 0 || destViewport.pageNumber >= d->items.size()) {
+        return false;
+    }
+
+    *viewport = destViewport;
+    return true;
+}
+
+void PageView::updateLinkPreview(const Okular::ObjectRect *linkObject, const QPoint eventPos)
+{
+    Q_UNUSED(eventPos);
+
+    if (!linkObject) {
+        hideLinkPreview();
+        return;
+    }
+
+    const Okular::Action *action = static_cast<const Okular::Action *>(linkObject->object());
+    Okular::DocumentViewport destViewport;
+    if (!previewViewportForLink(action, &destViewport)) {
+        hideLinkPreview();
+        return;
+    }
+
+    if (d->linkPreviewObject == linkObject && (d->linkPreviewTimer.isActive() || (d->linkPreviewWidget && d->linkPreviewWidget->isVisible()))) {
+        return;
+    }
+
+    if (d->linkPreviewWidget) {
+        d->linkPreviewWidget->cancel();
+    }
+    d->linkPreviewObject = linkObject;
+    d->linkPreviewTimer.start(style()->styleHint(QStyle::SH_ToolTip_WakeUpDelay));
+}
+
+void PageView::hideLinkPreview()
+{
+    d->linkPreviewTimer.stop();
+    d->linkPreviewObject = nullptr;
+    if (d->linkPreviewWidget) {
+        d->linkPreviewWidget->cancel();
+    }
+}
+
 void PageView::updateCursor()
 {
     const QPoint p = contentAreaPosition() + viewport()->mapFromGlobal(QCursor::pos());
@@ -4388,12 +4672,14 @@ void PageView::updateCursor(const QPoint p)
                                         << " visibleItems=" << d->visibleItems.count();
 
     if (d->annotator && d->annotator->active()) {
+        hideLinkPreview();
         if (pageItem || d->annotator->annotating()) {
             setCursor(d->annotator->cursor());
         } else {
             setCursor(Qt::ForbiddenCursor);
         }
     } else if (scrollerState == QScroller::Pressed || scrollerState == QScroller::Dragging) {
+        hideLinkPreview();
         setCursor(Qt::ClosedHandCursor);
     } else if (pageItem) {
         double nX = pageItem->absToPageX(p.x());
@@ -4404,17 +4690,20 @@ void PageView::updateCursor(const QPoint p)
         switch (d->mouseMode) {
         case Okular::Settings::EnumMouseMode::TextSelect:
             if (d->mouseTextSelecting) {
+                hideLinkPreview();
                 setCursor(Qt::IBeamCursor);
                 return;
             }
             cursorShapeFallback = Qt::IBeamCursor;
             break;
         case Okular::Settings::EnumMouseMode::Magnifier:
+            hideLinkPreview();
             setCursor(Qt::CrossCursor);
             return;
         case Okular::Settings::EnumMouseMode::RectSelect:
         case Okular::Settings::EnumMouseMode::TrimSelect:
             if (d->mouseSelecting) {
+                hideLinkPreview();
                 setCursor(Qt::CrossCursor);
                 return;
             }
@@ -4423,6 +4712,7 @@ void PageView::updateCursor(const QPoint p)
         case Okular::Settings::EnumMouseMode::Browse:
             d->mouseOnRect = false;
             if (d->mouseAnnotation->isMouseOver()) {
+                hideLinkPreview();
                 d->mouseOnRect = true;
                 setCursor(d->mouseAnnotation->cursor());
                 return;
@@ -4431,6 +4721,7 @@ void PageView::updateCursor(const QPoint p)
             }
             break;
         default:
+            hideLinkPreview();
             setCursor(Qt::ArrowCursor);
             return;
         }
@@ -4441,13 +4732,16 @@ void PageView::updateCursor(const QPoint p)
             d->mouseOverLinkObject = linkobj;
             d->mouseOnRect = true;
             setCursor(Qt::PointingHandCursor);
+            updateLinkPreview(linkobj, p);
         } else {
+            hideLinkPreview();
             setCursor(cursorShapeFallback);
         }
     } else {
         // if there's no page over the cursor and we were showing the pointingHandCursor
         // go back to the normal one
         d->mouseOnRect = false;
+        hideLinkPreview();
         setCursor(Qt::ArrowCursor);
     }
 }
@@ -4885,6 +5179,7 @@ void PageView::slotRelayoutPages()
     const bool continuousView = getContinuousMode();
     const int nCols = overrideCentering ? 1 : viewColumns();
     const bool singlePageViewMode = Okular::Settings::viewMode() == Okular::Settings::EnumViewMode::Single;
+    const int rowHeightMargin = Okular::Settings::rowSpacing();
 
     if (d->aFitWindowToPage) {
         d->aFitWindowToPage->setEnabled(!continuousView && singlePageViewMode);
@@ -4914,13 +5209,13 @@ void PageView::slotRelayoutPages()
     // which each page must well-fit inside a cell
     for (PageViewItem *item : std::as_const(d->items)) {
         // update internal page size (leaving a little margin in case of Fit* modes)
-        updateItemSize(item, colWidth[cIdx] - kcolWidthMargin, viewportHeight - krowHeightMargin);
+        updateItemSize(item, colWidth[cIdx] - kcolWidthMargin, viewportHeight - rowHeightMargin);
         // find row's maximum height and column's max width
         if (item->croppedWidth() + kcolWidthMargin > colWidth[cIdx]) {
             colWidth[cIdx] = item->croppedWidth() + kcolWidthMargin;
         }
-        if (item->croppedHeight() + krowHeightMargin > rowHeight[rIdx]) {
-            rowHeight[rIdx] = item->croppedHeight() + krowHeightMargin;
+        if (item->croppedHeight() + rowHeightMargin > rowHeight[rIdx]) {
+            rowHeight[rIdx] = item->croppedHeight() + rowHeightMargin;
         }
         // handle the 'centering on first row' stuff
         // update col/row indices
@@ -5332,11 +5627,6 @@ void PageView::slotShowWelcome()
     d->messageWindow->display(i18n("Welcome"), QString(), PageViewMessage::Info, 2000);
 }
 
-void PageView::slotShowSizeAllCursor()
-{
-    setCursor(Qt::SizeAllCursor);
-}
-
 void PageView::slotHandleWebShortcutAction()
 {
     QAction *action = qobject_cast<QAction *>(sender());
@@ -5352,7 +5642,7 @@ void PageView::slotHandleWebShortcutAction()
 
 void PageView::slotConfigureWebShortcuts()
 {
-    auto *job = new KIO::CommandLauncherJob(QStringLiteral("kcmshell6"), QStringList() << QStringLiteral("webshortcuts"));
+    auto *job = new KIO::CommandLauncherJob(QStringLiteral("kcmshell6"), {QStringLiteral("webshortcuts")});
     job->start();
 }
 
@@ -5574,13 +5864,11 @@ Okular::Document *PageView::document() const
     return d->document;
 }
 
-#if HAVE_NEW_SIGNATURE_API
 void PageView::startSigning(Okular::SignatureAnnotation *signatureAnnotation)
 {
     d->signatureAnnotation = signatureAnnotation;
     Q_EMIT signingStarted();
 }
-#endif
 
 void PageView::slotSignature()
 {
@@ -5591,7 +5879,7 @@ void PageView::slotSignature()
 
     const Okular::CertificateStore *certStore = d->document->certificateStore();
     bool userCancelled, nonDateValidCerts;
-    const QList<Okular::CertificateInfo> &certs = certStore->signingCertificatesForNow(&userCancelled, &nonDateValidCerts);
+    const QList<Okular::CertificateInfo> &certs = certStore->signingCertificatesForNow(this, &userCancelled, &nonDateValidCerts);
     if (userCancelled) {
         return;
     }
@@ -5958,7 +6246,6 @@ void PageView::externalKeyPressEvent(QKeyEvent *e)
     keyPressEvent(e);
 }
 
-#if HAVE_NEW_SIGNATURE_API
 PageView::FinishSigningResult PageView::finishSigning()
 {
     const QString newFilePath = SignaturePartUtils::getFileNameForNewSignedFile(this, d->document);
@@ -5976,6 +6263,7 @@ PageView::FinishSigningResult PageView::finishSigning()
     data.setLocation(d->signingInfo.location);
     data.setLeftFontSize(d->signatureAnnotation->leftFontSize());
     data.setFontSize(d->signatureAnnotation->fontSize());
+    data.setRequestedSignatureType(d->signingInfo.type);
 
     std::pair<Okular::SigningResult, QString> result = d->signatureAnnotation->sign(data, newFilePath);
     switch (result.first) {
@@ -5986,6 +6274,7 @@ PageView::FinishSigningResult PageView::finishSigning()
     case Okular::FieldAlreadySigned: // We should not end up here
     case Okular::KeyMissing:
     case Okular::InternalSigningError:
+    case Okular::UnsupportedSignatureType:
         KMessageBox::detailedError(this, errorString(result.first, static_cast<int>(result.first)), result.second);
         return Failed;
     case Okular::GenericSigningError:
@@ -6004,7 +6293,6 @@ PageView::FinishSigningResult PageView::finishSigning()
     Q_ASSERT(false);
     return Failed;
 }
-#endif
 
 void PageView::slotProcessMovieAction(const Okular::MovieAction *action)
 {
@@ -6108,7 +6396,8 @@ void PageView::slotFitWindowToPage()
         return;
     }
 
-    const QSize pageSize = QSize(currentPageItem->uncroppedWidth() + kcolWidthMargin, currentPageItem->uncroppedHeight() + krowHeightMargin);
+    const int rowHeightMargin = Okular::Settings::rowSpacing();
+    const QSize pageSize = QSize(currentPageItem->uncroppedWidth() + kcolWidthMargin, currentPageItem->uncroppedHeight() + rowHeightMargin);
     if (verticalScrollBar()->isVisible()) {
         viewportSize.setWidth(viewportSize.width() + verticalScrollBar()->width());
     }
@@ -6149,4 +6438,6 @@ void PageView::highlightSignatureFormWidget(const Okular::FormFieldSignature *fo
 
 // END private SLOTS
 
-/* kate: replace-tabs on; indent-width 4; */
+#include "moc_pageview.cpp"
+
+#include "pageview.moc"

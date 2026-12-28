@@ -6,6 +6,7 @@
 
     Work sponsored by the LiMux project of the city of Munich:
     SPDX-FileCopyrightText: 2017 Klarälvdalens Datakonsult AB a KDAB Group company <info@kdab.com>
+    SPDX-FileCopyrightText: 2026  Sune Stolborg Vuorela <sune@vuorela.dk>, work sponsored by the Direction Interministérielle du Numérique
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -51,6 +52,7 @@
 #include <core/textpage.h>
 #include <core/utils.h>
 
+#include "core/document.h"
 #include "pdfsettings.h"
 
 #include <poppler-media.h>
@@ -65,15 +67,42 @@
 #include "popplerembeddedfile.h"
 #include "popplerversion.h"
 
+#ifdef Q_OS_MACOS
+#include <QCoreApplication>
+#include <QGlobalStatic>
+#endif
+
 #include <functional>
 
 Q_DECLARE_METATYPE(Poppler::Annotation *)
 Q_DECLARE_METATYPE(Poppler::FontInfo)
 
+#ifdef Q_OS_MACOS
+#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(27, 1, 0)
+class PopplerDataDirInitializer
+{
+public:
+    PopplerDataDirInitializer()
+    {
+        // Poppler's build-time data directory is not valid in a relocated app bundle.
+        // Set the bundled directory before any Poppler call can initialize its globals.
+        const QDir popplerDataDir(QCoreApplication::applicationDirPath() + QStringLiteral("/../Resources/poppler"));
+        if (popplerDataDir.exists(QStringLiteral("cMap")) && popplerDataDir.exists(QStringLiteral("cidToUnicode"))) {
+            Poppler::setDataDir(popplerDataDir.absolutePath());
+        }
+    }
+};
+
+Q_GLOBAL_STATIC(PopplerDataDirInitializer, popplerDataDirInitializer)
+#endif
+#endif
+
 static const int defaultPageWidth = 595;
 static const int defaultPageHeight = 842;
 
-class PDFOptionsPage : public Okular::PrintOptionsWidget
+static Okular::DocumentSynopsis::ElementBuilder addOutlineItem(const Poppler::OutlineItem &outlineItem);
+
+class PDFOptionsPage : public QWidget, public Okular::PrintOptionsWidgetInterface
 {
     Q_OBJECT
 
@@ -107,15 +136,15 @@ public:
         // Set scale mode to users default
         m_scaleMode->setCurrentIndex(PDFSettings::printScaleMode());
 
-        // Set rasterizing if scale mode is 1 or 2
-        if (m_scaleMode->currentIndex() != 0) {
+        // Set rasterizing if scale mode is FitToPage
+        if (m_scaleMode->currentIndex() == FitToPage) {
             m_forceRaster->setCheckState(Qt::Checked);
         }
 
         // If the user selects a scaling mode that requires the use of the
         // "Force rasterization" feature, enable it automatically so they don't
         // have to 1) know this and 2) do it manually
-        connect(m_scaleMode, QOverload<int>::of(&QComboBox::currentIndexChanged), this, [=, this](int index) { m_forceRaster->setChecked(index != 0); });
+        connect(m_scaleMode, &QComboBox::currentIndexChanged, this, [=, this](int index) { m_forceRaster->setChecked(index == FitToPage); });
 
         layout->addWidget(formWidget);
 
@@ -126,7 +155,12 @@ public:
 
     bool ignorePrintMargins() const override
     {
-        return scaleMode() == FitToPage;
+        return scaleMode() == FitToPage || scaleMode() == None;
+    }
+
+    QWidget *widget() override
+    {
+        return this;
     }
 
     bool printAnnots()
@@ -267,7 +301,7 @@ QPair<Okular::Movie *, Okular::EmbeddedFile *> createMovieFromPopplerRichMedia(c
      * To convert a Flash/Video based RichMedia annotation to a movie, we search for the first
      * Flash/Video richmedia instance and parse the flashVars parameter for the 'source' identifier.
      * That identifier is then used to find the associated embedded file through the assets
-     * mapping.
+     * mapping. A plain video instance names its embedded file through /Asset instead
      */
     const Poppler::RichMediaAnnotation::Content *content = popplerRichMedia->content();
     if (!content) {
@@ -292,15 +326,20 @@ QPair<Okular::Movie *, Okular::EmbeddedFile *> createMovieFromPopplerRichMedia(c
         return emptyResult;
     }
 
-    const Poppler::RichMediaAnnotation::Params *params = instance->params();
-    if (!params) {
-        return emptyResult;
+    Poppler::EmbeddedFile *embeddedFile = nullptr;
+#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(26, 10, 90)
+    if (instance->type() == Poppler::RichMediaAnnotation::Instance::TypeVideo) {
+        embeddedFile = instance->embeddedFile();
     }
+#endif
+
+    // A plain video instance usually comes without any flashVars
+    const Poppler::RichMediaAnnotation::Params *params = instance->params();
 
     QString sourceId;
     bool playbackLoops = false;
 
-    const QStringList flashVars = params->flashVars().split(QLatin1Char('&'));
+    const QStringList flashVars = params ? params->flashVars().split(QLatin1Char('&')) : QStringList();
     for (const QString &flashVar : flashVars) {
         const int pos = flashVar.indexOf(QLatin1Char('='));
         if (pos == -1) {
@@ -317,7 +356,7 @@ QPair<Okular::Movie *, Okular::EmbeddedFile *> createMovieFromPopplerRichMedia(c
         }
     }
 
-    if (sourceId.isEmpty()) {
+    if (sourceId.isEmpty() && !embeddedFile) {
         return emptyResult;
     }
 
@@ -334,12 +373,11 @@ QPair<Okular::Movie *, Okular::EmbeddedFile *> createMovieFromPopplerRichMedia(c
         }
     }
 
-    if (!matchingAsset) {
-        return emptyResult;
+    if (!embeddedFile && matchingAsset) {
+        embeddedFile = matchingAsset->embeddedFile();
     }
-
-    Poppler::EmbeddedFile *embeddedFile = matchingAsset->embeddedFile();
-    if (!embeddedFile) {
+    // A video has nothing to play in a file typed as an image
+    if (!embeddedFile || embeddedFile->mimeType().startsWith(QLatin1String("image/"), Qt::CaseInsensitive)) {
         return emptyResult;
     }
 
@@ -601,11 +639,9 @@ Okular::Action *createLinkFromPopplerLink(std::variant<const Poppler::Link *, st
         auto popplerLinkResetForm = toSharedPointer<const Poppler::LinkResetForm>(std::move(uniquePopplerLink));
         link->setNativeHandle(popplerLinkResetForm);
     } break;
-#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(24, 10, 0)
     case Poppler::Link::SubmitForm: {
         // TODO
     } break;
-#endif
     }
 
     if (link) {
@@ -663,7 +699,6 @@ static void PDFGeneratorPopplerDebugFunction(const QString &message, const QVari
 PDFGenerator::PDFGenerator(QObject *parent, const QVariantList &args)
     : Generator(parent, args)
     , pdfdoc(nullptr)
-    , docSynopsisDirty(true)
     , xrefReconstructed(false)
     , hasVisibleOverprint(false)
     , docEmbeddedFilesDirty(true)
@@ -686,6 +721,12 @@ PDFGenerator::PDFGenerator(QObject *parent, const QVariantList &args)
     setFeature(SwapBackingFile);
     setFeature(SupportsCancelling);
 
+#ifdef Q_OS_MACOS
+#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(27, 1, 0)
+    popplerDataDirInitializer();
+#endif
+#endif
+
     // You only need to do it once not for each of the documents but it is cheap enough
     // so doing it all the time won't hurt either
     Poppler::setDebugErrorFunction(PDFGeneratorPopplerDebugFunction, QVariant());
@@ -700,9 +741,8 @@ PDFGenerator::PDFGenerator(QObject *parent, const QVariantList &args)
     if (activeBackend == Poppler::CryptoSignBackend::GPG) {
         setActiveCertificateBackend(Okular::CertificateInfo::Backend::Gpg);
     }
-#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(25, 02, 90)
     Poppler::setPgpSignaturesAllowed(PDFSettings::enablePgp());
-#endif
+    m_signatureSettingsHandle = SignatureSettings::ref();
 }
 
 PDFGenerator::~PDFGenerator()
@@ -880,8 +920,7 @@ bool PDFGenerator::doCloseDocument()
     annotProxy = nullptr;
     pdfdoc = nullptr;
     userMutex()->unlock();
-    docSynopsisDirty = true;
-    docSyn.clear();
+    docSyn.reset();
     docEmbeddedFilesDirty = true;
     qDeleteAll(docEmbeddedFiles);
     docEmbeddedFiles.clear();
@@ -1065,8 +1104,8 @@ Okular::DocumentInfo PDFGenerator::generateDocumentInfo(const QSet<Okular::Docum
 
 const Okular::DocumentSynopsis *PDFGenerator::generateDocumentSynopsis()
 {
-    if (!docSynopsisDirty) {
-        return &docSyn;
+    if (docSyn.has_value()) {
+        return &docSyn.value();
     }
 
     if (!pdfdoc) {
@@ -1081,10 +1120,14 @@ const Okular::DocumentSynopsis *PDFGenerator::generateDocumentSynopsis()
         return nullptr;
     }
 
-    addSynopsisChildren(outline, &docSyn);
+    docSyn = Okular::DocumentSynopsis();
 
-    docSynopsisDirty = false;
-    return &docSyn;
+    for (const Poppler::OutlineItem &outlineItem : outline) {
+        auto item = addOutlineItem(outlineItem);
+        docSyn->addChild(Okular::DocumentSynopsis::Element {item});
+    }
+
+    return &docSyn.value();
 }
 
 static Okular::FontInfo::FontType convertPopplerFontInfoTypeToOkularFontInfoType(Poppler::FontInfo::Type type)
@@ -1631,6 +1674,27 @@ QByteArray PDFGenerator::requestFontData(const Okular::FontInfo &font)
     return pdfdoc->fontData(fi);
 }
 
+#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(26, 9, 50)
+Poppler::SMimeSignatureType toPoppler(Okular::CertificateInfo::SMimeSignatureType type)
+{
+    switch (type) {
+    case Okular::CertificateInfo::SMimeSignatureType::none:
+        return Poppler::SMimeSignatureType::none;
+    case Okular::CertificateInfo::SMimeSignatureType::adbe_pkcs7_detached:
+        return Poppler::SMimeSignatureType::adbe_pkcs7_detached;
+    case Okular::CertificateInfo::SMimeSignatureType::ETSI_CAdES_B:
+        return Poppler::SMimeSignatureType::ETSI_CAdES_B;
+    case Okular::CertificateInfo::SMimeSignatureType::ETSI_CAdES_T:
+        return Poppler::SMimeSignatureType::ETSI_CAdES_T;
+    case Okular::CertificateInfo::SMimeSignatureType::ETSI_CAdES_LT:
+        return Poppler::SMimeSignatureType::ETSI_CAdES_LT;
+    case Okular::CertificateInfo::SMimeSignatureType::ETSI_CAdES_LTA:
+        return Poppler::SMimeSignatureType::ETSI_CAdES_LTA;
+    }
+    return Poppler::SMimeSignatureType::none;
+}
+#endif
+
 void PDFGenerator::okularToPoppler(const Okular::NewSignatureData &oData, Poppler::PDFConverter::NewSignatureData *pData)
 {
     pData->setCertNickname(oData.certNickname());
@@ -1649,6 +1713,9 @@ void PDFGenerator::okularToPoppler(const Okular::NewSignatureData &oData, Popple
     pData->setLocation(oData.location());
     pData->setDocumentOwnerPassword(oData.documentPassword().toLatin1());
     pData->setDocumentUserPassword(oData.documentPassword().toLatin1());
+#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(26, 9, 50)
+    pData->setRequestedSignatureType(toPoppler(oData.requestedSignatureType()));
+#endif
 }
 
 #define DUMMY_QPRINTER_COPY
@@ -1833,8 +1900,9 @@ QVariant PDFGenerator::metaData(const QString &key, const QVariant &option) cons
             fillViewportFromLinkDestination(viewport, *ld);
         }
         if (viewport.pageNumber >= 0) {
-            return viewport.toString();
+            return QVariant::fromValue(viewport);
         }
+        return QVariant();
     } else if (key == QLatin1String("DocumentTitle")) {
         userMutex()->lock();
         QString title = pdfdoc->info(QStringLiteral("Title"));
@@ -2037,31 +2105,32 @@ Okular::TextPage *PDFGenerator::abstractTextPage(const std::vector<std::unique_p
     return ktp;
 }
 
-void PDFGenerator::addSynopsisChildren(const QList<Poppler::OutlineItem> &outlineItems, QDomNode *parentDestination)
+static Okular::DocumentSynopsis::ElementBuilder addOutlineItem(const Poppler::OutlineItem &outlineItem)
 {
-    for (const Poppler::OutlineItem &outlineItem : outlineItems) {
-        QDomElement item = docSyn.createElement(outlineItem.name());
-        parentDestination->appendChild(item);
+    Okular::DocumentSynopsis::ElementBuilder element(outlineItem.name());
 
-        item.setAttribute(QStringLiteral("ExternalFileName"), outlineItem.externalFileName());
-        const QSharedPointer<const Poppler::LinkDestination> outlineDestination = outlineItem.destination();
-        if (outlineDestination) {
-            const QString destinationName = outlineDestination->destinationName();
-            if (!destinationName.isEmpty()) {
-                item.setAttribute(QStringLiteral("ViewportName"), destinationName);
-            } else {
-                Okular::DocumentViewport vp;
-                fillViewportFromLinkDestination(vp, *outlineDestination);
-                item.setAttribute(QStringLiteral("Viewport"), vp.toString());
-            }
-        }
-        item.setAttribute(QStringLiteral("Open"), outlineItem.isOpen());
-        item.setAttribute(QStringLiteral("URL"), outlineItem.uri());
-
-        if (outlineItem.hasChildren()) {
-            addSynopsisChildren(outlineItem.children(), &item);
+    element.setExternalFileName(outlineItem.externalFileName());
+    const QSharedPointer<const Poppler::LinkDestination> outlineDestination = outlineItem.destination();
+    if (outlineDestination) {
+        const QString destinationName = outlineDestination->destinationName();
+        if (!destinationName.isEmpty()) {
+            element.setViewPortName(destinationName);
+        } else {
+            Okular::DocumentViewport vp;
+            fillViewportFromLinkDestination(vp, *outlineDestination);
+            element.setViewPort(vp);
         }
     }
+    element.setOpen(outlineItem.isOpen());
+    element.setUrl(outlineItem.uri());
+    if (outlineItem.hasChildren()) {
+        const auto children = outlineItem.children();
+        for (const auto &child : children) {
+            element.addChild(Okular::DocumentSynopsis::Element {addOutlineItem(child)});
+        }
+    }
+
+    return element;
 }
 
 void PDFGenerator::addAnnotations(Poppler::Page *popplerPage, Okular::Page *page)
@@ -2233,7 +2302,7 @@ QList<Okular::FormField *> PDFGenerator::getFormFields(Poppler::Page *popplerPag
     return okularFormFields;
 }
 
-Okular::PrintOptionsWidget *PDFGenerator::printConfigurationWidget() const
+Okular::PrintOptionsWidgetInterface *PDFGenerator::printConfigurationWidget() const
 {
     if (!pdfOptionsPage) {
         const_cast<PDFGenerator *>(this)->pdfOptionsPage = new PDFOptionsPage();
@@ -2323,6 +2392,10 @@ static Okular::SigningResult fromPoppler(Poppler::PDFConverter::SigningResult re
         return Okular::SignatureWriteFailed;
     case Poppler::PDFConverter::SigningSuccess:
         return Okular::SigningSuccess;
+#if POPPLER_VERSION_MACRO > QT_VERSION_CHECK(26, 9, 50)
+    case Poppler::PDFConverter::UnsupportedSignatureType:
+        return Okular::UnsupportedSignatureType;
+#endif
     }
     return Okular::GenericSigningError;
 }
@@ -2422,4 +2495,4 @@ void PDFGenerator::xrefReconstructionHandler()
 Q_LOGGING_CATEGORY(OkularPdfDebug, "org.kde.okular.generators.pdf", QtWarningMsg)
 Q_LOGGING_CATEGORY(OkularRenderTrace, "org.kde.okular.rendertrace", QtWarningMsg)
 
-/* kate: replace-tabs on; indent-width 4; */
+#include "moc_generator_pdf.cpp"

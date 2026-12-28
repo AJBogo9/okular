@@ -77,7 +77,6 @@
 #include <KParts/GUIActivateEvent>
 #include <KPasswordDialog>
 #include <KPluginMetaData>
-#include <KSharedDataCache>
 #include <KStandardShortcut>
 #include <KToggleAction>
 #include <KToggleFullScreenAction>
@@ -107,6 +106,7 @@
 #include "core/printoptionswidget.h"
 #include "drawingtoolactions.h"
 #include "embeddedfilesdialog.h"
+#include "exportimagedialog.h"
 #include "extensions.h"
 #include "fileprinterpreview.h"
 #include "findbar.h"
@@ -343,7 +343,7 @@ Part::Part(QObject *parent, const QVariantList &args)
     connect(this, &KParts::ReadOnlyPart::started, this, &Part::slotJobStarted);
 
     // connect the completed signal so we can put the window caption when loading remote files
-    connect(this, QOverload<>::of(&Part::completed), this, &Part::setWindowTitleFromDocument);
+    connect(this, &Part::completed, this, &Part::setWindowTitleFromDocument);
     connect(this, &KParts::ReadOnlyPart::canceled, this, &Part::loadCancelled);
 
     // create browser extension (for printing when embedded into browser)
@@ -472,7 +472,6 @@ Part::Part(QObject *parent, const QVariantList &args)
     m_signatureMessage->setWordWrap(true);
     m_signatureMessage->setPosition(KMessageWidget::Position::Header);
     rightLayout->addWidget(m_signatureMessage);
-#if HAVE_NEW_SIGNATURE_API
     m_signatureInProgressMessage = new KMessageWidget(rightContainer);
     m_signatureInProgressMessage->setCloseButtonVisible(false);
     m_signatureInProgressMessage->setVisible(false);
@@ -483,7 +482,6 @@ Part::Part(QObject *parent, const QVariantList &args)
     connect(finishSigningAction, &QAction::triggered, this, &Part::finishSigning);
     m_signatureInProgressMessage->addAction(finishSigningAction);
     rightLayout->addWidget(m_signatureInProgressMessage);
-#endif
     m_pageView = new PageView(rightContainer, m_document);
     rightContainer->setFocusProxy(m_pageView);
     QMetaObject::invokeMethod(m_pageView, "setFocus", Qt::QueuedConnection); // usability setting
@@ -518,7 +516,7 @@ Part::Part(QObject *parent, const QVariantList &args)
     m_pageNumberTool = new MiniBar(nullptr, m_miniBarLogic);
 
     connect(m_findBar, &FindBar::forwardKeyPressEvent, m_pageView, &PageView::externalKeyPressEvent);
-    connect(m_findBar, &FindBar::onCloseButtonPressed, m_pageView, QOverload<>::of(&PageView::setFocus));
+    connect(m_findBar, &FindBar::onCloseButtonPressed, m_pageView, qOverload<>(&PageView::setFocus));
     connect(m_miniBar, &MiniBar::forwardKeyPressEvent, m_pageView, &PageView::externalKeyPressEvent);
     connect(m_pageView.data(), &PageView::escPressed, m_findBar, &FindBar::resetSearch);
     connect(m_pageNumberTool, &MiniBar::forwardKeyPressEvent, m_pageView, &PageView::externalKeyPressEvent);
@@ -541,13 +539,11 @@ Part::Part(QObject *parent, const QVariantList &args)
     connect(m_document->bookmarkManager(), &BookmarkManager::saved, this, &Part::slotRebuildBookmarkMenu);
 
     setupViewerActions();
-#if HAVE_NEW_SIGNATURE_API
     connect(m_pageView.data(), &PageView::signingStarted, this, [this] {
         m_signatureInProgressMessage->setVisible(true);
         m_saveAs->setEnabled(false);
         m_save->setEnabled(false);
     });
-#endif
 
     if (m_embedMode != ViewerWidgetMode) {
         setupActions();
@@ -759,6 +755,7 @@ void Part::setupViewerActions()
     m_exportAs = nullptr;
     m_exportAsMenu = nullptr;
     m_exportAsText = nullptr;
+    m_exportAsImage = nullptr;
     m_exportAsDocArchive = nullptr;
 
     m_pasteAnnotation = nullptr;
@@ -824,9 +821,10 @@ void Part::setupActions()
 {
     KActionCollection *ac = actionCollection();
 
-    auto manager = new KColorSchemeManager(this);
-    KActionMenu *schemeMenu = KColorSchemeMenu::createMenu(manager, this);
+#ifndef Q_OS_MACOS
+    KActionMenu *schemeMenu = KColorSchemeMenu::createMenu(KColorSchemeManager::instance(), this);
     ac->addAction(QStringLiteral("colorscheme_menu"), schemeMenu->menu()->menuAction());
+#endif
 
     m_copy = KStandardAction::create(KStandardAction::Copy, nullptr, nullptr, ac);
     connect(m_copy, &QAction::triggered, this, &Part::slotCopyTextSelectionOrAnnotation);
@@ -901,9 +899,14 @@ void Part::setupActions()
     connect(m_exportAsMenu, &QMenu::triggered, this, &Part::slotExportAs);
     m_exportAs->setMenu(m_exportAsMenu);
     m_exportAsText = actionForExportFormat(Okular::ExportFormat::standardFormat(Okular::ExportFormat::PlainText), m_exportAsMenu);
+    m_exportAsText->setData(Okular::ExportFormat::PlainText);
+    m_exportAsImage = actionForExportFormat(Okular::ExportFormat::standardFormat(Okular::ExportFormat::Image), m_exportAsMenu);
+    m_exportAsImage->setData(Okular::ExportFormat::Image);
     m_exportAsMenu->addAction(m_exportAsText);
+    m_exportAsMenu->addAction(m_exportAsImage);
     m_exportAs->setEnabled(false);
     m_exportAsText->setEnabled(false);
+    m_exportAsImage->setEnabled(false);
 
 #if HAVE_PURPOSE
     m_share = ac->addAction(QStringLiteral("file_share"));
@@ -1107,11 +1110,7 @@ void Part::setModified(bool modified)
 {
     KParts::ReadWritePart::setModified(modified);
 
-    if (modified && !m_save->isEnabled()
-#if HAVE_NEW_SIGNATURE_API
-        && !m_signatureInProgressMessage->isVisible()
-#endif
-    ) {
+    if (modified && !m_save->isEnabled() && !m_signatureInProgressMessage->isVisible()) {
         if (!m_warnedAboutModifyingUnsaveableDocument) {
             m_warnedAboutModifyingUnsaveableDocument = true;
             KMessageBox::information(widget(),
@@ -1326,11 +1325,10 @@ bool Part::slotImportPSFile()
         tf.close();
 
         setLocalFilePath(url.toLocalFile());
-        QStringList args;
+        const QStringList args {url.toLocalFile(), m_temporaryLocalFile};
         QProcess *p = new QProcess();
-        args << url.toLocalFile() << m_temporaryLocalFile;
         m_pageView->displayMessage(i18n("Importing PS file as PDF (this may take a while)…"));
-        connect(p, QOverload<int, QProcess::ExitStatus>::of(&QProcess::finished), this, &Part::psTransformEnded);
+        connect(p, &QProcess::finished, this, &Part::psTransformEnded);
         p->start(app, args);
         return true;
     }
@@ -1674,6 +1672,16 @@ bool Part::openFile()
             QList<Okular::ExportFormat>::ConstIterator it = m_exportFormats.constBegin();
             QList<Okular::ExportFormat>::ConstIterator itEnd = m_exportFormats.constEnd();
             QMenu *menu = m_exportAs->menu();
+            // drop previously added entries
+            // keep permanent export actions, identified by their data.
+            const QList<QAction *> oldActs = menu->actions();
+            for (int i = 0; i < oldActs.count(); ++i) {
+                if (!oldActs.at(i)->data().isNull()) {
+                    continue;
+                }
+                menu->removeAction(oldActs.at(i));
+                delete oldActs.at(i);
+            }
             for (; it != itEnd; ++it) {
                 menu->addAction(actionForExportFormat(*it));
             }
@@ -1701,6 +1709,9 @@ bool Part::openFile()
     }
     if (m_exportAsText) {
         m_exportAsText->setEnabled(ok && m_document->canExportToText());
+    }
+    if (m_exportAsImage) {
+        m_exportAsImage->setEnabled(ok);
     }
     if (m_exportAs) {
         m_exportAs->setEnabled(ok);
@@ -1944,12 +1955,15 @@ bool Part::closeUrl(bool promptToSave)
     if (m_exportAsText) {
         m_exportAsText->setEnabled(false);
     }
+    if (m_exportAsImage) {
+        m_exportAsImage->setEnabled(false);
+    }
     m_exportFormats.clear();
     if (m_exportAs) {
         QMenu *menu = m_exportAs->menu();
         QList<QAction *> acts = menu->actions();
         int num = acts.count();
-        for (int i = 1; i < num; ++i) {
+        for (int i = 2 /*The initialized value represents the number of hardcoded actions*/; i < num; ++i) {
             menu->removeAction(acts.at(i));
             delete acts.at(i);
         }
@@ -2134,9 +2148,7 @@ bool Part::slotAttemptReload(bool oneShot, const QUrl &newUrl)
         m_toc->finishReload();
     }
 
-#if HAVE_NEW_SIGNATURE_API
     m_signatureInProgressMessage->setVisible(false);
-#endif
 
     // inform the user about the operation in progress
     m_pageView->displayMessage(i18n("Reloading the document…"));
@@ -2385,7 +2397,7 @@ public:
         slider->setTickInterval(max / 10);
 
         connect(slider, &QSlider::valueChanged, spinbox, &QSpinBox::setValue);
-        connect(spinbox, static_cast<void (QSpinBox::*)(int)>(&QSpinBox::valueChanged), slider, &QSlider::setValue);
+        connect(spinbox, &QSpinBox::valueChanged, slider, &QSlider::setValue);
 
         QLabel *label = new QLabel(i18n("&Page:"), this);
         label->setBuddy(spinbox);
@@ -3517,34 +3529,105 @@ void Part::slotAboutBackend()
 void Part::slotExportAs(QAction *act)
 {
     QList<QAction *> acts = m_exportAs->menu() ? m_exportAs->menu()->actions() : QList<QAction *>();
-    int id = acts.indexOf(act);
-    if ((id < 0) || (id >= acts.count())) {
+    int menuActionId = acts.indexOf(act);
+    // We first check whether the correct action is passed to the slot
+    if ((menuActionId < 0) || (menuActionId >= acts.count())) {
         return;
     }
-
+    // Store an id for dynamically created actions
+    int dynamicActionId = menuActionId - 2; // This number is the number of hardcoded actions
     QMimeDatabase mimeDatabase;
+    QStringList allowedExtensions;
+    QStringList extensionComments;
     QMimeType mimeType;
-    switch (id) {
-    case 0:
-        mimeType = mimeDatabase.mimeTypeForName(QStringLiteral("text/plain"));
-        break;
-    default:
-        mimeType = m_exportFormats.at(id - 1).mimeType();
-        break;
+
+    // Data objects for exporting images
+    QString fileName;
+    Okular::ExportFormat::StandardExportFormat actionType = act->data().value<Okular::ExportFormat::StandardExportFormat>();
+    if (!act->data().isNull()) {
+        switch (actionType) {
+        case ExportFormat::PlainText: {
+            mimeType = mimeDatabase.mimeTypeForName(QStringLiteral("text/plain"));
+            allowedExtensions << mimeType.globPatterns();
+            extensionComments << mimeType.comment();
+            break;
+        }
+        default: {
+            break;
+        }
+        }
+    } else {
+        mimeType = m_exportFormats.at(dynamicActionId).mimeType();
+        allowedExtensions << mimeType.globPatterns();
+        extensionComments << mimeType.comment();
     }
-    QString filter = i18nc("File type name and pattern", "%1 (%2)", mimeType.comment(), mimeType.globPatterns().join(QLatin1Char(' ')));
 
-    QString fileName = QFileDialog::getSaveFileName(widget(), QString(), QString(), filter);
+    // Provide a default filename to export as.
+    QFileInfo currentDocumentFileInfo = QFileInfo(currentDocument());
+    QString defaultFileName = currentDocumentFileInfo.baseName();
+    bool isLocalFile = m_document->currentDocument().isLocalFile();
+    QString suffix = mimeType.preferredSuffix();
 
+    if (!defaultFileName.isEmpty() && !suffix.isEmpty()) {
+        defaultFileName = defaultFileName % QStringLiteral(".") % suffix;
+    }
+
+    QString writableLocation;
+    if (isLocalFile) {
+        writableLocation = currentDocumentFileInfo.absolutePath();
+    } else {
+        writableLocation = QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation);
+    }
+
+    defaultFileName = writableLocation % QDir::separator() % defaultFileName;
+
+    // Open Dialog boxes
+    QString filter = i18nc("File type name and pattern", "%1 (%2)", extensionComments.join(QLatin1Char(' ')), allowedExtensions.join(QLatin1Char(' ')));
+    if (!act->data().isNull()) {
+        switch (actionType) {
+        case ExportFormat::PlainText:
+            fileName = QFileDialog::getSaveFileName(widget(), QString(), defaultFileName, filter);
+            break;
+        case ExportFormat::Image: {
+            // In the context of image export, the fileName is actually dirName
+
+            ExportImageDialog exportImageDialog(m_document, widget());
+            int dialogResult = exportImageDialog.exec();
+            if (dialogResult == ExportImageDialog::InvalidOptions) {
+                KMessageBox::information(widget(), i18n("Invalid options have been received."));
+                break;
+            } else if (dialogResult == ExportImageDialog::Canceled) {
+                break;
+            } else {
+                Q_ASSERT(dialogResult == ExportImageDialog::Accepted);
+                ExportImageDocumentObserver imageExportObserver;
+                m_document->addObserver(&imageExportObserver);
+                imageExportObserver.doExport(exportImageDialog.pixmapRequestList(), m_document, exportImageDialog.dirPath(), widget());
+                m_document->removeObserver(&imageExportObserver);
+            }
+            break;
+        }
+        default:
+            break;
+        }
+    } else {
+        fileName = QFileDialog::getSaveFileName(widget(), QString(), defaultFileName, filter);
+    }
+
+    // Either export or cancel
     if (!fileName.isEmpty()) {
         bool saved = false;
-        switch (id) {
-        case 0:
-            saved = m_document->exportToText(fileName);
-            break;
-        default:
-            saved = m_document->exportTo(fileName, m_exportFormats.at(id - 1));
-            break;
+        if (!act->data().isNull()) {
+            switch (actionType) {
+            case ExportFormat::PlainText:
+                saved = m_document->exportToText(fileName);
+                break;
+
+            default:
+                break;
+            }
+        } else {
+            saved = m_document->exportTo(fileName, m_exportFormats.at(dynamicActionId));
         }
         if (!saved) {
             KMessageBox::information(widget(), i18n("File could not be saved in '%1'. Try to save it to another location.", fileName));
@@ -3572,7 +3655,7 @@ void Part::slotPrint()
 #else
     QPrinter printer;
 #endif
-    QWidget *printConfigWidget = nullptr;
+    PrintOptionsWidgetInterface *printConfigWidget = nullptr;
 
     // Must do certain QPrinter setup before creating QPrintDialog
     setupPrint(printer);
@@ -3588,7 +3671,7 @@ void Part::slotPrint()
     printDialog.setWindowTitle(i18nc("@title:window", "Print"));
     QList<QWidget *> options;
     if (printConfigWidget) {
-        options << printConfigWidget;
+        options << printConfigWidget->widget();
     }
     printDialog.setOptionTabs(options);
 
@@ -3613,14 +3696,8 @@ void Part::slotPrint()
 
     bool success = true;
     if (printDialog.exec()) {
-        // set option for margins if widget is of corresponding type that holds this information
-        PrintOptionsWidget *optionWidget = dynamic_cast<PrintOptionsWidget *>(printConfigWidget);
-        if (optionWidget != nullptr) {
-            printer.setFullPage(optionWidget->ignorePrintMargins());
-        } else {
-            // printConfigurationWidget() method should always return an object of type Okular::PrintOptionsWidget,
-            // (signature does not (yet) require it for ABI stability reasons), so Q_EMIT a warning if the object is of another type
-            qWarning() << "printConfigurationWidget() method did not return an Okular::PrintOptionsWidget. This is strongly discouraged!";
+        if (printConfigWidget) {
+            printer.setFullPage(printConfigWidget->ignorePrintMargins());
         }
 
         success = doPrint(printer);
@@ -3733,7 +3810,6 @@ void Part::moveSplitter(int sideWidgetSize)
     m_sidebar->moveSplitter(sideWidgetSize);
 }
 
-#if HAVE_NEW_SIGNATURE_API
 void Part::finishSigning()
 {
     if (m_pageView->finishSigning() != PageView::FinishSigningResult::Cancelled) {
@@ -3743,7 +3819,6 @@ void Part::finishSigning()
         actionCollection()->action(QStringLiteral("add_digital_signature"))->setEnabled(true);
     }
 }
-#endif
 
 void Part::unsetDummyMode()
 {
@@ -3953,7 +4028,7 @@ void Part::setEditorCmd(const QString &editorCmd)
 
 void Part::slotOpenContainingFolder()
 {
-    KIO::highlightInFileManager({QUrl(localFilePath())});
+    KIO::highlightInFileManager({QUrl::fromLocalFile(localFilePath())});
 }
 
 void Part::slotCopyAnnotation()
@@ -4018,6 +4093,5 @@ QAbstractItemModel *Part::annotationsModel() const
 
 } // namespace Okular
 
+#include "moc_part.cpp"
 #include "part.moc"
-
-/* kate: replace-tabs on; indent-width 4; */

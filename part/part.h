@@ -284,9 +284,7 @@ public Q_SLOTS:
     void noticeMessage(const QString &message, int duration = -1);
 
     void moveSplitter(const int sideWidgetSize);
-#if HAVE_NEW_SIGNATURE_API
     void finishSigning();
-#endif
 
 private:
     friend class PartTest;
@@ -368,9 +366,7 @@ private:
     KMessageWidget *m_printMightDifferMessage;
     KMessageWidget *m_infoMessage;
     KMessageWidget *m_signatureMessage;
-#if HAVE_NEW_SIGNATURE_API
     KMessageWidget *m_signatureInProgressMessage;
-#endif
     QPointer<ThumbnailList> m_thumbnailList;
     QPointer<PageView> m_pageView;
     QPointer<TOC> m_toc;
@@ -429,6 +425,7 @@ private:
     QAction *m_showEmbeddedFiles;
     QAction *m_exportAs;
     QAction *m_exportAsText;
+    QAction *m_exportAsImage;
     QAction *m_exportAsDocArchive;
 #if HAVE_PURPOSE
     QAction *m_share;
@@ -491,5 +488,3 @@ private Q_SLOTS:
 }
 
 #endif
-
-/* kate: replace-tabs on; indent-width 4; */

@@ -7,13 +7,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2008, 2020, 2024.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2012.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
-"PO-Revision-Date: 2025-11-11 19:00+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -77,7 +78,7 @@ msgstr "Tobias Koenig"
 #, kde-format
 msgid "Lots of framework work, FictionBook backend and former ODT backend"
 msgstr ""
-"Daudz satvara uzlabošanas darbu, „FictionBook“ aizmugursistēma un kādreizējā "
+"Daudz ietvara uzlabošanas darbu, „FictionBook“ aizmugursistēma un kādreizējā "
 "ODT aizmugursistēma"
 
 #: aboutdata.h:33
@@ -140,112 +141,112 @@ msgstr "Fabio D'Urso"
 msgid "Annotation improvements"
 msgstr "Anotācijas uzlabojumi"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Go to page %1"
 msgstr "Iet uz %1. lapu"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Open external file"
 msgstr "Atvērt ārēju datni"
 
-#: core/action.cpp:197
+#: core/action.cpp:184
 #, kde-format
 msgid "Execute '%1'…"
 msgstr "Izpildīt „%1“…"
 
-#: core/action.cpp:294
+#: core/action.cpp:281
 #, kde-format
 msgid "First Page"
 msgstr "Pirmā lapa"
 
-#: core/action.cpp:296 part/presentationwidget.cpp:184
+#: core/action.cpp:283 part/presentationwidget.cpp:184
 #, kde-format
 msgid "Previous Page"
 msgstr "Iepriekšējā lapa"
 
-#: core/action.cpp:298 part/presentationwidget.cpp:201
+#: core/action.cpp:285 part/presentationwidget.cpp:201
 #, kde-format
 msgid "Next Page"
 msgstr "Nākamā lapa"
 
-#: core/action.cpp:300
+#: core/action.cpp:287
 #, kde-format
 msgid "Last Page"
 msgstr "Pēdējā lapa"
 
-#: core/action.cpp:302
+#: core/action.cpp:289
 #, kde-format
 msgid "Back"
 msgstr "Atpakaļ"
 
-#: core/action.cpp:304
+#: core/action.cpp:291
 #, kde-format
 msgid "Forward"
 msgstr "Uz priekšu"
 
-#: core/action.cpp:306
+#: core/action.cpp:293
 #, kde-format
 msgid "Quit"
 msgstr "Iziet"
 
-#: core/action.cpp:308
+#: core/action.cpp:295
 #, kde-format
 msgid "Start Presentation"
 msgstr "Sākt prezentāciju"
 
-#: core/action.cpp:310
+#: core/action.cpp:297
 #, kde-format
 msgid "End Presentation"
 msgstr "Beigt prezentāciju"
 
-#: core/action.cpp:312
+#: core/action.cpp:299
 #, kde-format
 msgid "Find…"
 msgstr "Meklēt…"
 
-#: core/action.cpp:314
+#: core/action.cpp:301
 #, kde-format
 msgid "Go To Page…"
 msgstr "Iet uz lapu…"
 
-#: core/action.cpp:365
+#: core/action.cpp:352
 #, kde-format
 msgid "Play sound…"
 msgstr "Atskaņot skaņu…"
 
-#: core/action.cpp:433 core/action.cpp:549
+#: core/action.cpp:420 core/action.cpp:536
 #, kde-format
 msgid "JavaScript Script"
 msgstr "„JavaScript“ skripts"
 
-#: core/action.cpp:483
+#: core/action.cpp:470
 #, kde-format
 msgid "Play movie…"
 msgstr "Atskaņot filmu…"
 
-#: core/action.cpp:554
+#: core/action.cpp:541
 #, kde-format
 msgid "Play movie"
 msgstr "Atskaņot filmu"
 
-#: core/action.cpp:556
+#: core/action.cpp:543
 #, kde-format
 msgid "Stop movie"
 msgstr "Apturēt filmu"
 
-#: core/action.cpp:558
+#: core/action.cpp:545
 #, kde-format
 msgid "Pause movie"
 msgstr "Pauzēt filmu"
 
-#: core/action.cpp:560
+#: core/action.cpp:547
 #, kde-format
 msgid "Resume movie"
 msgstr "Turpināt atskaņot filmu"
 
-#: core/audioplayer.cpp:315
+#: core/audioplayer.cpp:366
 #, kde-format
 msgid "This Okular is built without audio support"
 msgstr "Šim „Okular“ būvējumam nav skaņas atbalsta"
@@ -264,119 +265,119 @@ msgstr ""
 "<qt>Atrasta vairāk nekā viena aizmugursistēma MIME tipam:<br /><b>%1</b> "
 "(%2).<br /><br />Lūdzu izvēlieties, kuru izmantot:</qt>"
 
-#: core/document.cpp:199
+#: core/document.cpp:200
 #, kde-format
 msgctxt "@info %1 is a page size"
 msgid "Most pages are %1."
 msgstr "Lielākā daļa lapu ir %1."
 
-#: core/document.cpp:220
+#: core/document.cpp:221
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Portrait %1"
 msgstr "Portreta %1"
 
-#: core/document.cpp:222
+#: core/document.cpp:223
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Landscape %1"
 msgstr "Ainavas %1"
 
-#: core/document.cpp:245
+#: core/document.cpp:246
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 in (%3)"
 msgstr "%1 × %2 collas (%3)"
 
-#: core/document.cpp:247
+#: core/document.cpp:248
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 mm (%3)"
 msgstr "%1 × %2 mm (%3)"
 
-#: core/document.cpp:1672
+#: core/document.cpp:1702
 #, kde-format
 msgid "Continuing search from beginning"
 msgstr "Turpināt meklēšanu no sākuma"
 
-#: core/document.cpp:1675
+#: core/document.cpp:1705
 #, kde-format
 msgid "Continuing search from bottom"
 msgstr "Turpināt meklēšanu no beigām"
 
-#: core/document.cpp:2396
+#: core/document.cpp:2424
 #, kde-format
 msgid ""
 "Can not find a plugin which is able to handle the document being passed."
 msgstr "Neizdevās atrast spraudni, kas spētu apstrādāt padoto dokumentu."
 
-#: core/document.cpp:2817
+#: core/document.cpp:2845
 #, kde-format
 msgctxt "Unsupported action"
 msgid "Signing not implemented for this document type"
 msgstr "Šāda tipa dokumenta parakstīšana vēl nav atbalstīta"
 
-#: core/document.cpp:3531
+#: core/document.cpp:3574
 #, kde-format
 msgctxt "remove a collection of annotations from the page"
 msgid "remove annotations"
 msgstr "noņemt anotācijas"
 
-#: core/document.cpp:4123 core/document.cpp:4129
+#: core/document.cpp:4160 core/document.cpp:4166
 #, kde-format
 msgid ""
 "The document is trying to execute an external application and, for your "
 "safety, Okular does not allow that."
 msgstr ""
-"Dokuments mēģina palaist ārēju programmu, bet jūsu drošībai „Okular“ to "
+"Dokuments mēģina palaist ārēju lietotni, bet jūsu drošībai „Okular“ to "
 "neatļauj."
 
-#: core/document.cpp:4139
+#: core/document.cpp:4176
 #, kde-format
 msgid "No application found for opening file of mimetype %1."
-msgstr "Nav atrasta neviena programma datnes ar %1 mime tipu atvēršanai."
+msgstr "Nav atrasta neviena lietotne datnes ar %1 mime tipu atvēršanai."
 
-#: core/document.cpp:4799
+#: core/document.cpp:4802
 #, kde-format
 msgid "Could not open a temporary file"
 msgstr "Neizdevās atvērt pagaidu datni"
 
-#: core/document.cpp:4801
+#: core/document.cpp:4804
 #, kde-format
 msgid "Print conversion failed"
 msgstr "Drukāšanas pārveide neizdevās"
 
-#: core/document.cpp:4803
+#: core/document.cpp:4806
 #, kde-format
 msgid "Printing process crashed"
 msgstr "Drukāšanas process avarēja"
 
-#: core/document.cpp:4805
+#: core/document.cpp:4808
 #, kde-format
 msgid "Printing process could not start"
 msgstr "Drukāšanas procesu neizdevās palaist"
 
-#: core/document.cpp:4807
+#: core/document.cpp:4810
 #, kde-format
 msgid "Printing to file failed"
 msgstr "Drukāšana uz datni neizdevās"
 
-#: core/document.cpp:4809
+#: core/document.cpp:4812
 #, kde-format
 msgid "Printer was in invalid state"
 msgstr "Printeris atradās neatļautā stāvoklī"
 
-#: core/document.cpp:4811
+#: core/document.cpp:4814
 #, kde-format
 msgid "Unable to find file to print"
 msgstr "Neizdevās atrast drukājamo datni"
 
-#: core/document.cpp:4813
+#: core/document.cpp:4816
 #, kde-format
 msgid "There was no file to print"
 msgstr "Nebija datnes, ko drukāt"
 
-#: core/document.cpp:4815
+#: core/document.cpp:4818
 #, kde-format
 msgid ""
 "Could not find a suitable binary for printing. Make sure CUPS lpr binary is "
@@ -385,92 +386,92 @@ msgstr ""
 "Neizdevās atrast piemērotu bināro datni drukāšanai. Pārliecinieties, ka CUPS "
 "lpr binārā datne ir pieejama"
 
-#: core/document.cpp:4817
+#: core/document.cpp:4820
 #, kde-format
 msgid "The page print size is invalid"
 msgstr "Nederīgs lapas drukas izmērs"
 
-#: core/document.cpp:5473 part/part.cpp:1141
+#: core/document.cpp:5459 part/part.cpp:1140
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "Neizdevās atvērt „%1“. Datne nepastāv"
 
-#: core/document.cpp:5982
+#: core/document.cpp:5968
 #, kde-format
 msgid "Title"
 msgstr "Virsraksts"
 
-#: core/document.cpp:5985
+#: core/document.cpp:5971
 #, kde-format
 msgid "Subject"
 msgstr "Tēma"
 
-#: core/document.cpp:5988
+#: core/document.cpp:5974
 #, kde-format
 msgid "Description"
 msgstr "Apraksts"
 
-#: core/document.cpp:5991
+#: core/document.cpp:5977
 #, kde-format
 msgid "Author"
 msgstr "Autors"
 
-#: core/document.cpp:5994
+#: core/document.cpp:5980
 #, kde-format
 msgid "Creator"
 msgstr "Izveidotājs"
 
-#: core/document.cpp:5997
+#: core/document.cpp:5983
 #, kde-format
 msgid "Producer"
 msgstr "Ražotājs"
 
-#: core/document.cpp:6000
+#: core/document.cpp:5986
 #, kde-format
 msgid "Copyright"
 msgstr "Autortiesības"
 
-#: core/document.cpp:6003
+#: core/document.cpp:5989 part/exportimagedialog.cpp:61
 #, kde-format
 msgid "Pages"
 msgstr "Lapas"
 
-#: core/document.cpp:6006
+#: core/document.cpp:5992
 #, kde-format
 msgid "Created"
 msgstr "Izveidots"
 
-#: core/document.cpp:6009
+#: core/document.cpp:5995
 #, kde-format
 msgid "Modified"
 msgstr "Mainīts"
 
-#: core/document.cpp:6012
+#: core/document.cpp:5998
 #, kde-format
 msgid "MIME Type"
 msgstr "MIME tips"
 
-#: core/document.cpp:6015
+#: core/document.cpp:6001
 #, kde-format
 msgid "Category"
 msgstr "Kategorija"
 
-#: core/document.cpp:6018
+#: core/document.cpp:6004
 #, kde-format
 msgid "Keywords"
 msgstr "Atslēgvārdi"
 
-#: core/document.cpp:6021
+#: core/document.cpp:6007
 #, kde-format
 msgid "File Path"
 msgstr "Datnes ceļš"
 
-#: core/document.cpp:6024
+#: core/document.cpp:6010
 #, kde-format
 msgid "File Size"
 msgstr "Datnes izmērs"
 
-#: core/document.cpp:6027
+#: core/document.cpp:6013
 #, kde-format
 msgid "Page Size"
 msgstr "Lapas izmērs"
@@ -497,7 +498,7 @@ msgstr "mainīt anotācijas īpašības"
 #, kde-format
 msgctxt "Translate an annotation's position on the page"
 msgid "translate annotation"
-msgstr "tulkot anotāciju"
+msgstr "pārvietot anotāciju"
 
 #: core/documentcommands.cpp:263
 #, kde-format
@@ -521,47 +522,52 @@ msgstr "rediģēt anotācijas saturu"
 #, kde-format
 msgctxt "Edit an form's text contents"
 msgid "edit form contents"
-msgstr "rediģēt formas saturu"
+msgstr "rediģēt veidlapas saturu"
 
 #: core/documentcommands.cpp:494
 #, kde-format
 msgctxt "Edit a list form's choices"
 msgid "edit list form choices"
-msgstr "rediģēt formas saraksta izvēles"
+msgstr "rediģēt veidlapas saraksta izvēles"
 
 #: core/documentcommands.cpp:528
 #, kde-format
 msgctxt "Edit a combo form's selection"
 msgid "edit combo form selection"
-msgstr "rediģēt formas kombinētā lodziņa izvēlnes"
+msgstr "rediģēt veidlapas kombinētā lodziņa izvēli"
 
 #: core/documentcommands.cpp:598
 #, kde-format
 msgctxt "Edit the state of a group of form buttons"
 msgid "edit form button states"
-msgstr "rediģēt formas pogas stāvokļus"
+msgstr "rediģēt veidlapas pogu stāvokļus"
 
-#: core/generator.cpp:790
+#: core/generator.cpp:785
 #, kde-format
 msgid "Plain &Text…"
 msgstr "Vienkāršs &teksts…"
 
-#: core/generator.cpp:793
+#: core/generator.cpp:788
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: core/generator.cpp:797
+#: core/generator.cpp:792
 #, kde-format
 msgctxt "This is the document format"
 msgid "OpenDocument Text"
 msgstr "OpenDocument Text"
 
-#: core/generator.cpp:800
+#: core/generator.cpp:795
 #, kde-format
 msgctxt "This is the document format"
 msgid "HTML"
 msgstr "HTML"
+
+#: core/generator.cpp:798
+#, kde-format
+msgid "&Image"
+msgstr "&Attēls"
 
 #: core/printoptionswidget.cpp:19
 #, kde-format
@@ -581,27 +587,29 @@ msgstr "Ietilpināt līdz pilnai lapai"
 #: core/printoptionswidget.cpp:25
 #, kde-format
 msgid "Scale mode:"
-msgstr "Tālummaiņas režīms:"
+msgstr "Mērogošanas režīms:"
 
-#: core/script/js_app.cpp:206
+#: core/script/js_app.cpp:203
 #, kde-format
 msgid "Do not show this message again"
 msgstr "Turpmāk vairs nerādīt šo paziņojumu"
 
-#: core/signatureutils.cpp:19 part/signaturepropertiesdialog.cpp:34
+#: core/signatureutils.cpp:21 part/signaturepropertiesdialog.cpp:34
 #, kde-format
 msgid "Not Available"
 msgstr "Nav pieejams"
 
-#: core/signatureutils.cpp:508
+#: core/signatureutils.cpp:522
 #, kde-format
 msgctxt "signing error"
 msgid ""
 "Signing certificate not found. If you are using a smartcard, it might have "
 "been removed or the signature store changed"
 msgstr ""
+"Parakstīšanas sertifikāts nav atrasts. Ja izmantojat viedkarti, iespējams, "
+"tā ir izņemta vai ir mainīta parakstu krātuve"
 
-#: core/signatureutils.cpp:511
+#: core/signatureutils.cpp:525
 #, kde-format
 msgctxt "%1 is a error code"
 msgid ""
@@ -611,24 +619,23 @@ msgstr ""
 "Iekšējā parakstīšanas kļūda. Lūdzu, informējiet par šo kļūdu un soļiem, kā "
 "to atkārtot. Kļūdas kods %1"
 
-#: core/signatureutils.cpp:513
+#: core/signatureutils.cpp:527
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid "Could not sign the document: <filename>%1</filename>"
 msgstr "Neizdevās parakstīt dokumentu: <filename>%1</filename>"
 
-#: core/signatureutils.cpp:515
+#: core/signatureutils.cpp:529
 #, kde-format
 msgid "Signing cancelled by user"
 msgstr "Lietotājs atcēla parakstīšanu"
 
-#: core/signatureutils.cpp:517
-#, fuzzy, kde-format
-#| msgid "Could not sign. Wrong passphrase"
+#: core/signatureutils.cpp:531
+#, kde-format
 msgid "Signing failed: Wrong passphrase"
-msgstr "Neizdevās parakstīt. Nepareiza parole"
+msgstr "Neizdevās parakstīt: nepareiza paroles frāze"
 
-#: core/signatureutils.cpp:519
+#: core/signatureutils.cpp:533
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid ""
@@ -636,9 +643,17 @@ msgid ""
 "ensure you have selected a folder with write permission"
 msgstr ""
 "Neizdevās <filename>%1</filename> datnē rakstīt parakstītu dokumentu. "
-"Pārliecinieties, ka norādītajā mapē jums ir rakstīšanas atļaujas."
+"Pārliecinieties, ka norādītajā mapē jums ir rakstīšanas atļaujas"
 
-#: core/signatureutils.cpp:521
+#: core/signatureutils.cpp:535
+#, kde-format
+msgctxt ""
+"Unlikely error; user can choose a signature/key-combo and everything "
+"possible should be valid combinations"
+msgid "Unsupported signature type for current certificate"
+msgstr "Pašreizējam sertifikātam neatbalstīts paraksta tips"
+
+#: core/signatureutils.cpp:537
 #, kde-format
 msgid "Unknown signing error"
 msgstr "Nezināma parakstīšanas kļūda"
@@ -652,7 +667,7 @@ msgstr "Avots: %1"
 #: core/textdocumentsettings.cpp:34
 #, kde-format
 msgid "&Default Font:"
-msgstr "&Noklusētais fonts:"
+msgstr "&Noklusējuma fonts:"
 
 #: gui/certificatemodel.cpp:51
 #, kde-format
@@ -683,13 +698,13 @@ msgstr "Derīgs līdz"
 #, kde-format
 msgctxt "The person/company that made the signature"
 msgid "Subject"
-msgstr "Tēma"
+msgstr "Subjekts"
 
 #: gui/certificatemodel.cpp:61
 #, kde-format
 msgctxt "Name/email on key"
 msgid "User Id"
-msgstr ""
+msgstr "Lietotāja ID"
 
 #: gui/certificatemodel.cpp:63
 #, kde-format
@@ -722,19 +737,19 @@ msgid "Value"
 msgstr "Vērtība"
 
 #: gui/guiutils.cpp:39 part/editannottooldialog.cpp:88
-#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1484
+#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1343
 #, kde-format
 msgid "Pop-up Note"
 msgstr "Izlecoša piezīme"
 
 #: gui/guiutils.cpp:43 part/editannottooldialog.cpp:96
-#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1500
+#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1359
 #, kde-format
 msgid "Typewriter"
 msgstr "Rakstāmmašīna"
 
 #: gui/guiutils.cpp:46 part/editannottooldialog.cpp:89
-#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1482
+#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1341
 #, kde-format
 msgid "Inline Note"
 msgstr "Iegulta piezīme"
@@ -756,7 +771,7 @@ msgid "Straight Line with Comment"
 msgstr "Taisna līnija ar komentāru"
 
 #: gui/guiutils.cpp:59 part/editannottooldialog.cpp:91
-#: part/pageviewannotator.cpp:1494
+#: part/pageviewannotator.cpp:1353
 #, kde-format
 msgid "Straight Line"
 msgstr "Taisna līnija"
@@ -767,7 +782,7 @@ msgid "Polygon with Comment"
 msgstr "Daudzstūris ar komentāru"
 
 #: gui/guiutils.cpp:63 part/editannottooldialog.cpp:92
-#: part/pageviewannotator.cpp:1486
+#: part/pageviewannotator.cpp:1345
 #, kde-format
 msgid "Polygon"
 msgstr "Daudzstūris"
@@ -775,10 +790,10 @@ msgstr "Daudzstūris"
 #: gui/guiutils.cpp:71
 #, kde-format
 msgid "Rectangle with Comment"
-msgstr "Kvadrāts ar komentāru"
+msgstr "Taisnstūris ar komentāru"
 
 #: gui/guiutils.cpp:71 part/annotationwidgets.cpp:700
-#: part/pageviewannotator.cpp:1488
+#: part/pageviewannotator.cpp:1347
 #, kde-format
 msgid "Rectangle"
 msgstr "Taisnstūris"
@@ -789,7 +804,7 @@ msgid "Ellipse with Comment"
 msgstr "Elipse ar komentāru"
 
 #: gui/guiutils.cpp:74 part/annotationwidgets.cpp:701
-#: part/pageviewannotator.cpp:1476
+#: part/pageviewannotator.cpp:1335
 #, kde-format
 msgid "Ellipse"
 msgstr "Elipse"
@@ -810,7 +825,7 @@ msgid "Squiggle with Comment"
 msgstr "Vilnītis ar komentāru"
 
 #: gui/guiutils.cpp:87 part/annotationwidgets.cpp:654
-#: part/pageviewannotator.cpp:1490
+#: part/pageviewannotator.cpp:1349
 #, kde-format
 msgid "Squiggle"
 msgstr "Vilnītis"
@@ -821,7 +836,7 @@ msgid "Underline with Comment"
 msgstr "Pasvītrojums ar komentāru"
 
 #: gui/guiutils.cpp:91 part/annotationwidgets.cpp:655
-#: part/pageviewannotator.cpp:1498
+#: part/pageviewannotator.cpp:1357
 #, kde-format
 msgid "Underline"
 msgstr "Pasvītrojums"
@@ -834,7 +849,7 @@ msgstr "Pārsvītrojums ar komentāru"
 #: gui/guiutils.cpp:95
 #, kde-format
 msgid "Strike Out"
-msgstr "Pārsvītrots"
+msgstr "Pārsvītrojums"
 
 #: gui/guiutils.cpp:102
 #, kde-format
@@ -842,7 +857,7 @@ msgid "Stamp with Comment"
 msgstr "Spiedogs ar komentāru"
 
 #: gui/guiutils.cpp:102 part/editannottooldialog.cpp:95
-#: part/pageviewannotator.cpp:1492
+#: part/pageviewannotator.cpp:1351
 #, kde-format
 msgid "Stamp"
 msgstr "Spiedogs"
@@ -853,7 +868,7 @@ msgid "Freehand Line with Comment"
 msgstr "Brīvas formas līnija ar komentāru"
 
 #: gui/guiutils.cpp:106 part/editannottooldialog.cpp:90
-#: part/pageviewannotator.cpp:1480
+#: part/pageviewannotator.cpp:1339
 #, kde-format
 msgid "Freehand Line"
 msgstr "Brīvas formas līnija"
@@ -861,7 +876,7 @@ msgstr "Brīvas formas līnija"
 #: gui/guiutils.cpp:110
 #, kde-format
 msgid "Caret"
-msgstr "Kursors"
+msgstr "Ievietošanas zīme"
 
 #: gui/guiutils.cpp:114
 #, kde-format
@@ -888,7 +903,7 @@ msgstr "Ekrāns"
 #, kde-format
 msgctxt "Caption for a widget annotation"
 msgid "Widget"
-msgstr "Logdaļa"
+msgstr "Logrīks"
 
 #: gui/guiutils.cpp:134
 #, kde-format
@@ -907,7 +922,7 @@ msgctxt "Unknown author"
 msgid "Unknown"
 msgstr "Nezināms"
 
-#: gui/guiutils.cpp:189 part/presentationwidget.cpp:376
+#: gui/guiutils.cpp:189 part/presentationwidget.cpp:410
 #, kde-format
 msgid "Author: %1"
 msgstr "Autors: %1"
@@ -1115,8 +1130,8 @@ msgid ""
 "modified;\n"
 "however there have been subsequent changes to the document."
 msgstr ""
-"Ar šo parakstu apstiprinātā dokumenta revīzija nav mainīta.\n"
-"Bet kopš revīzijas datuma dokumentā ir veiktas būtiskas izmaiņas."
+"Ar šo parakstu aptvertā dokumenta revīzija nav mainīta,\n"
+"taču vēlāk dokumentā ir veiktas izmaiņas."
 
 #: gui/signatureguiutils.cpp:172
 #, kde-format
@@ -1323,7 +1338,7 @@ msgstr "Anotācijas aizpildījuma krāsa (nav atlasīta anotācija)"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Annotation opacity (No annotation selected)"
-msgstr "Anotācijas caurspīdība (nav atlasīta anotācija)"
+msgstr "Anotācijas necaurspīdība (nav atlasīta anotācija)"
 
 #: part/annotationactionhandler.cpp:299
 #, kde-format
@@ -1442,7 +1457,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Annotation opacity"
-msgstr "Anotācijas caurspīdīgums"
+msgstr "Anotācijas necaurspīdība"
 
 #: part/annotationactionhandler.cpp:341
 #, kde-format
@@ -1484,7 +1499,7 @@ msgstr "Pielāgota krāsa…"
 #, kde-format
 msgctxt "@title:window"
 msgid "Select color"
-msgstr "Izvēlies krāsu"
+msgstr "Izvēlieties krāsu"
 
 #: part/annotationactionhandler.cpp:551
 #, kde-format
@@ -1608,7 +1623,7 @@ msgstr "Izvēlieties anotācijas rīku starp ātrās anotēšanas rīkiem"
 #: part/annotationactionhandler.cpp:650
 #, kde-format
 msgid "Quick Annotation Bar"
-msgstr "Ātras anotēšanas josla"
+msgstr "Ātrās anotēšanas josla"
 
 #: part/annotationactionhandler.cpp:664
 #, kde-format
@@ -1661,7 +1676,7 @@ msgstr "Līnijas platums"
 #, kde-format
 msgctxt "@action:intoolbar Current annotation config option"
 msgid "Opacity"
-msgstr "Caurspīdīgums"
+msgstr "Necaurspīdība"
 
 #: part/annotationactionhandler.cpp:695
 #, kde-format
@@ -1677,12 +1692,12 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "%1. lapa (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3207
+#: part/annotationmodel.cpp:324 part/part.cpp:3219
 #, kde-format
 msgid "Page %1"
 msgstr "%1. lapa"
 
-#: part/annotationpopup.cpp:127
+#: part/annotationpopup.cpp:128
 #, kde-format
 msgctxt "Menu title"
 msgid "Annotation"
@@ -1691,70 +1706,77 @@ msgstr[0] "%1 anotācija"
 msgstr[1] "%1 anotācijas"
 msgstr[2] "%1 anotāciju"
 
-#: part/annotationpopup.cpp:129 part/annotationpopup.cpp:199
+#: part/annotationpopup.cpp:130 part/annotationpopup.cpp:200
 #, kde-format
 msgid "&Open Pop-up Note"
 msgstr "&Atvērt izlecošo piezīmi"
 
-#: part/annotationpopup.cpp:137 part/annotationpopup.cpp:206
-#: part/bookmarklist.cpp:263 part/part.cpp:2288 part/part.cpp:3213
+#: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
+#: part/bookmarklist.cpp:263 part/part.cpp:2300 part/part.cpp:3225
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "Aizvākt grāmatzīmi"
 
-#: part/annotationpopup.cpp:141 part/annotationpopup.cpp:209 part/part.cpp:3215
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3227
 #, kde-format
 msgid "Add Bookmark"
 msgstr "Pievienot grāmatzīmi"
 
-#: part/annotationpopup.cpp:146 part/annotationpopup.cpp:213
-#, fuzzy, kde-format
-#| msgid "Copyright"
+#: part/annotationpopup.cpp:147 part/annotationpopup.cpp:214
+#, kde-format
 msgctxt "@action"
 msgid "Copy"
-msgstr "Autortiesības"
+msgstr "Kopēt"
 
-#: part/annotationpopup.cpp:150 part/annotationpopup.cpp:217
+#: part/annotationpopup.cpp:151 part/annotationpopup.cpp:218
 #, kde-format
 msgid "Paste"
-msgstr ""
+msgstr "Ielīmēt"
 
-#: part/annotationpopup.cpp:155 part/annotationpopup.cpp:222
+#: part/annotationpopup.cpp:156 part/annotationpopup.cpp:223
 #, kde-format
 msgid "Copy Text to Clipboard"
 msgstr "Kopēt tekstu uz starpliktuvi"
 
-#: part/annotationpopup.cpp:159 part/annotationpopup.cpp:226
-#: part/pageview.cpp:2588 part/pageview.cpp:2940 part/pageview.cpp:2942
-#: part/pageview.cpp:3102 part/pageview.cpp:3163 part/pageview.cpp:3165
+#: part/annotationpopup.cpp:160 part/annotationpopup.cpp:227
+#: part/pageview.cpp:2798 part/pageview.cpp:3150 part/pageview.cpp:3152
+#: part/pageview.cpp:3312 part/pageview.cpp:3373 part/pageview.cpp:3375
 #, kde-format
 msgid "Copy forbidden by DRM"
 msgstr "Kopēšana ir aizliegta ar DRM"
 
-#: part/annotationpopup.cpp:164 part/annotationpopup.cpp:231
+#: part/annotationpopup.cpp:165 part/annotationpopup.cpp:232
 #, kde-format
 msgid "&Delete"
 msgstr "&Dzēst"
 
-#: part/annotationpopup.cpp:178 part/annotationpopup.cpp:235 part/part.cpp:750
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:746
 #: part/propertiesdialog.cpp:54
 #, kde-format
 msgid "&Properties"
 msgstr "Ī&pašības"
 
-#: part/annotationpopup.cpp:185 part/annotationpopup.cpp:241
-#, fuzzy, kde-format
-#| msgctxt "%1 is the name of the file to save"
-#| msgid "&Save '%1'…"
+#: part/annotationpopup.cpp:186 part/annotationpopup.cpp:242
+#, kde-format
 msgctxt "%1 is the name of the file to open"
 msgid "&Open '%1'…"
-msgstr "&Saglabāt „%1“…"
+msgstr "&Atvērt „%1“…"
 
-#: part/annotationpopup.cpp:189 part/annotationpopup.cpp:245
+#: part/annotationpopup.cpp:190 part/annotationpopup.cpp:246
 #, kde-format
 msgctxt "%1 is the name of the file to save"
 msgid "&Save '%1'…"
 msgstr "&Saglabāt „%1“…"
+
+#: part/annotationpopup.cpp:256 part/pageview.cpp:4852
+#, kde-format
+msgid "Play this Sound"
+msgstr "Atskaņot skaņu"
+
+#: part/annotationpopup.cpp:259 part/pageview.cpp:4854
+#, kde-format
+msgid "Stop Sound"
+msgstr "Apturēt skaņu"
 
 #: part/annotationpropertiesdialog.cpp:54
 #, kde-format
@@ -1764,7 +1786,7 @@ msgstr "&Izskats"
 #: part/annotationpropertiesdialog.cpp:59
 #, kde-format
 msgid "&General"
-msgstr "&Pamata"
+msgstr "&Vispārīgi"
 
 #: part/annotationpropertiesdialog.cpp:64
 #, kde-format
@@ -1829,7 +1851,7 @@ msgstr "Brīvas līnijas īpašības"
 #: part/annotationpropertiesdialog.cpp:137
 #, kde-format
 msgid "Caret Properties"
-msgstr "Kursora īpašības"
+msgstr "Ievietošanas zīmes īpašības"
 
 #: part/annotationpropertiesdialog.cpp:140
 #, kde-format
@@ -1897,7 +1919,7 @@ msgstr "%v %"
 #: part/annotationwidgets.cpp:275 part/editdrawingtooldialog.cpp:68
 #, kde-format
 msgid "&Opacity:"
-msgstr "I&ntensitāte:"
+msgstr "&Necaurspīdība:"
 
 #: part/annotationwidgets.cpp:363
 #, kde-format
@@ -1997,7 +2019,7 @@ msgstr "Struktūrvienības"
 #: part/annotationwidgets.cpp:418
 #, kde-format
 msgid "Draft"
-msgstr "Uzmetums"
+msgstr "Melnraksts"
 
 #: part/annotationwidgets.cpp:419
 #, kde-format
@@ -2152,11 +2174,12 @@ msgid "Shape fill:"
 msgstr "Figūras aizpildījums:"
 
 #: part/annotationwidgets.cpp:651 part/annotationwidgets.cpp:685
+#: part/exportimagedialog.cpp:40
 #, kde-format
 msgid "Type:"
 msgstr "Tips:"
 
-#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1496
+#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1355
 #, kde-format
 msgid "Strike out"
 msgstr "Pārsvītrots"
@@ -2220,7 +2243,7 @@ msgstr "Apraksts:"
 #: part/annotationwidgets.cpp:843
 #, kde-format
 msgid "Caret symbol:"
-msgstr "Kursora simbols:"
+msgstr "Ievietošanas zīmes simbols:"
 
 #: part/annotationwidgets.cpp:845
 #, kde-format
@@ -2254,15 +2277,14 @@ msgstr ""
 "Noklikšķiniet šeit, lai to atveidotu."
 
 #: part/annotwindow.cpp:250 part/annotwindow.cpp:272
-#, fuzzy, kde-format
-#| msgid "Unknown font"
+#, kde-format
 msgid "Unknown author"
-msgstr "Nezināms fonts"
+msgstr "Nezināms autors"
 
 #: part/annotwindow.cpp:253 part/annotwindow.cpp:275
 #, kde-format
 msgid "No date recognized"
-msgstr ""
+msgstr "Datums nav atpazīts"
 
 #: part/annotwindow.cpp:562
 #, kde-format
@@ -2330,12 +2352,12 @@ msgstr "Parādīt visiem dokumentiem"
 msgid "Search…"
 msgstr "Meklēt…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3195
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3207
 #, kde-format
 msgid "Expand All"
 msgstr "Izvērst visu"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3196
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3208
 #, kde-format
 msgid "Collapse All"
 msgstr "Sakļaut visu"
@@ -2345,8 +2367,8 @@ msgstr "Sakļaut visu"
 msgid "Go to This Bookmark"
 msgstr "Iet uz šo grāmatzīmi"
 
-#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:692
-#: part/part.cpp:2483
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:688
+#: part/part.cpp:2495
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "Pārdēvēt grāmatzīmi"
@@ -2375,7 +2397,7 @@ msgstr "Eksportēt…"
 #: part/certificateviewer.cpp:56 part/preferencesdialog.cpp:41
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: part/certificateviewer.cpp:63
 #, kde-format
@@ -2385,7 +2407,7 @@ msgstr "Izdevējs"
 #: part/certificateviewer.cpp:66 part/certificateviewer.cpp:76
 #, kde-format
 msgid "Common Name(CN)"
-msgstr "Vispārīgs nosaukums(CN)"
+msgstr "Kopējais nosaukums (CN)"
 
 #: part/certificateviewer.cpp:67 part/certificateviewer.cpp:78
 #, kde-format
@@ -2395,12 +2417,12 @@ msgstr "E-pasts"
 #: part/certificateviewer.cpp:68 part/certificateviewer.cpp:81
 #, kde-format
 msgid "Organization(O)"
-msgstr "Organizācija(O)"
+msgstr "Organizācija (O)"
 
 #: part/certificateviewer.cpp:73
 #, kde-format
 msgid "Issued To"
-msgstr "Izdots priekš"
+msgstr "Izdots kam"
 
 #: part/certificateviewer.cpp:76 part/propertiesdialog.cpp:424
 #, kde-format
@@ -2413,12 +2435,10 @@ msgid "Validity"
 msgstr "Derīgums"
 
 #: part/certificateviewer.cpp:90
-#, fuzzy, kde-format
-#| msgctxt "Spinbox prefix: Advance automatically: every n seconds"
-#| msgid "every "
+#, kde-format
 msgctxt "certificate that never expires"
 msgid "Never"
-msgstr "ik pēc "
+msgstr "Nekad"
 
 #: part/certificateviewer.cpp:94
 #, kde-format
@@ -2436,16 +2456,15 @@ msgid "SHA-256 Fingerprint"
 msgstr "SHA-256 digitālnospiedums"
 
 #: part/certificateviewer.cpp:107
-#, fuzzy, kde-format
-#| msgid "Fingerprints"
+#, kde-format
 msgctxt "certificate key"
 msgid "Fingerprint"
-msgstr "Digitālnospiedumi"
+msgstr "Digitālnospiedums"
 
 #: part/certificateviewer.cpp:116
 #, kde-format
 msgid "Details"
-msgstr "Papildinformācija"
+msgstr "Sīkāka informācija"
 
 #: part/certificateviewer.cpp:117
 #, kde-format
@@ -2458,10 +2477,9 @@ msgid "Where do you want to save this certificate?"
 msgstr "Kur vēlaties saglabāt šo sertifikātu?"
 
 #: part/certificateviewer.cpp:182
-#, fuzzy, kde-format
-#| msgid "Certificate File (*.cer)"
+#, kde-format
 msgid "Certificate File (*.asc)"
-msgstr "Sertifikāta datne (*.cer)"
+msgstr "Sertifikāta datne (*.asc)"
 
 #: part/certificateviewer.cpp:185
 #, kde-format
@@ -2489,7 +2507,7 @@ msgstr "Mainīt krāsas"
 #, kde-format
 msgctxt "@item:inmenu color mode"
 msgid "&Normal Colors"
-msgstr "&Normālas krāsas"
+msgstr "&Parastas krāsas"
 
 #: part/colormodemenu.cpp:41
 #, kde-format
@@ -2591,7 +2609,7 @@ msgstr "Dzeltens izcēlums"
 #: part/data/toolsQuick.xml:14
 #, kde-format
 msgid "Green Highlighter"
-msgstr "Zaļa izcēlums"
+msgstr "Zaļš izcēlums"
 
 #. i18n: tag tool attribute name
 #: part/data/toolsQuick.xml:24
@@ -2603,7 +2621,7 @@ msgstr "Ievietot tekstu"
 #, kde-format
 msgctxt "@option:check Config dialog, accessibility page"
 msgid "Draw border around links"
-msgstr "Zīmēt rāmi ap &saitēm"
+msgstr "Zīmēt rāmi ap saitēm"
 
 #: part/dlgaccessibility.cpp:48
 #, kde-format
@@ -2646,7 +2664,7 @@ msgstr "Pārveidot par melnbaltu"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, accessibility page"
 msgid "Invert lightness"
-msgstr "Invertēt krāsas"
+msgstr "Invertēt gaišumu"
 
 #: part/dlgaccessibility.cpp:65
 #, kde-format
@@ -2720,31 +2738,31 @@ msgctxt "&label:listbox Config dialog, accessibility page"
 msgid "Text-to-speech voice:"
 msgstr "Teksta pārvēršanas runā balss:"
 
-#: part/dlgannotations.cpp:25
+#: part/dlgannotations.cpp:26
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Full Annotation Toolbar"
 msgstr "Pilna anotāciju rīkjosla"
 
-#: part/dlgannotations.cpp:26
+#: part/dlgannotations.cpp:27
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Quick Annotation Toolbar"
 msgstr "Ātrās anotēšanas rīkjosla"
 
-#: part/dlgannotations.cpp:28
+#: part/dlgannotations.cpp:29
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "Annotation toolbar:"
 msgstr "Anotāciju rīkjosla:"
 
-#: part/dlgannotations.cpp:34
+#: part/dlgannotations.cpp:35
 #, kde-format
 msgctxt "@label:textbox Config dialog, annotations page"
 msgid "Author:"
 msgstr "Autors:"
 
-#: part/dlgannotations.cpp:38
+#: part/dlgannotations.cpp:39
 #, kde-format
 msgctxt "@info Config dialog, annotations page"
 msgid ""
@@ -2755,7 +2773,13 @@ msgstr ""
 "<b>Piezīme</b>: šī informācija tiek izmantota tikai anotācijām. Tā tiks "
 "saglabāta anotētajā dokumentā un nodota kopā ar dokumentu."
 
-#: part/dlgannotations.cpp:48
+#: part/dlgannotations.cpp:46
+#, kde-format
+msgctxt "@option:check Config dialog, annotations page"
+msgid "Prefill new annotations with the selected text."
+msgstr "Aizpildīt jaunas anotācijas ar atlasīto tekstu."
+
+#: part/dlgannotations.cpp:56
 #, kde-format
 msgctxt ""
 "@label Config dialog, annotations page, heading line for Quick Annotations "
@@ -2769,7 +2793,7 @@ msgctxt "@info:whatsthis Config dialog, editor page"
 msgid ""
 "Choose the editor you want to launch when Okular wants to open a source file."
 msgstr ""
-"Izvēlieties redaktoru, ko palaist kad „Okular“ vēlas atvērt pirmkoda datni."
+"Izvēlieties redaktoru, ko palaist, kad „Okular“ vēlas atvērt pirmkoda datni."
 
 #: part/dlgeditor.cpp:29
 #, kde-format
@@ -2854,115 +2878,115 @@ msgctxt "@label:textbox Config dialog, editor page"
 msgid "Command:"
 msgstr "Komanda:"
 
-#: part/dlggeneral.cpp:35
+#: part/dlggeneral.cpp:91
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Use smooth scrolling"
 msgstr "Lietot laideno ritināšanu"
 
-#: part/dlggeneral.cpp:37
+#: part/dlggeneral.cpp:93
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Appearance:"
 msgstr "Izskats:"
 
-#: part/dlggeneral.cpp:41
+#: part/dlggeneral.cpp:97
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show scrollbars"
 msgstr "Rādīt ritjoslas"
 
-#: part/dlggeneral.cpp:48
+#: part/dlggeneral.cpp:104
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Link the thumbnails with the page"
 msgstr "Sasaistīt sīktēlus ar lapu"
 
-#: part/dlggeneral.cpp:55
+#: part/dlggeneral.cpp:111
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show hints and info messages"
 msgstr "Rādīt padomus un informācijas ziņojumus"
 
-#: part/dlggeneral.cpp:61
+#: part/dlggeneral.cpp:117
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Notify about embedded files, forms, or signatures"
-msgstr "Informēt par iegultām datnēm, formām un parakstiem"
+msgstr "Informēt par iegultām datnēm, veidlapām un parakstiem"
 
-#: part/dlggeneral.cpp:68
+#: part/dlggeneral.cpp:124
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Display document title in titlebar if available"
-msgstr "Nosaukuma joslā parādīt dokumenta nosaukumu"
+msgstr "Nosaukuma joslā rādīt dokumenta virsrakstu, ja tas ir pieejams"
 
-#: part/dlggeneral.cpp:74
+#: part/dlggeneral.cpp:130
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display file name only"
 msgstr "Rādīt tikai datnes nosaukumu"
 
-#: part/dlggeneral.cpp:75
+#: part/dlggeneral.cpp:131
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display full file path"
 msgstr "Rādīt pilnu ceļu uz datni"
 
-#: part/dlggeneral.cpp:77
+#: part/dlggeneral.cpp:133
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "When not displaying document title:"
 msgstr "Kad netiek parādīts dokumenta nosaukums:"
 
-#: part/dlggeneral.cpp:92
+#: part/dlggeneral.cpp:148
 #, kde-format
 msgctxt "@label:listbox Config dialog, general page"
 msgid "Use custom background color:"
 msgstr "Lietot pielāgotu fona krāsu:"
 
-#: part/dlggeneral.cpp:114
+#: part/dlggeneral.cpp:170
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Program features:"
 msgstr "Programmas iespējas:"
 
-#: part/dlggeneral.cpp:121
+#: part/dlggeneral.cpp:177
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open new files in tabs"
 msgstr "Jaunas datnes atvērt cilnēs"
 
-#: part/dlggeneral.cpp:126
+#: part/dlggeneral.cpp:182
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Switch to existing tab if file is already open"
 msgstr "Pārslēgties uz cilni, ja datne jau ir atvērta"
 
-#: part/dlggeneral.cpp:139
+#: part/dlggeneral.cpp:195
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Obey DRM limitations"
 msgstr "Respektēt DRM ierobežojumus"
 
-#: part/dlggeneral.cpp:148
+#: part/dlggeneral.cpp:204
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Reload document on file change"
-msgstr "Pārlādēt dokumentu ja datne izmainās"
+msgstr "Pārlādēt dokumentu, ja datne mainās"
 
-#: part/dlggeneral.cpp:155
+#: part/dlggeneral.cpp:211
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show backend selection dialog"
-msgstr "Rādīt aizmugursistēmas izvēles lodziņu"
+msgstr "Rādīt aizmugursistēmas izvēles dialoglodziņu"
 
-#: part/dlggeneral.cpp:162
+#: part/dlggeneral.cpp:218
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Right to left reading direction"
 msgstr "Lasīšanas virziens no labās uz kreiso pusi"
 
-#: part/dlggeneral.cpp:168
+#: part/dlggeneral.cpp:224
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid ""
@@ -2972,7 +2996,7 @@ msgstr ""
 "Lietot datnes informāciju, lai noteiktu, vai pēc noklusējuma atvērt "
 "nepārtrauktā režīmā"
 
-#: part/dlggeneral.cpp:178
+#: part/dlggeneral.cpp:236
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "For files without file information, open in continuous mode by default"
@@ -2980,45 +3004,43 @@ msgstr ""
 "Datņu bez datnes informācijas gadījumā pēc noklusējuma atvērt nepārtrauktā "
 "režīmā"
 
-#: part/dlggeneral.cpp:180
+#: part/dlggeneral.cpp:238
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open in continuous mode by default"
 msgstr "Pēc noklusējuma atvērt nepārtrauktas lapu plūsmas režīmā"
 
-#: part/dlggeneral.cpp:188
-#, fuzzy, kde-format
-#| msgid "Continue losing changes"
+#: part/dlggeneral.cpp:246
+#, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Continue from last viewed page"
-msgstr "Turpināt zaudēt izmaiņas"
+msgstr "Turpināt no pēdējās skatītās lapas"
 
-#: part/dlggeneral.cpp:195
+#: part/dlggeneral.cpp:253
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "When using Browse Tool, wrap cursor at screen edges"
-msgstr ""
-"Izmantojot pārlūkošanas rīku, automātiski pārnest kursoru nākamajā rindā"
+msgstr "Izmantojot pārlūkošanas rīku, pārnest kursoru uz ekrāna pretējo malu"
 
-#: part/dlggeneral.cpp:203
+#: part/dlggeneral.cpp:261
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Items in recent history:"
 msgstr "Vienumi nesenajā vēsturē:"
 
-#: part/dlggeneral.cpp:218
+#: part/dlggeneral.cpp:276
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Overview columns:"
 msgstr "Pārskata kolonnas:"
 
-#: part/dlggeneral.cpp:225
+#: part/dlggeneral.cpp:283
 #, kde-format
 msgctxt "@item:spinbox Config dialog, general page, page overlap factor"
 msgid "%v%"
 msgstr "%v %"
 
-#: part/dlggeneral.cpp:226
+#: part/dlggeneral.cpp:284
 #, kde-format
 msgctxt "@info:tooltip Config dialog, general page"
 msgid ""
@@ -3028,49 +3050,61 @@ msgstr ""
 "Nosaka, cik daudz no pašreizējā skata apgabala joprojām būs redzams, "
 "nospiežot taustiņus „Page Up“/„Page Down“."
 
-#: part/dlggeneral.cpp:228
+#: part/dlggeneral.cpp:286
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Page Up/Down overlap:"
 msgstr "„Page Up/Page Down“ pārklāšanās:"
 
-#: part/dlggeneral.cpp:233
+#: part/dlggeneral.cpp:293
+#, kde-format
+msgctxt "@info:tooltip Config dialog, general page"
+msgid "Defines the vertical spacing between pages in continuous mode."
+msgstr "Nosaka vertikālo atstarpi starp lapām nepārtrauktajā režīmā."
+
+#: part/dlggeneral.cpp:295
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Vertical page spacing:"
+msgstr "Vertikālā atstarpe starp lapām:"
+
+#: part/dlggeneral.cpp:300
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, custom zoom factor"
 msgid "%v%"
 msgstr "%v %"
 
-#: part/dlggeneral.cpp:237
+#: part/dlggeneral.cpp:304
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "100%"
 msgstr "100 %"
 
-#: part/dlggeneral.cpp:238
+#: part/dlggeneral.cpp:305
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Width"
 msgstr "Pilnā platumā"
 
-#: part/dlggeneral.cpp:239
+#: part/dlggeneral.cpp:306
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Page"
 msgstr "Ietilpināt lapu"
 
-#: part/dlggeneral.cpp:240
+#: part/dlggeneral.cpp:307
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Auto Fit"
 msgstr "Automātiski ietilpināt"
 
-#: part/dlggeneral.cpp:241
+#: part/dlggeneral.cpp:308
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Custom"
 msgstr "Pielāgots"
 
-#: part/dlggeneral.cpp:242
+#: part/dlggeneral.cpp:309
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid ""
@@ -3080,11 +3114,11 @@ msgstr ""
 "Nosaka noklusējuma tālummaiņas režīmu datnēm, kas nekad iepriekš nav "
 "atvērtas. Iepriekš atvērtām datnēm programma izmantos iepriekšējo tuvinājumu."
 
-#: part/dlggeneral.cpp:246
+#: part/dlggeneral.cpp:313
 #, kde-format
 msgctxt "label:listbox Config dialog, general page, default zoom"
 msgid "Default zoom:"
-msgstr "Noklusētais tuvinājums:"
+msgstr "Noklusējuma tuvinājums:"
 
 #: part/dlgperformance.cpp:26
 #, kde-format
@@ -3108,7 +3142,7 @@ msgstr "Zems"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, performance page, memory usage"
 msgid "Normal (default)"
-msgstr "Normāls (noklusējuma)"
+msgstr "Parasts (noklusējuma)"
 
 #: part/dlgperformance.cpp:37
 #, kde-format
@@ -3214,7 +3248,7 @@ msgstr "Pēc pēdējās lapas sākt no sākuma"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, presentation page, tap navigation"
 msgid "Tap left/right side to go back/forward"
-msgstr "Uzsist kreisajā/labajā pusē, lai ietu uz priekšu/atpakaļ"
+msgstr "Uzsist kreisajā/labajā pusē, lai ietu atpakaļ/uz priekšu"
 
 #: part/dlgpresentation.cpp:60
 #, kde-format
@@ -3400,7 +3434,7 @@ msgstr "Noslaucīt augšup"
 #, kde-format
 msgctxt "@label:listbox Config dialog, presentation page, transitions"
 msgid "Default transition:"
-msgstr "Noklusētā pāreja:"
+msgstr "Noklusējuma pāreja:"
 
 #: part/dlgpresentation.cpp:130
 #, kde-format
@@ -3426,7 +3460,7 @@ msgstr "Aktīvais ekrāns"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, presentation page, preferred screen"
 msgid "Default Screen"
-msgstr "Noklusētais ekrāns"
+msgstr "Noklusējuma ekrāns"
 
 #: part/dlgpresentation.cpp:178
 #, kde-format
@@ -3538,7 +3572,7 @@ msgstr "Skats"
 #, kde-format
 msgctxt "@action:button"
 msgid "Open"
-msgstr ""
+msgstr "Atvērt"
 
 #: part/embeddedfilesdialog.cpp:74
 #, kde-format
@@ -3583,12 +3617,89 @@ msgid "&View…"
 msgstr "&Skats…"
 
 #: part/embeddedfilesdialog.cpp:171
-#, fuzzy, kde-format
-#| msgctxt "%1 is the name of the file to save"
-#| msgid "&Save '%1'…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open…"
-msgstr "&Saglabāt „%1“…"
+msgstr "&Atvērt…"
+
+#: part/exportimagedialog.cpp:41
+#, kde-format
+msgid "PNG"
+msgstr "PNG"
+
+#: part/exportimagedialog.cpp:44
+#, kde-format
+msgid "Output path:"
+msgstr "Izvades ceļš:"
+
+#: part/exportimagedialog.cpp:48
+#, kde-format
+msgid "..."
+msgstr "..."
+
+#: part/exportimagedialog.cpp:50
+#, kde-format
+msgid ""
+"The images would be exported in a subfolder in this path of the same name as "
+"the file"
+msgstr ""
+"Attēli tiks eksportēti šī ceļa apakšmapē, kuras nosaukums ir tāds pats kā "
+"datnei"
+
+#: part/exportimagedialog.cpp:54
+#, kde-format
+msgid "Export range"
+msgstr "Eksportēt diapazonu"
+
+#: part/exportimagedialog.cpp:57
+#, kde-format
+msgid "Export all"
+msgstr "Eksportēt visu"
+
+#: part/exportimagedialog.cpp:59
+#, kde-format
+msgid "Pages from"
+msgstr "Lapas no"
+
+#: part/exportimagedialog.cpp:60
+#, kde-format
+msgid "to"
+msgstr "līdz"
+
+#: part/exportimagedialog.cpp:111
+#, kde-format
+msgid "Export"
+msgstr "Eksportēt"
+
+#: part/exportimagedialog.cpp:130
+#, kde-format
+msgid "Export Image"
+msgstr "Eksportēt attēlu"
+
+#: part/exportimagedialog.cpp:225
+#, kde-format
+msgid "Failed to save a file %1"
+msgstr "Neizdevās saglabāt datni %1"
+
+#: part/exportimagedialog.cpp:225 part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed"
+msgstr "Neizdevās"
+
+#: part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed creating folder to save images to: %1"
+msgstr "Neizdevās izveidot mapi attēlu saglabāšanai: %1"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Exporting images"
+msgstr "Eksportē attēlus"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Cancel"
+msgstr "Atcelt"
 
 #: part/fileprinterpreview.cpp:113
 #, kde-format
@@ -3658,23 +3769,23 @@ msgstr "No pašreizējās lapas"
 msgid "Find as you type"
 msgstr "Meklēt rakstīšanas laikā"
 
-#: part/formwidgets.cpp:874
+#: part/formwidgets.cpp:872
 #, kde-format
 msgid "All Files (*)"
 msgstr "Visas datnes (*)"
 
-#: part/formwidgets.cpp:1284
+#: part/formwidgets.cpp:1282
 #, kde-format
 msgctxt "Digital signature"
 msgid "Signature placeholder (Click to Sign)"
 msgstr "Paraksta lauks (klikšķiniet, lai parakstītu)"
 
-#: part/formwidgets.cpp:1350 part/signaturepanel.cpp:97
+#: part/formwidgets.cpp:1348 part/signaturepanel.cpp:97
 #, kde-format
 msgid "&Sign…"
 msgstr "&Parakstīt…"
 
-#: part/formwidgets.cpp:1354 part/signaturepropertiesdialog.cpp:43
+#: part/formwidgets.cpp:1352 part/signaturepropertiesdialog.cpp:43
 #, kde-format
 msgid "Signature Properties"
 msgstr "Paraksta īpašības"
@@ -3696,7 +3807,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "Regulārā izteiksme"
 
-#: part/layers.cpp:33 part/part.cpp:2331
+#: part/layers.cpp:33 part/part.cpp:2343
 #, kde-format
 msgid "Layers"
 msgstr "Slāņi"
@@ -3707,223 +3818,223 @@ msgctxt "Layouted like: '5 [pages] of 10'"
 msgid "of"
 msgstr "no"
 
-#: part/pageview.cpp:533
+#: part/pageview.cpp:729
 #, kde-format
 msgid "Zoom"
 msgstr "Tālummaiņa"
 
-#: part/pageview.cpp:545
+#: part/pageview.cpp:741
 #, kde-format
 msgid "Zoom to 100%"
 msgstr "Tuvināt līdz 100%"
 
-#: part/pageview.cpp:556
+#: part/pageview.cpp:752
 #, kde-format
 msgid "Rotate &Right"
-msgstr "Griezt pa &labi"
+msgstr "Pagriezt pa &labi"
 
-#: part/pageview.cpp:557
+#: part/pageview.cpp:753
 #, kde-format
 msgctxt "Rotate right"
 msgid "Right"
 msgstr "Pa labi"
 
-#: part/pageview.cpp:561
+#: part/pageview.cpp:757
 #, kde-format
 msgid "Rotate &Left"
-msgstr "Griezt pa &kreisi"
+msgstr "Pagriezt pa &kreisi"
 
-#: part/pageview.cpp:562
+#: part/pageview.cpp:758
 #, kde-format
 msgctxt "Rotate left"
 msgid "Left"
 msgstr "Pa kreisi"
 
-#: part/pageview.cpp:566
+#: part/pageview.cpp:762
 #, kde-format
 msgid "Original Orientation"
 msgstr "Sākotnējā orientācija"
 
-#: part/pageview.cpp:572
+#: part/pageview.cpp:768
 #, kde-format
 msgid "&Trim View"
 msgstr "&Apcirst skatu"
 
-#: part/pageview.cpp:576
+#: part/pageview.cpp:772
 #, kde-format
 msgid "&Trim Margins"
 msgstr "Ap&cirst apmales"
 
-#: part/pageview.cpp:583
+#: part/pageview.cpp:779
 #, kde-format
 msgid "Trim To &Selection"
 msgstr "Apcirst līdz &izvēlei"
 
-#: part/pageview.cpp:589
+#: part/pageview.cpp:785
 #, kde-format
 msgid "Fit &Width"
 msgstr "Pilnā &platumā"
 
-#: part/pageview.cpp:593
+#: part/pageview.cpp:789
 #, kde-format
 msgid "Fit &Page"
 msgstr "Visa &lapa"
 
-#: part/pageview.cpp:597
+#: part/pageview.cpp:793
 #, kde-format
 msgid "&Auto Fit"
 msgstr "&Automātiski ietilpināt"
 
-#: part/pageview.cpp:601
+#: part/pageview.cpp:797
 #, kde-format
 msgid "Fit Wi&ndow to Page"
 msgstr "&Mērogot logu pret lapu"
 
-#: part/pageview.cpp:608
+#: part/pageview.cpp:804
 #, kde-format
 msgid "&View Mode"
 msgstr "&Skata režīms"
 
-#: part/pageview.cpp:620
+#: part/pageview.cpp:816
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Single Page"
 msgstr "&Viena lapa"
 
-#: part/pageview.cpp:621
+#: part/pageview.cpp:817
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Facing Pages"
 msgstr "&Atvērums"
 
-#: part/pageview.cpp:622
+#: part/pageview.cpp:818
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Facing Pages (&Center First Page)"
 msgstr "Atvērums (&centrēt pirmo lapu)"
 
-#: part/pageview.cpp:625
+#: part/pageview.cpp:821
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Overview"
 msgstr "&Pārskats"
 
-#: part/pageview.cpp:637
+#: part/pageview.cpp:833
 #, kde-format
 msgid "&Continuous"
 msgstr "&Nepārtraukts"
 
-#: part/pageview.cpp:644
+#: part/pageview.cpp:840
 #, kde-format
 msgctxt "@action page layout"
 msgid "Use Right to Left Reading Direction"
 msgstr "Lasīšanas virziens no labās uz kreiso pusi"
 
-#: part/pageview.cpp:653
+#: part/pageview.cpp:849
 #, kde-format
 msgid "&Browse"
 msgstr "Pār&lūkot"
 
-#: part/pageview.cpp:661
+#: part/pageview.cpp:857
 #, kde-format
 msgid "&Zoom"
 msgstr "&Tuvināt/tālināt"
 
-#: part/pageview.cpp:681
+#: part/pageview.cpp:877
 #, kde-format
 msgid "Area &Selection"
 msgstr "&Zonas iezīmēšana"
 
-#: part/pageview.cpp:688
+#: part/pageview.cpp:884
 #, kde-format
 msgid "&Text Selection"
 msgstr "&Teksta iezīmēšana"
 
-#: part/pageview.cpp:695
+#: part/pageview.cpp:891
 #, kde-format
 msgid "T&able Selection"
 msgstr "T&abulu iezīmēšana"
 
-#: part/pageview.cpp:702
+#: part/pageview.cpp:898
 #, kde-format
 msgid "&Magnifier"
 msgstr "&Palielinātājs"
 
-#: part/pageview.cpp:711
+#: part/pageview.cpp:907
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tools"
 msgstr "Iezīmēšanas rīki"
 
-#: part/pageview.cpp:737
+#: part/pageview.cpp:933
 #, kde-format
 msgid "Digitally &Sign…"
 msgstr "Digitāli &parakstīt…"
 
-#: part/pageview.cpp:743
+#: part/pageview.cpp:939
 #, kde-format
 msgid "Speak Whole Document"
 msgstr "Izrunāt visu dokumentu"
 
-#: part/pageview.cpp:748
+#: part/pageview.cpp:944
 #, kde-format
 msgid "Speak From Current Page"
 msgstr "Izrunāt no atvērtās lapas"
 
-#: part/pageview.cpp:753
+#: part/pageview.cpp:949
 #, kde-format
 msgid "Speak Current Page"
 msgstr "Izrunāt atvērto lapu"
 
-#: part/pageview.cpp:758
+#: part/pageview.cpp:954
 #, kde-format
 msgid "Stop Speaking"
 msgstr "Apturēt izrunāšanu"
 
-#: part/pageview.cpp:763
+#: part/pageview.cpp:959
 #, kde-format
 msgid "Pause/Resume Speaking"
 msgstr "Pauzēt/turpināt runāšanu"
 
-#: part/pageview.cpp:775
+#: part/pageview.cpp:971
 #, kde-format
 msgid "Scroll Up"
 msgstr "Ritināt augšup"
 
-#: part/pageview.cpp:781
+#: part/pageview.cpp:977
 #, kde-format
 msgid "Scroll Down"
 msgstr "Ritināt lejup"
 
-#: part/pageview.cpp:787
+#: part/pageview.cpp:983
 #, kde-format
 msgid "Scroll Page Up"
 msgstr "Ritināt lapu augšup"
 
-#: part/pageview.cpp:793
+#: part/pageview.cpp:989
 #, kde-format
 msgid "Scroll Page Down"
 msgstr "Ritināt lapu lejup"
 
-#: part/pageview.cpp:799
+#: part/pageview.cpp:995
 #, kde-format
 msgid "Show Forms"
-msgstr "Rādīt formas"
+msgstr "Rādīt veidlapas"
 
-#: part/pageview.cpp:1311
+#: part/pageview.cpp:1512
 #, kde-format
 msgid " Loaded a one-page document."
 msgid_plural " Loaded a %1-page document."
-msgstr[0] " Ielādēts %1 lapu garš dokuments."
-msgstr[1] " Ielādēts %1 lapas garš dokuments."
+msgstr[0] " Ielādēts %1 lapas garš dokuments."
+msgstr[1] " Ielādēts %1 lapu garš dokuments."
 msgstr[2] " Ielādēts %1 lapu garš dokuments."
 
-#: part/pageview.cpp:2582
+#: part/pageview.cpp:2792
 #, kde-format
 msgid "Copy Table Contents to Clipboard"
 msgstr "Tabulas saturu kopēt uz starpliktuvi"
 
-#: part/pageview.cpp:2932
+#: part/pageview.cpp:3142
 #, kde-format
 msgid "Text (1 character)"
 msgid_plural "Text (%1 characters)"
@@ -3931,83 +4042,82 @@ msgstr[0] "Teksts (%1 rakstzīme)"
 msgstr[1] "Teksts (%1 rakstzīmes)"
 msgstr[2] "Teksts (%1 rakstzīmju)"
 
-#: part/pageview.cpp:2933 part/pageview.cpp:2955
+#: part/pageview.cpp:3143 part/pageview.cpp:3165
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "Kopēt uz starpliktuvi"
 
-#: part/pageview.cpp:2935 part/pageview.cpp:3154 part/part.cpp:843
-#, fuzzy, kde-format
-#| msgid "Copy Text to Clipboard"
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:841
+#, kde-format
 msgid "Copy Text (Without line breaks)"
-msgstr "Kopēt tekstu uz starpliktuvi"
+msgstr "Kopēt tekstu (bez rindu pārnesumiem)"
 
-#: part/pageview.cpp:2946 part/pageview.cpp:3158
+#: part/pageview.cpp:3156 part/pageview.cpp:3368
 #, kde-format
 msgid "Speak Text"
 msgstr "Izrunāt tekstu"
 
-#: part/pageview.cpp:2954
+#: part/pageview.cpp:3164
 #, kde-format
 msgid "Image (%1 × %2 pixels)"
 msgstr "Attēls (%1 × %2 pikseļi)"
 
-#: part/pageview.cpp:2956
+#: part/pageview.cpp:3166
 #, kde-format
 msgid "Save to File…"
 msgstr "Saglabāt datnē…"
 
-#: part/pageview.cpp:2976
+#: part/pageview.cpp:3186
 #, kde-format
 msgid "Image [%1 × %2] copied to clipboard."
 msgstr "Attēls [%1 × %2] ir iekopēts starpliktuvē."
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Save file"
 msgstr "Saglabāt datni"
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Images (*.png *.jpeg)"
 msgstr "Attēli (*.png *.jpeg)"
 
-#: part/pageview.cpp:2981
+#: part/pageview.cpp:3191
 #, kde-format
 msgid "File not saved."
 msgstr "Datne nav saglabāta."
 
-#: part/pageview.cpp:2992
+#: part/pageview.cpp:3202
 #, kde-format
 msgid "Image [%1 × %2] saved to %3 file."
 msgstr "Attēls [%1 × %2] ir saglabāts datnē „%3“."
 
-#: part/pageview.cpp:3153
+#: part/pageview.cpp:3363
 #, kde-format
 msgid "Copy Text"
 msgstr "Kopēt tekstu"
 
-#: part/pageview.cpp:3176
+#: part/pageview.cpp:3386
 #, kde-format
 msgid "Go to '%1'"
 msgstr "Iet uz „%1“"
 
-#: part/pageview.cpp:4207 part/part.cpp:3218
+#: part/pageview.cpp:4433 part/part.cpp:3230
 #, kde-format
 msgid "Fit Width"
 msgstr "Pilnā platumā"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Fit Page"
 msgstr "Ietilpināt lapu"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Auto Fit"
 msgstr "Automātiski ietilpināt"
 
-#: part/pageview.cpp:4230
+#: part/pageview.cpp:4456
 #, kde-format
 msgctxt ""
 "Zoom percentage value %1 will be replaced by the actual zoom factor value, "
@@ -4016,69 +4126,58 @@ msgctxt ""
 msgid "%1%"
 msgstr "%1%"
 
-#: part/pageview.cpp:4513
+#: part/pageview.cpp:4809
 #, kde-format
 msgid "Search for '%1' with"
 msgstr "Meklēt „%1“ ar"
 
-#: part/pageview.cpp:4527
+#: part/pageview.cpp:4823
 #, kde-format
 msgid "Configure Web Shortcuts…"
-msgstr "Pārvaldīt tīmekļa saīsnes…"
+msgstr "Konfigurēt tīmekļa saīsnes…"
 
-#: part/pageview.cpp:4553
+#: part/pageview.cpp:4849
 #, kde-format
 msgid "Follow This Link"
 msgstr "Atvērt šo saiti"
 
-#: part/pageview.cpp:4556
-#, kde-format
-msgid "Play this Sound"
-msgstr "Atskaņot skaņu"
-
-#: part/pageview.cpp:4558
-#, kde-format
-msgid "Stop Sound"
-msgstr "Apturēt skaņu"
-
-#: part/pageview.cpp:4564
+#: part/pageview.cpp:4860
 #, kde-format
 msgid "Copy Link Address"
 msgstr "Kopēt saites adresi"
 
-#: part/pageview.cpp:4621
+#: part/pageview.cpp:4917
 #, kde-format
 msgid "Search for '%1' in this document"
 msgstr "Meklēt „%1“ šajā dokumentā"
 
-#: part/pageview.cpp:5153
+#: part/pageview.cpp:5450
 #, kde-format
 msgid "Welcome"
 msgstr "Laipni lūdzam"
 
-#: part/pageview.cpp:5279
+#: part/pageview.cpp:5571
 #, kde-format
 msgid "Select zooming area. Right-click to zoom out."
 msgstr ""
-"Izvēlieties tālummaiņas apgabalu. Ar peles labās pogas klikšķi varat "
-"attālināt (samazināt)."
+"Izvēlieties tālummaiņas apgabalu. Ar peles labās pogas klikšķi varat tālināt."
 
-#: part/pageview.cpp:5294
+#: part/pageview.cpp:5586
 #, kde-format
 msgid "Click to see the magnified view."
 msgstr "Klikšķiniet, lai skatītu palielinātu skatu."
 
-#: part/pageview.cpp:5311
+#: part/pageview.cpp:5603
 #, kde-format
 msgid "Draw a rectangle around the text/graphics to copy."
 msgstr "Apvelciet taisnstūri ap tekstu/grafiku, ko vēlaties nokopēt."
 
-#: part/pageview.cpp:5327
+#: part/pageview.cpp:5619
 #, kde-format
 msgid "Select text"
 msgstr "Iezīmēt tekstu"
 
-#: part/pageview.cpp:5343
+#: part/pageview.cpp:5635
 #, kde-format
 msgid ""
 "Draw a rectangle around the table, then click near edges to divide up; press "
@@ -4087,7 +4186,7 @@ msgstr ""
 "Apvelciet taisnstūri ap tabulu, tad noklikšķiniet netālu no malām, lai "
 "veiktu sadalīšanu; nospiediet „Esc“, lai notīrītu."
 
-#: part/pageview.cpp:5358 part/pageview.cpp:5366
+#: part/pageview.cpp:5650 part/pageview.cpp:5658
 #, kde-format
 msgid ""
 "All your signing certificates are invalid. In case signing worked before, "
@@ -4096,17 +4195,17 @@ msgstr ""
 "Visi jūsu parakstīšanas sertifikāti ir nederīgi. Gadījumā, ja parakstīšana "
 "agrāk strādāja, pārbaudiet derīguma datumus."
 
-#: part/pageview.cpp:5359
+#: part/pageview.cpp:5651
 #, kde-format
 msgid "No valid certificates"
-msgstr "Bez derīga sertifikāta"
+msgstr "Nav derīgu sertifikātu"
 
-#: part/pageview.cpp:5360 part/pageview.cpp:5375
+#: part/pageview.cpp:5652 part/pageview.cpp:5667
 #, kde-format
 msgid "Open Certificate Manager"
-msgstr "Atvērt sertifikāta pārvaldnieku"
+msgstr "Atvērt sertifikātu pārvaldnieku"
 
-#: part/pageview.cpp:5371
+#: part/pageview.cpp:5663
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>Launch Certificate Manager "
@@ -4114,37 +4213,38 @@ msgid ""
 "section about <a href=\"%1\">Adding Digital Signatures</a> in the manual."
 msgstr ""
 "Nav pieejami parakstīšanas sertifikāti.<br/>Lai importētu vai pārvaldītu "
-"sertifikātus, ieslēdziet sertifikātu pārvaldnieku<br/>Lai iegūtu vairāk "
+"sertifikātus, palaidiet sertifikātu pārvaldnieku<br/>Lai iegūtu vairāk "
 "informācijas, lasiet rokasgrāmatas sadaļu <a href=\"%1\">Digitālo parakstu "
-"pievienošana</a>"
+"pievienošana</a>."
 
-#: part/pageview.cpp:5374 part/pageview.cpp:5386
+#: part/pageview.cpp:5666 part/pageview.cpp:5678
 #, kde-format
 msgid "No certificates found"
 msgstr "Sertifikāti nav atrasti"
 
-#: part/pageview.cpp:5384
+#: part/pageview.cpp:5676
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>For more information, "
 "please see the section about <a href=\"%1\">Adding Digital Signatures</a> in "
 "the manual."
 msgstr ""
-"Nav pieejami paraksta sertifikāti<br/>Lai iegūtu vairāk informācijas, lasiet "
-"rokasgrāmatas sadaļu <a href=\"%1\">Digitālo parakstu pievienošana</a>"
+"Nav pieejami parakstīšanas sertifikāti.<br/>Lai iegūtu vairāk informācijas, "
+"lasiet rokasgrāmatas sadaļu <a href=\"%1\">Digitālo parakstu pievienošana</"
+"a>."
 
-#: part/pageview.cpp:5409
+#: part/pageview.cpp:5699
 #, kde-format
 msgid "You have unsaved changes. Please save the document before signing it."
 msgstr ""
 "Jums ir nesaglabātas izmaiņas. Pirms parakstīšanas dokuments ir jāsaglabā."
 
-#: part/pageview.cpp:5432
+#: part/pageview.cpp:5722
 #, kde-format
 msgid "Draw a rectangle to insert the signature field"
-msgstr "Iezīmējiet četrstūri, lai ievietotu paraksta lauciņu"
+msgstr "Uzzīmējiet taisnstūri, lai ievietotu paraksta lauku"
 
-#: part/pageview.cpp:5582
+#: part/pageview.cpp:5872
 #, kde-format
 msgid "Draw a rectangle around the page area you wish to keep visible"
 msgstr "Apvelciet taisnstūri ap vietu lapā, kuru vēlaties paturēt redzamu"
@@ -4159,7 +4259,7 @@ msgstr "Jauna teksta piezīme"
 msgid "Text of the new note:"
 msgstr "Jaunās piezīmes teksts:"
 
-#: part/pageviewannotator.cpp:409
+#: part/pageviewannotator.cpp:408
 #, kde-format
 msgid ""
 "Signed by: %1\n"
@@ -4170,129 +4270,105 @@ msgstr ""
 "\n"
 "Datums: %2"
 
-#: part/pageviewannotator.cpp:486
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"A signature of this size may be too small to read. If you would like to "
-"create a potentially more readable signature, press <interface>Start over</"
-"interface> and draw a bigger rectangle."
-msgstr ""
-"Šādu mazu parakstu var būt grūtības izlasīt. Ja vēlaties izveidot, "
-"iespējams, izlasāmāku parakstu, spiediet <interface>Sākt no sākuma</"
-"interface> un iezīmējiet lielāku četrstūri."
-
-#: part/pageviewannotator.cpp:488
-#, kde-format
-msgctxt "@action:button"
-msgid "Start Over"
-msgstr "Sākt no sākuma"
-
-#: part/pageviewannotator.cpp:489
-#, kde-format
-msgctxt "@action:button"
-msgid "Sign"
-msgstr "Parakstīt"
-
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name"
 msgstr "Autora vārds"
 
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name for the annotation:"
 msgstr "Autora vārds anotācijām:"
 
-#: part/pageviewannotator.cpp:1395
+#: part/pageviewannotator.cpp:1254
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw an ellipse (drag to select a zone)"
-msgstr "Iezīmējiet elipsi (klikšķiniet un velciet)"
+msgstr "Zīmēt elipsi (velciet, lai atlasītu apgabalu)"
 
-#: part/pageviewannotator.cpp:1397
+#: part/pageviewannotator.cpp:1256
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Highlight text"
-msgstr "Izcelts teksts"
+msgstr "Izcelt tekstu"
 
-#: part/pageviewannotator.cpp:1399
+#: part/pageviewannotator.cpp:1258
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a freehand line"
 msgstr "Zīmēt brīvas formas līniju"
 
-#: part/pageviewannotator.cpp:1401
+#: part/pageviewannotator.cpp:1260
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Inline Text Annotation (drag to select a zone)"
 msgstr "Iegulta teksta anotēšana (klikšķiniet un velciet)"
 
-#: part/pageviewannotator.cpp:1403
+#: part/pageviewannotator.cpp:1262
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a pop-up note"
 msgstr "Ievietot izlecošu piezīmi"
 
-#: part/pageviewannotator.cpp:1405
+#: part/pageviewannotator.cpp:1264
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a polygon (click on the first point to close it)"
 msgstr "Zīmēt daudzstūri (nospiediet uz pirmā punkta, lai to pabeigtu)"
 
-#: part/pageviewannotator.cpp:1407
+#: part/pageviewannotator.cpp:1266
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a rectangle"
 msgstr "Zīmēt taisnstūri"
 
-#: part/pageviewannotator.cpp:1409
+#: part/pageviewannotator.cpp:1268
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Squiggle text"
-msgstr "Teksts ar vilnīti"
+msgstr "Pasvītrot tekstu ar vilnīti"
 
-#: part/pageviewannotator.cpp:1411
+#: part/pageviewannotator.cpp:1270
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a stamp symbol"
 msgstr "Uzlikt spiedogu"
 
-#: part/pageviewannotator.cpp:1413
+#: part/pageviewannotator.cpp:1272
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a straight line"
 msgstr "Zīmēt taisnu līniju"
 
-#: part/pageviewannotator.cpp:1415
+#: part/pageviewannotator.cpp:1274
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Strike out text"
-msgstr "Pārsvītrots teksts"
+msgstr "Pārsvītrot tekstu"
 
-#: part/pageviewannotator.cpp:1417
+#: part/pageviewannotator.cpp:1276
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Underline text"
-msgstr "Pasvītrots teksts"
+msgstr "Pasvītrot tekstu"
 
-#: part/pageviewannotator.cpp:1419
+#: part/pageviewannotator.cpp:1278
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Typewriter Annotation (drag to select a zone)"
 msgstr "Rakstāmmašīnas anotēšana (klikšķiniet un velciet apgabalu)"
 
-#: part/pageviewannotator.cpp:1478
+#: part/pageviewannotator.cpp:1337
 #, kde-format
 msgid "Highlighter"
 msgstr "Izcelšanas rīks"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Add favorite annotation"
-msgstr "Pievienojiet iecienītāko anotāciju"
+msgstr "Pievienot iecienītu anotāciju"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Custom annotation name:"
 msgstr "Pielāgotās anotācijas nosaukums:"
@@ -4352,8 +4428,8 @@ msgid ""
 "<br/>Please save to a file in order to move them if you want to continue to "
 "edit the document."
 msgstr ""
-"Šis dokuments satur anotācijas vai formas lauku datus, kas ir saglabāti "
-"iekšēji ar vecāku „Okular“ versiju. Iekšējā saglabāšana <b>vairs netiek "
+"Šis dokuments satur anotācijas vai veidlapas lauku datus, kas ir saglabāti "
+"iekšēji ar iepriekšējo „Okular“ versiju. Iekšējā saglabāšana <b>vairs netiek "
 "atbalstīta</b>.<br/>Ja vēlaties turpināt rediģēt šo dokumentu, saglabājiet "
 "to datnē, lai šo informāciju pārvietotu."
 
@@ -4374,215 +4450,215 @@ msgid ""
 "This document has elements that might be hidden or shown differently when "
 "printed. For important documents, please verify both."
 msgstr ""
+"Šajā dokumentā ir elementi, kas drukājot var tikt paslēpti vai parādīti "
+"citādi. Svarīgiem dokumentiem, lūdzu, pārbaudiet abus variantus."
 
-#: part/part.cpp:480
+#: part/part.cpp:479
 #, kde-format
 msgid ""
 "Signing in progress. You can adjust the position and size of the signature"
 msgstr "Notiek parakstīšana. Varat pielāgot paraksta novietojumu un izmēru"
 
-#: part/part.cpp:482
+#: part/part.cpp:481
 #, kde-format
 msgctxt "@action:button finish the signing process"
 msgid "Finish Signing"
 msgstr "Pabeigt parakstīšanu"
 
-#: part/part.cpp:655
+#: part/part.cpp:651
 #, kde-format
 msgctxt "Previous page"
 msgid "Previous"
 msgstr "Iepriekšējā"
 
-#: part/part.cpp:656
+#: part/part.cpp:652
 #, kde-format
 msgid "Go back to the Previous Page"
 msgstr "Iet atpakaļ uz iepriekšējo lapu"
 
-#: part/part.cpp:657
+#: part/part.cpp:653
 #, kde-format
 msgid "Moves to the previous page of the document"
 msgstr "Doties uz iepriekšējo dokumenta lapu"
 
-#: part/part.cpp:664
+#: part/part.cpp:660
 #, kde-format
 msgctxt "Next page"
 msgid "Next"
 msgstr "Nākamā"
 
-#: part/part.cpp:665
+#: part/part.cpp:661
 #, kde-format
 msgid "Advance to the Next Page"
 msgstr "Iet uz nākamo lapu"
 
-#: part/part.cpp:666
+#: part/part.cpp:662
 #, kde-format
 msgid "Moves to the next page of the document"
 msgstr "Doties uz nākamo dokumenta lapu"
 
-#: part/part.cpp:674
+#: part/part.cpp:670
 #, kde-format
 msgid "Beginning of the document"
 msgstr "Dokumenta sākums"
 
-#: part/part.cpp:675
+#: part/part.cpp:671
 #, kde-format
 msgid "Moves to the beginning of the document"
 msgstr "Doties uz dokumenta sākumu"
 
-#: part/part.cpp:679
+#: part/part.cpp:675
 #, kde-format
 msgid "End of the document"
 msgstr "Dokumenta beigas"
 
-#: part/part.cpp:680
+#: part/part.cpp:676
 #, kde-format
 msgid "Moves to the end of the document"
 msgstr "Doties uz dokumenta beigām"
 
-#: part/part.cpp:694
+#: part/part.cpp:690
 #, kde-format
 msgid "Rename the current bookmark"
 msgstr "Pārdēvēt pašreizējo grāmatzīmi"
 
-#: part/part.cpp:698
+#: part/part.cpp:694
 #, kde-format
 msgid "Previous Bookmark"
 msgstr "Iepriekšējā grāmatzīme"
 
-#: part/part.cpp:700
+#: part/part.cpp:696
 #, kde-format
 msgid "Go to the previous bookmark"
 msgstr "Iet uz iepriekšējo grāmatzīmi"
 
-#: part/part.cpp:704
+#: part/part.cpp:700
 #, kde-format
 msgid "Next Bookmark"
 msgstr "Nākamā grāmatzīme"
 
-#: part/part.cpp:706
+#: part/part.cpp:702
 #, kde-format
 msgid "Go to the next bookmark"
 msgstr "Iet uz nākamo grāmatzīmi"
 
-#: part/part.cpp:736
+#: part/part.cpp:732
 #, kde-format
 msgid "Configure Okular…"
 msgstr "Konfigurēt „Okular“…"
 
-#: part/part.cpp:739
+#: part/part.cpp:735
 #, kde-format
 msgid "Configure Viewer…"
 msgstr "Konfigurēt skatītāju…"
 
-#: part/part.cpp:774
+#: part/part.cpp:771
 #, kde-format
 msgid "About Backend"
 msgstr "Par aizmugursistēmu"
 
-#: part/part.cpp:779
+#: part/part.cpp:776
 #, kde-format
 msgid "Reloa&d"
 msgstr "Pārlā&dēt"
 
-#: part/part.cpp:781
+#: part/part.cpp:778
 #, kde-format
 msgid "Reload the current document from disk."
 msgstr "Pārlādēt aktīvo dokumentu no diska."
 
-#: part/part.cpp:787
+#: part/part.cpp:784
 #, kde-format
 msgid "Close &Find Bar"
 msgstr "Aizvērt &meklēšanas joslu"
 
-#: part/part.cpp:792
+#: part/part.cpp:789
 #, kde-format
 msgid "Page Number"
 msgstr "Lapas numurs"
 
-#: part/part.cpp:796
+#: part/part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Configure Color Modes…"
-msgstr "Pārvaldīt krāsu režīmus…"
+msgstr "Konfigurēt krāsu režīmus…"
 
-#: part/part.cpp:835 part/part.cpp:3223
-#, fuzzy, kde-format
-#| msgctxt "Change an annotation's size"
-#| msgid "adjust annotation"
+#: part/part.cpp:833 part/part.cpp:3235
+#, kde-format
 msgid "Paste Annotation"
-msgstr "pielāgot anotāciju"
+msgstr "Ielīmēt anotāciju"
 
-#: part/part.cpp:853
+#: part/part.cpp:851
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "Iezīmēt visu tekstu šajā lapā"
 
-#: part/part.cpp:866
+#: part/part.cpp:864
 #, kde-format
 msgid "Show S&idebar"
 msgstr "Rādīt &sānjoslu"
 
-#: part/part.cpp:875
+#: part/part.cpp:873
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "Rādīt la&pas joslu"
 
-#: part/part.cpp:881
+#: part/part.cpp:879
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "Rādīt &parakstu paneli"
 
-#: part/part.cpp:892
+#: part/part.cpp:890
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&Iegultās datnes"
 
-#: part/part.cpp:898
+#: part/part.cpp:896
 #, kde-format
 msgid "E&xport As"
 msgstr "&Eksportēt kā"
 
-#: part/part.cpp:910
+#: part/part.cpp:913
 #, kde-format
 msgid "S&hare"
 msgstr "&Kopīgot"
 
-#: part/part.cpp:919
+#: part/part.cpp:922
 #, kde-format
 msgid "P&resentation"
 msgstr "P&rezentācija"
 
-#: part/part.cpp:926
+#: part/part.cpp:929
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "Atvērt &saturošo mapi"
 
-#: part/part.cpp:940
+#: part/part.cpp:943
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "&Importēt „PostScript“ kā PDF…"
 
-#: part/part.cpp:944
+#: part/part.cpp:947
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "Pārslēgt melnā ekrāna režīmu"
 
-#: part/part.cpp:952
+#: part/part.cpp:955
 #, kde-format
 msgid "Erase Drawing"
 msgstr "Dzēst zīmējumu"
 
-#: part/part.cpp:957
+#: part/part.cpp:960
 #, kde-format
 msgid "Configure Annotations…"
-msgstr "Pārvaldīt anotācijas…"
+msgstr "Konfigurēt anotācijas…"
 
-#: part/part.cpp:962
+#: part/part.cpp:965
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "Atskaņot/pauzēt prezentāciju"
 
-#: part/part.cpp:1118
+#: part/part.cpp:1117
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4593,27 +4669,27 @@ msgstr ""
 "saglabāt.\n"
 "Visas veiktās modifikācijas pazudīs pēc „Okular“ aizvēršanas."
 
-#: part/part.cpp:1119
+#: part/part.cpp:1118
 #, kde-format
 msgid "Document can't be saved"
 msgstr "Dokumentu nevar saglabāt"
 
-#: part/part.cpp:1148
+#: part/part.cpp:1147
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "Neizdevās atvērt „%1“ (%2) "
 
-#: part/part.cpp:1201
+#: part/part.cpp:1200
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "%1 ielāde ir atcelta."
 
-#: part/part.cpp:1217
+#: part/part.cpp:1216
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "Neizdevās atvērt %1. Iemesls: %2"
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4621,55 +4697,54 @@ msgid ""
 msgstr ""
 "Nav atrasta programma „ps2pdf“, kas „Okular“ ir vajadzīga PS datņu importam."
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "neizdevās atrast ps2pdf"
 
-#: part/part.cpp:1316
+#: part/part.cpp:1315
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "„PostScript“ datnes (%1)"
 
-#: part/part.cpp:1332
+#: part/part.cpp:1330
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "Importē PS datni kā PDF (tas var prasīt kādu laiku)…"
 
-#: part/part.cpp:1464
-#, fuzzy, kde-format
-#| msgid "Please enter the password to read the document:"
+#: part/part.cpp:1462
+#, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
-msgstr "Ievadiet paroli, lai atvērtu šo dokumentu:"
+msgstr "Ievadiet paroli, lai atvērtu dokumentu: %1"
 
-#: part/part.cpp:1466
-#, fuzzy, kde-format
-#| msgid "Incorrect password. Try again:"
+#: part/part.cpp:1464
+#, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
-msgstr "Parole nav pareiza. Mēģiniet vēlreiz:"
+msgstr "Parole nav pareiza. Mēģiniet vēlreiz: %1"
 
-#: part/part.cpp:1477
+#: part/part.cpp:1475
 #, kde-format
 msgid "Document Password"
 msgstr "Dokumenta parole"
 
-#: part/part.cpp:1600
+#: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
-msgstr "Šim dokumentam ir XFA formas lauki, kas šobrīd <b>nav atbalstītas</b>."
+msgstr ""
+"Šim dokumentam ir XFA veidlapas, kas pašlaik <b>netiek atbalstītas</b>."
 
-#: part/part.cpp:1607
+#: part/part.cpp:1605
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
 "View -> Show Forms."
 msgstr ""
-"Šis dokuments satur formas. Lai ar tām darbotos, nospiediet uz pogas vai "
-"izmantojiet „Skats —> Rādīt formas“."
+"Šis dokuments satur veidlapas. Lai ar tām darbotos, nospiediet uz pogas vai "
+"izmantojiet „Skats —> Rādīt veidlapas“."
 
-#: part/part.cpp:1624
+#: part/part.cpp:1622
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4678,36 +4753,36 @@ msgstr ""
 "Šim dokumentam ir izslēgtas visas rediģēšanas un interaktīvās iespējas. Lai "
 "dokumentu rediģētu, saglabājiet tā kopiju un atveriet to no jauna."
 
-#: part/part.cpp:1743
+#: part/part.cpp:1754
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
 "Leave normal mode and enter presentation mode?"
 msgstr ""
 "Šis dokuments pieprasa, lai tiktu parādīts pilnekrāna režīmā.\n"
-"Vai tiešām vēlaties atstāt normālo režīmu un ieslēgt prezentācijas režīmu?"
+"Vai tiešām vēlaties atstāt parasto režīmu un ieslēgt prezentācijas režīmu?"
 
-#: part/part.cpp:1745
+#: part/part.cpp:1756
 #, kde-format
 msgid "Request to Change Viewing Mode"
-msgstr "Pieprasījuma mainīt skata režīmu"
+msgstr "Pieprasījums mainīt skata režīmu"
 
-#: part/part.cpp:1746
+#: part/part.cpp:1757
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "Ieiet prezentācijas režīmā"
 
-#: part/part.cpp:1747
+#: part/part.cpp:1758
 #, kde-format
 msgid "Deny Request"
 msgstr "Noraidīt pieprasījumu"
 
-#: part/part.cpp:1837
+#: part/part.cpp:1848
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "Neizdevās atvērt %1. %2"
 
-#: part/part.cpp:1867
+#: part/part.cpp:1878
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4717,26 +4792,26 @@ msgid ""
 "reloading the file?"
 msgstr ""
 "Datne <filename>%1</filename> satur nesaglabātas izmaiņas, bet to ir "
-"izmanījusi cita programma. Tās pārlādēšana nomainīs nesaglabātās izmaiņas ar "
-"tām, ko ir veikusi cita programma.<nl/><nl/>Vai vēlaties turpināt pārlādēt "
-"datni?"
+"izmainījusi cita programma. Tās pārlādēšana nomainīs nesaglabātās izmaiņas "
+"ar tām, ko ir veikusi cita programma.<nl/><nl/>Vai vēlaties turpināt "
+"pārlādēt datni?"
 
-#: part/part.cpp:1871 part/part.cpp:1881
+#: part/part.cpp:1882 part/part.cpp:1892
 #, kde-format
 msgid "File Changed"
 msgstr "Datne ir mainīta"
 
-#: part/part.cpp:1872
+#: part/part.cpp:1883
 #, kde-format
 msgid "Continue Reloading"
 msgstr "Turpināt pārlādēšanu"
 
-#: part/part.cpp:1873
+#: part/part.cpp:1884
 #, kde-format
 msgid "Abort Reloading"
 msgstr "Atcelt pārlādēšanu"
 
-#: part/part.cpp:1877
+#: part/part.cpp:1888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4746,31 +4821,31 @@ msgid ""
 "the file?"
 msgstr ""
 "Datne <filename>%1</filename> satur nesaglabātas izmaiņas, bet to ir "
-"izmanījusi cita programma. Tās aizvēršana nomainīs nesaglabātās izmaiņas ar "
-"tām, ko ir veikusi cita programma.<nl/><nl/>Vai vēlaties turpināt pārlādēt "
+"izmainījusi cita programma. Tās aizvēršana nomainīs nesaglabātās izmaiņas ar "
+"tām, ko ir veikusi cita programma.<nl/><nl/>Vai vēlaties turpināt aizvērt "
 "datni?"
 
-#: part/part.cpp:1882
+#: part/part.cpp:1893
 #, kde-format
 msgid "Continue Closing"
 msgstr "Turpināt aizvēršanu"
 
-#: part/part.cpp:1883
+#: part/part.cpp:1894
 #, kde-format
 msgid "Abort Closing"
 msgstr "Atcelt aizvēršanu"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr "Vai vēlaties saglabāt vai noraidīt veiktās izmaiņas datnē „%1“?"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Close Document"
 msgstr "Aizvērt dokumentu"
 
-#: part/part.cpp:2022
+#: part/part.cpp:2036
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
@@ -4779,68 +4854,68 @@ msgstr ""
 "Šī saite rāda uz dokumenta aizvēršanas darbību un tas nestrādā, izmantojot "
 "iegulto skatītāju."
 
-#: part/part.cpp:2028
+#: part/part.cpp:2042
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
 "the embedded viewer."
 msgstr ""
-"Šī saite rāda uz programmas aizvēršanas darbību un tas nestrādā, izmantojot "
+"Šī saite rāda uz lietotnes aizvēršanas darbību un tas nestrādā, izmantojot "
 "iegulto skatītāju."
 
-#: part/part.cpp:2120 part/part.cpp:2142
+#: part/part.cpp:2134 part/part.cpp:2154
 #, kde-format
 msgid "Reloading the document…"
 msgstr "Pārlādē dokumentu…"
 
-#: part/part.cpp:2311 part/toc.cpp:36
+#: part/part.cpp:2323 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "Saturs"
 
-#: part/part.cpp:2340 part/signaturepanel.cpp:45
+#: part/part.cpp:2352 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "Paraksti"
 
-#: part/part.cpp:2367
+#: part/part.cpp:2379
 #, kde-format
 msgid "Go to Page"
 msgstr "Iet uz lapu"
 
-#: part/part.cpp:2390
+#: part/part.cpp:2402
 #, kde-format
 msgid "&Page:"
 msgstr "&Lapa:"
 
-#: part/part.cpp:2483
+#: part/part.cpp:2495
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "Ievadiet grāmatzīmes jauno nosaukumu:"
 
-#: part/part.cpp:2529
+#: part/part.cpp:2541
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "Pārdēvēt šo grāmatzīmi"
 
-#: part/part.cpp:2532
+#: part/part.cpp:2544
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "Noņemt šo grāmatzīmi"
 
-#: part/part.cpp:2618 part/part.cpp:2619 part/part.cpp:3535
-#: part/signaturepartutils.cpp:273
+#: part/part.cpp:2630 part/part.cpp:2631 part/part.cpp:3585
+#: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2626 part/revisionviewer.cpp:44
+#: part/part.cpp:2638 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "Saglabāt kā"
 
-#: part/part.cpp:2643
+#: part/part.cpp:2655
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4850,18 +4925,18 @@ msgstr ""
 "ar paplašinājumu „%1“. Tas nav atļauts, vai vēlaties izvēlēties jaunu "
 "nosaukumu?"
 
-#: part/part.cpp:2644
+#: part/part.cpp:2656
 #, kde-format
 msgid "Unsupported extension"
-msgstr "Neatbalstīts pagarinājums"
+msgstr "Neatbalstīts paplašinājums"
 
-#: part/part.cpp:2645
+#: part/part.cpp:2657
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
-msgstr "Izvēlieties jaunu nosaukumu"
+msgstr "Izvēlēties jaunu nosaukumu"
 
-#: part/part.cpp:2688
+#: part/part.cpp:2700
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4869,21 +4944,21 @@ msgid ""
 "you save now, any changes made in the other program will be lost. Are you "
 "sure you want to continue?"
 msgstr ""
-"Datni <filename>%1</filename> ir izmainījusi citu programma. Ja tagad "
+"Datni <filename>%1</filename> ir izmainījusi cita programma. Ja tagad "
 "saglabāsiet, tad šīs citas programmas veiktās izmaiņas būs zudušas. Vai "
 "tiešām vēlaties turpināt?"
 
-#: part/part.cpp:2691 part/part.cpp:2710 part/part.cpp:2762
+#: part/part.cpp:2703 part/part.cpp:2722 part/part.cpp:2774
 #, kde-format
 msgid "Save - Warning"
 msgstr "Saglabāt — brīdinājums"
 
-#: part/part.cpp:2693
+#: part/part.cpp:2705
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "Saglabāt kopiju citur"
 
-#: part/part.cpp:2709
+#: part/part.cpp:2721
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -4894,12 +4969,12 @@ msgstr ""
 "tiks lūgts vēlreiz ievadīt paroli, kā arī būs zudusi atsaukšanas vēsture.<br/"
 ">Vai vēlaties turpināt?"
 
-#: part/part.cpp:2736
+#: part/part.cpp:2748
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "Neizdevās atvērt pagaidu datni saglabāšanai."
 
-#: part/part.cpp:2749
+#: part/part.cpp:2761
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4909,7 +4984,7 @@ msgstr ""
 "Neizdevās pārrakstīt <filename>%1</filename>, jo šī datne ir tikai lasāma. "
 "Mēģiniet saglabāt citā vietā vai mainīt šīs datnes atļaujas."
 
-#: part/part.cpp:2761
+#: part/part.cpp:2773
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4918,22 +4993,22 @@ msgstr ""
 "Pašreizējais dokumenta formāts pieprasa datni pēc saglabāšanas pārlādēt. "
 "Jūsu atsaukšanas vēsture pazudīs.<br/>Vai vēlaties turpināt?"
 
-#: part/part.cpp:2776 part/part.cpp:2845 part/part.cpp:2866 part/part.cpp:3550
+#: part/part.cpp:2788 part/part.cpp:2857 part/part.cpp:2878 part/part.cpp:3633
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr "Neizdevās saglabāt datni mapē „%1“. Mēģiniet saglabāt citā vietā."
 
-#: part/part.cpp:2789
+#: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
-msgstr "Aizpildīto veidņu saturs"
+msgstr "Aizpildīto veidlapu saturs"
 
-#: part/part.cpp:2792
+#: part/part.cpp:2804
 #, kde-format
 msgid "User annotations"
 msgstr "Lietotāja anotācijas"
 
-#: part/part.cpp:2797
+#: part/part.cpp:2809
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4944,17 +5019,17 @@ msgstr ""
 "neatbalsta šo elementu saglabāšanu. Izmantojiet <i>„Okular“ dokumentu "
 "arhīva</i> formātu, lai tos saglabātu."
 
-#: part/part.cpp:2801 part/part.cpp:2823
+#: part/part.cpp:2813 part/part.cpp:2835
 #, kde-format
 msgid "Warning"
 msgstr "Brīdinājums"
 
-#: part/part.cpp:2802 part/part.cpp:2824
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "Saglabāt kā „Okular“ dokumentu arhīvu…"
 
-#: part/part.cpp:2814
+#: part/part.cpp:2826
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4962,12 +5037,12 @@ msgid ""
 "format to preserve them. Click <i>Continue</i> to save the document and "
 "discard these elements."
 msgstr ""
-"Jūs grasāties saglabāt izmaiņas, tomēr pašreizējas datnes formāts neatbalsta "
-"šo elementu saglabāšanu. Izmantojiet <i>„Okular“ dokumentu arhīva</i> "
-"formātu, lai tos saglabātu. Vai klikšķiniet <i>Turpināt</i>, lai saglabātu "
-"dokumentu un izmestu šos elementus."
+"Jūs grasāties saglabāt izmaiņas, tomēr pašreizējais datnes formāts "
+"neatbalsta šo elementu saglabāšanu. Izmantojiet <i>„Okular“ dokumentu "
+"arhīva</i> formātu, lai tos saglabātu. Vai noklikšķiniet uz <i>Turpināt</i>, "
+"lai saglabātu dokumentu un izmestu šos elementus."
 
-#: part/part.cpp:2817
+#: part/part.cpp:2829
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4981,22 +5056,22 @@ msgstr ""
 "dokumentu saglabātu, tomēr tādējādi zaudēsiet šos elementus, kā arī "
 "atsaukšanas darbību vēsturi."
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue"
 msgstr "Turpināt"
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue losing changes"
 msgstr "Turpināt zaudēt izmaiņas"
 
-#: part/part.cpp:2847
+#: part/part.cpp:2859
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "Datni neizdevās saglabāt mapē „%1“. %2"
 
-#: part/part.cpp:2886
+#: part/part.cpp:2898
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -5007,7 +5082,7 @@ msgstr ""
 "\n"
 "Dokuments vairs nepastāv."
 
-#: part/part.cpp:2922
+#: part/part.cpp:2934
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -5016,44 +5091,49 @@ msgstr ""
 "Datni neizdevās saglabāt mapē „%1“. Kļūda: „%2“. Mēģiniet saglabāt citā "
 "vietā."
 
-#: part/part.cpp:3193
+#: part/part.cpp:3205
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "Izvērst visu sadaļu"
 
-#: part/part.cpp:3194
+#: part/part.cpp:3206
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "Sakļaut visu sadaļu"
 
-#: part/part.cpp:3210
+#: part/part.cpp:3222
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "Sinhronizēt sīktēlu ar lapu"
 
-#: part/part.cpp:3242
+#: part/part.cpp:3254
 #, kde-format
 msgid "Tools"
 msgstr "Rīki"
 
-#: part/part.cpp:3430
+#: part/part.cpp:3442
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "Izrunāt"
 
-#: part/part.cpp:3588
+#: part/part.cpp:3597
+#, kde-format
+msgid "Invalid options have been received."
+msgstr "Saņemtas nederīgas opcijas."
+
+#: part/part.cpp:3671
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "Drukāt"
 
-#: part/part.cpp:3651
+#: part/part.cpp:3728
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "Šī dokumenta drukāšana nav atļauta."
 
-#: part/part.cpp:3664
+#: part/part.cpp:3741
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5061,7 +5141,7 @@ msgstr ""
 "Neizdevās izdrukāt dokumentu. Nezināma kļūda. Ziņojiet par to lapā bugs.kde."
 "org"
 
-#: part/part.cpp:3666
+#: part/part.cpp:3743
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5070,17 +5150,17 @@ msgstr ""
 "Neizdevās izdrukāt dokumentu. Sīkāka kļūda ir „%1“. Ziņojiet par to lapā "
 "bugs.kde.org"
 
-#: part/part.cpp:3758
+#: part/part.cpp:3833
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "Iet uz vietu, kur bijāt iepriekš"
 
-#: part/part.cpp:3762
+#: part/part.cpp:3837
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "Iet uz vietu, kur bijāt vēlāk"
 
-#: part/part.cpp:3787
+#: part/part.cpp:3862
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5089,7 +5169,7 @@ msgstr ""
 "<qt><strong>Datnes kļūda!</strong> Neizdevās izveidot pagaidu datni "
 "<nobr><strong>%1</strong></nobr>.</qt>"
 
-#: part/part.cpp:3799
+#: part/part.cpp:3874
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5098,7 +5178,7 @@ msgstr ""
 "<qt><strong>Datnes kļūda!</strong> Neizdevās atvērt datni <nobr><strong>%1</"
 "strong></nobr> atspiešanai. Datne netiks ielādēta.</qt>"
 
-#: part/part.cpp:3803
+#: part/part.cpp:3878
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5107,11 +5187,11 @@ msgid ""
 "and select 'Permissions' tab in the opened window.</qt>"
 msgstr ""
 "<qt>Šī kļūda parasti gadās, ja jums nav atļaujas nolasīt datni. Jūs varat "
-"apskatīt datnes īpašnieku un atļaujas datņupārvaldniekā „Dolphin“, "
+"apskatīt datnes īpašnieku un atļaujas datņu pārvaldniekā „Dolphin“, "
 "klikšķinot peles labo pogu uz datnes un izvēloties „Īpašības“, bet pēc tam "
 "ejot uz cilni „Atļaujas“.</qt>"
 
-#: part/part.cpp:3825
+#: part/part.cpp:3900
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5120,36 +5200,36 @@ msgstr ""
 "<qt><strong>Datnes kļūda!</strong> Neizdevās atspiest datni <nobr><strong>"
 "%1</strong></nobr>. Datne netiks ielādēta.</qt>"
 
-#: part/part.cpp:3829
+#: part/part.cpp:3904
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
 "sure, try to decompress the file manually using command-line tools.</qt>"
 msgstr ""
-"<qt>Šī kļūda parasti gadās ja datne ir bojāta. Ja vēlaties pārliecināties, "
+"<qt>Šī kļūda parasti gadās, ja datne ir bojāta. Ja vēlaties pārliecināties, "
 "mēģiniet datni atspiest, izmantojot komandrindas rīkus.</qt>"
 
-#: part/part.cpp:3855
+#: part/part.cpp:3930
 #, kde-format
 msgid "No Bookmarks"
 msgstr "Nav grāmatzīmju"
 
-#: part/part.cpp:3926
+#: part/part.cpp:4001
 #, kde-format
 msgid "There was a problem sharing the document: %1"
-msgstr "Radās kļūme, mēģinot kopīgot dokumentu: %1"
+msgstr "Radās problēma, mēģinot kopīgot dokumentu: %1"
 
-#: part/part.cpp:3926 part/part.cpp:3932
+#: part/part.cpp:4001 part/part.cpp:4007
 #, kde-format
 msgid "Share"
 msgstr "Kopīgot"
 
-#: part/part.cpp:3930
+#: part/part.cpp:4005
 #, kde-format
 msgid "Document shared successfully"
 msgstr "Dokumenta kopīgošana veikta sekmīgi"
 
-#: part/part.cpp:3932
+#: part/part.cpp:4007
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "Dokumentu, kuru kopīgojāt, varat atrast: <a href=\"%1\">%1</a>"
@@ -5182,7 +5262,7 @@ msgstr "&Rīki"
 #: part/part.rc:104 shell/shell.rc:24
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Galvenā rīkjosla "
+msgstr "Galvenā rīkjosla"
 
 #. i18n: ectx: ToolBar (annotationToolBar)
 #: part/part.rc:125
@@ -5199,7 +5279,7 @@ msgstr "Ātrās anotēšanas rīkjosla"
 #: part/preferencesdialog.cpp:41
 #, kde-format
 msgid "General Options"
-msgstr "Pamata opcijas"
+msgstr "Vispārīgās opcijas"
 
 #: part/preferencesdialog.cpp:42
 #, kde-format
@@ -5224,7 +5304,7 @@ msgstr "Veiktspējas regulēšana"
 #: part/preferencesdialog.cpp:45
 #, kde-format
 msgid "Configure Viewer"
-msgstr "Pārvaldīt skatītāju"
+msgstr "Konfigurēt skatītāju"
 
 #: part/preferencesdialog.cpp:49
 #, kde-format
@@ -5239,7 +5319,7 @@ msgstr "Prezentācijas režīma opcijas"
 #: part/preferencesdialog.cpp:50
 #, kde-format
 msgid "Annotation Options"
-msgstr "Anotācijas īpašības"
+msgstr "Anotāciju opcijas"
 
 #: part/preferencesdialog.cpp:53 part/preferencesdialog.cpp:59
 #, kde-format
@@ -5263,7 +5343,7 @@ msgid ""
 msgstr ""
 "Komandrinda redaktoru iestatīja uz \n"
 " %1 \n"
-"Ja vēlaties izmantot šos iestatījumos, sāciet „Okular“ bez parametra „--"
+"Ja vēlaties izmantot šo iestatījumu, palaidiet „Okular“ bez parametra „--"
 "editor-cmd“"
 
 #: part/presentationsearchbar.cpp:77
@@ -5293,34 +5373,34 @@ msgstr "%1. ekrāns"
 msgid "Exit Presentation Mode"
 msgstr "Iziet no prezentācijas režīma"
 
-#: part/presentationwidget.cpp:373
+#: part/presentationwidget.cpp:407
 #, kde-format
 msgid "Title: %1"
 msgstr "Nosaukums: %1"
 
-#: part/presentationwidget.cpp:378
+#: part/presentationwidget.cpp:412
 #, kde-format
 msgid "Pages: %1"
 msgstr "Lapas: %1"
 
-#: part/presentationwidget.cpp:379
+#: part/presentationwidget.cpp:413
 #, kde-format
 msgid "Click to begin"
-msgstr "Nospiediet lai sāktu"
+msgstr "Nospiediet, lai sāktu"
 
-#: part/presentationwidget.cpp:521
+#: part/presentationwidget.cpp:555
 #, kde-format
 msgctxt "For Presentation"
 msgid "Pause"
 msgstr "Pauze"
 
-#: part/presentationwidget.cpp:524
+#: part/presentationwidget.cpp:558
 #, kde-format
 msgctxt "For Presentation"
 msgid "Play"
 msgstr "Atskaņot"
 
-#: part/presentationwidget.cpp:1622
+#: part/presentationwidget.cpp:1675
 #, kde-format
 msgid ""
 "There are two ways of exiting presentation mode, you can press either ESC "
@@ -5332,7 +5412,7 @@ msgstr ""
 "kursoru augšējā labajā stūrī. Tāpat varat brīvi pārslēgties starp logiem "
 "(parasti ar Alt+Tab)"
 
-#: part/presentationwidget.cpp:1718
+#: part/presentationwidget.cpp:1771
 #, kde-format
 msgctxt ""
 "Reason for inhibiting the screensaver activation, when the presentation mode "
@@ -5557,7 +5637,7 @@ msgstr "Neizdevās apskatīt revīziju."
 #: part/searchwidget.cpp:39
 #, kde-format
 msgid "Enter at least 3 letters to filter pages"
-msgstr "Ievadiet vismaz 3 burtus lai filtrētu lapas"
+msgstr "Ievadiet vismaz 3 burtus, lai filtrētu lapas"
 
 #: part/searchwidget.cpp:49
 #, kde-format
@@ -5613,7 +5693,7 @@ msgstr "Tikai QES sertifikāti"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Only PGP keys"
-msgstr "Tiki PGP atslēgas"
+msgstr "Tikai PGP atslēgas"
 
 #. i18n: ectx: property (text), widget (QLabel, reasonLabel)
 #: part/selectcertificatedialog.ui:70 part/signaturepropertiesdialog.cpp:71
@@ -5649,10 +5729,16 @@ msgid "Choose..."
 msgstr "Izvēlēties..."
 
 #. i18n: ectx: property (text), widget (QLabel, recentLabel)
-#: part/selectcertificatedialog.ui:135
+#: part/selectcertificatedialog.ui:136
 #, kde-format
 msgid "Recent backgrounds:"
 msgstr "Pēdējie foni:"
+
+#. i18n: ectx: property (text), widget (QLabel, signatureTypeLabel)
+#: part/selectcertificatedialog.ui:152
+#, kde-format
+msgid "Signature Type"
+msgstr "Paraksta veids"
 
 #: part/side_reviews.cpp:64
 #, kde-format
@@ -5693,51 +5779,93 @@ msgstr "Sakļaut visus elementus"
 msgid "Properties"
 msgstr "Īpašības"
 
-#: part/signaturepartutils.cpp:181
+#: part/signaturepartutils.cpp:57
+#, kde-format
+msgctxt ""
+"This string is describing a default entry that generally shouldn't be shown "
+"to the user. To a point where it would be a coding bug somewhere to have it"
+msgid "NONE"
+msgstr "NAV"
+
+#: part/signaturepartutils.cpp:59
+#, kde-format
+msgctxt "Signature type"
+msgid "Adobe PKCS7 signature"
+msgstr "Adobe PKCS7 paraksts"
+
+#: part/signaturepartutils.cpp:61
+#, kde-format
+msgctxt "Signature type"
+msgid "Basic eIDAS signature"
+msgstr "Pamata eIDAS paraksts"
+
+#: part/signaturepartutils.cpp:63
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp"
+msgstr "eIDAS paraksts ar laikspiedolu"
+
+#: part/signaturepartutils.cpp:65
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp for long term validation"
+msgstr "eIDAS paraksts ar laikspiedolu ilgtermiņa validācijai"
+
+#: part/signaturepartutils.cpp:67
+#, kde-format
+msgctxt "Signature type"
+msgid ""
+"eIDAS signature with timestamp for long term validation and support for re-"
+"validation"
+msgstr ""
+"eIDAS paraksts ar laikspiedolu ilgtermiņa validācijai un atkārtotas "
+"validācijas atbalstu"
+
+#: part/signaturepartutils.cpp:222
 #, kde-format
 msgctxt "file types in a file open dialog"
 msgid "Images (%1)"
 msgstr "Attēli (%1)"
 
-#: part/signaturepartutils.cpp:182
+#: part/signaturepartutils.cpp:223
 #, kde-format
 msgid "Select background image"
 msgstr "Izvēlēties fona attēlu"
 
-#: part/signaturepartutils.cpp:187
+#: part/signaturepartutils.cpp:228
 #, kde-format
 msgid "Forget image"
 msgstr "Aizmirst attēlu"
 
-#: part/signaturepartutils.cpp:188
+#: part/signaturepartutils.cpp:229
 #, kde-format
 msgid "Forget all images"
 msgstr "Aizmirst visus attēlus"
 
-#: part/signaturepartutils.cpp:231
-#, fuzzy, kde-format
-#| msgid "Enter password (if any) to unlock certificate: %1"
+#: part/signaturepartutils.cpp:272
+#, kde-format
 msgid "Enter password/pin (if any) to unlock certificate: %1"
-msgstr "Ievadīt paroli (ja tāda ir), lai piekļūtu sertifikātam: %1"
+msgstr "Ievadiet paroli/PIN (ja tāds ir), lai atslēgtu sertifikātu: %1"
 
-#: part/signaturepartutils.cpp:256
+#: part/signaturepartutils.cpp:297
 #, kde-format
 msgid "Enter document password"
 msgstr "Ievadiet dokumenta paroli"
 
-#: part/signaturepartutils.cpp:283
+#: part/signaturepartutils.cpp:331
 #, kde-format
 msgid "Save Signed File As"
 msgstr "Parakstīto datni saglabāt kā"
 
-#: part/signaturepartutils.cpp:285
+#: part/signaturepartutils.cpp:333
 #, kde-format
 msgctxt "Error message"
 msgid ""
 "The original file cannot be overwritten. Please choose a different filename."
 msgstr ""
+"Sākotnējo datni nevar pārrakstīt. Lūdzu, izvēlieties citu datnes nosaukumu."
 
-#: part/signaturepartutils.h:62
+#: part/signaturepartutils.h:63
 #, kde-format
 msgctxt ""
 "Used when suggesting a new name for a digitally signed file. %1 is the old "
@@ -5784,7 +5912,7 @@ msgstr "Dokumenta versija"
 #, kde-format
 msgctxt "Document Revision <current> of <total>"
 msgid "Document Revision %1 of %2"
-msgstr "Dokumenta revīzija %1. no %2"
+msgstr "Dokumenta revīzija %1 no %2"
 
 #: part/signaturepropertiesdialog.cpp:88
 #, kde-format
@@ -5822,30 +5950,30 @@ msgstr "PGP"
 msgid "Show bookmarked pages only"
 msgstr "Rādīt tikai grāmatzīmēm pievienotās lapas"
 
-#: part/videowidget.cpp:143
+#: part/videowidget.cpp:187
 #, kde-format
 msgctxt "start the movie playback"
 msgid "Play"
 msgstr "Atskaņot"
 
-#: part/videowidget.cpp:146
+#: part/videowidget.cpp:190
 #, kde-format
 msgctxt "pause the movie playback"
 msgid "Pause"
 msgstr "Pauze"
 
-#: part/videowidget.cpp:252
+#: part/videowidget.cpp:324
 #, kde-format
 msgctxt "stop the movie playback"
 msgid "Stop"
 msgstr "Apturēt"
 
-#: part/videowidget.cpp:501
+#: part/videowidget.cpp:587
 #, kde-format
 msgid "Videos not supported in this okular"
 msgstr "Šajā „Okular“ būvējumā video atskaņošana nav atbalstīta"
 
-#: part/videowidget.cpp:505
+#: part/videowidget.cpp:591
 #, kde-format
 msgid "Videos not supported in this Okular"
 msgstr "Šajā „Okular“ būvējumā video atskaņošana nav atbalstīta"
@@ -5888,7 +6016,7 @@ msgstr "Rīks ar šādu nosaukumu jau pastāv. Tiek izmantots noklusējuma"
 #: part/widgetdrawingtools.cpp:139 part/widgetdrawingtools.cpp:183
 #, kde-format
 msgid "Duplicated Name"
-msgstr "Kopēts nosaukums"
+msgstr "Dublēts nosaukums"
 
 #: shell/main.cpp:114
 #, kde-format
@@ -5903,12 +6031,12 @@ msgstr "Atvērt dokumentu prezentācijas režīmā"
 #: shell/main.cpp:116
 #, kde-format
 msgid "Start with print dialog"
-msgstr "Atvērta ar drukāšanas lodziņu"
+msgstr "Atvērt ar drukāšanas dialoglodziņu"
 
 #: shell/main.cpp:117
 #, kde-format
 msgid "Start with print dialog and exit after printing"
-msgstr "Atvērt ar drukāšanas lodziņu un iziet pēc drukāšanas"
+msgstr "Atvērt ar drukāšanas dialoglodziņu un iziet pēc drukāšanas"
 
 #: shell/main.cpp:118
 #, kde-format
@@ -5999,7 +6127,7 @@ msgstr "Jau ir ieslēgta unikāla „Okular“ instance. Šī instance nebūs un
 msgid "Unable to find the Okular component."
 msgstr "Neizdevās atrast „Okular“ komponentu."
 
-#: shell/shell.cpp:567
+#: shell/shell.cpp:569
 #, kde-format
 msgid ""
 "Click to open a file\n"
@@ -6008,7 +6136,7 @@ msgstr ""
 "Nospiediet, lai atvērtu datni\n"
 "Nospiediet un paturiet, lai atvērtu nesen lietotu datni"
 
-#: shell/shell.cpp:568
+#: shell/shell.cpp:570
 #, kde-format
 msgid ""
 "<b>Click</b> to open a file or <b>Click and hold</b> to select a recent file"
@@ -6016,62 +6144,62 @@ msgstr ""
 "<b>Nospiediet</b>, lai atvērtu datni, vai <b>Nospiediet un paturiet</b>, lai "
 "izvēlētos nesen lietotu datni"
 
-#: shell/shell.cpp:583
+#: shell/shell.cpp:585
 #, kde-format
 msgid "Next Tab"
 msgstr "Nākamā cilne"
 
-#: shell/shell.cpp:589
+#: shell/shell.cpp:591
 #, kde-format
 msgid "Previous Tab"
 msgstr "Iepriekšējā cilne"
 
-#: shell/shell.cpp:597
+#: shell/shell.cpp:599
 #, kde-format
 msgid "Switch to Tab %1"
-msgstr ""
+msgstr "Pārslēgties uz %1. cilni"
 
-#: shell/shell.cpp:613
+#: shell/shell.cpp:615
 #, kde-format
 msgid "Undo close tab"
 msgstr "Atsaukt cilnes aizvēršanu"
 
-#: shell/shell.cpp:622
+#: shell/shell.cpp:624
 #, kde-format
 msgid "Lock Sidebar"
 msgstr "Slēgt sānjoslu"
 
-#: shell/shell.cpp:722
+#: shell/shell.cpp:724
 #, kde-format
 msgid "All files (*)"
 msgstr "Visas datnes (*)"
 
-#: shell/shell.cpp:723
+#: shell/shell.cpp:725
 #, kde-format
 msgid "All supported files (%1)"
 msgstr "Visas atbalstītās datnes (%1)"
 
-#: shell/shell.cpp:727
+#: shell/shell.cpp:729
 #, kde-format
 msgid "Open Document"
 msgstr "Atvērt dokumentu"
 
-#: shell/shell.cpp:841
+#: shell/shell.cpp:843
 #, kde-format
 msgid "Confirm Close"
 msgstr "Apstiprināt aizvēršanu"
 
-#: shell/shell.cpp:845
+#: shell/shell.cpp:847
 #, kde-format
 msgid "Close Tabs"
 msgstr "Aizvērt cilnes"
 
-#: shell/shell.cpp:852
+#: shell/shell.cpp:854
 #, kde-format
 msgid "You are about to close %1 tabs. Are you sure you want to continue?"
 msgstr "Tiks aizvērtas %1 cilnes. Vai tiešām vēlaties turpināt?"
 
-#: shell/shell.cpp:854
+#: shell/shell.cpp:856
 #, kde-format
 msgid "Warn me when I attempt to close multiple tabs"
 msgstr "Brīdināt, kad mēģinu aizvērt vairākas cilnes"
@@ -6102,7 +6230,7 @@ msgstr "Nav neseno dokumentu"
 #: shell/welcomescreen.ui:153
 #, kde-format
 msgid "Welcome to Okular"
-msgstr "Laipni lūgti programmā „Okular“!"
+msgstr "Laipni lūdzam lietotnē „Okular“"
 
 #. i18n: ectx: property (text), widget (QPushButton, openButton)
 #: shell/welcomescreen.ui:232
@@ -6131,6 +6259,24 @@ msgstr "Aizmirst visus"
 msgid "Hide welcome screen"
 msgstr "Paslēpt sveiciena ekrānu"
 
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "A signature of this size may be too small to read. If you would like to "
+#~ "create a potentially more readable signature, press <interface>Start "
+#~ "over</interface> and draw a bigger rectangle."
+#~ msgstr ""
+#~ "Šādu mazu parakstu var būt grūtības izlasīt. Ja vēlaties izveidot, "
+#~ "iespējams, izlasāmāku parakstu, spiediet <interface>Sākt no sākuma</"
+#~ "interface> un iezīmējiet lielāku četrstūri."
+
+#~ msgctxt "@action:button"
+#~ msgid "Start Over"
+#~ msgstr "Sākt no sākuma"
+
+#~ msgctxt "@action:button"
+#~ msgid "Sign"
+#~ msgstr "Parakstīt"
+
 #~ msgid "Enter certificate password"
 #~ msgstr "Ievadiet sertifikāta paroli"
 
@@ -6158,9 +6304,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 
 #~ msgid "Modified: %1"
 #~ msgstr "Mainīts: %1"
-
-#~ msgid "Find..."
-#~ msgstr "Meklēt..."
 
 #~ msgid "Go To Page..."
 #~ msgstr "Iet uz lapu..."
@@ -6205,9 +6348,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ "datnē „%1“"
 
 #, fuzzy
-#~| msgid ""
-#~| "All your signing certificates are either not valid yet or are past their "
-#~| "validity date."
 #~ msgid "All your signing certificates are invalid"
 #~ msgstr ""
 #~ "Atļaut parakstīt sertifikātus, kas vai nu nav derīgi, vai arī ar "
@@ -6219,10 +6359,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgctxt "Signature type"
 #~ msgid "Unknown"
 #~ msgstr "Nezināms"
-
-#~ msgctxt "Signature type"
-#~ msgid "Unsigned signature"
-#~ msgstr "Neparakstīts paraksts"
 
 #~ msgctxt "Suffix for the opacity level, eg '80%'"
 #~ msgid "%"
@@ -6260,7 +6396,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "*|Visi faili"
 
 #, fuzzy
-#~| msgid "Show S&idebar"
 #~ msgid "Show Sidebar"
 #~ msgstr "Rādīt &sānjoslu"
 
@@ -6272,155 +6407,125 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "Izņemt grāmatzīmes"
 
 #, fuzzy
-#~| msgid "&Annotations"
 #~ msgctxt "verb"
 #~ msgid "&Annotate"
 #~ msgstr "&Anotācijas"
 
 #, fuzzy
-#~| msgid "Highlight"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Highlight"
 #~ msgstr "Izcelts"
 
 #, fuzzy
-#~| msgid "Underline"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Underline"
 #~ msgstr "Pasvītrots"
 
 #, fuzzy
-#~| msgid "Squiggly"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Squiggle"
 #~ msgstr "Vilnītis"
 
 #, fuzzy
-#~| msgid "Strike out"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Strike Out"
 #~ msgstr "Pārsvīrtots"
 
 #, fuzzy
-#~| msgid "Insert"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Insert Text"
 #~ msgstr "Ievietot"
 
 #, fuzzy
-#~| msgid "Inline Note"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Insert Inline Note"
 #~ msgstr "Iegulta piezīme"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar Annotation tool"
-#~| msgid "Popup Note"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Insert Popup Note"
 #~ msgstr "Izlecoša piezīme"
 
 #, fuzzy
-#~| msgid "Green Freehand Line"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Freehand Line"
 #~ msgstr "Zaļa brīvas formas līija"
 
 #, fuzzy
-#~| msgid "Straight Yellow Line"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Straight line"
 #~ msgstr "Taisna dzeltena līnija"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar Annotation tool"
-#~| msgid "Arrow"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Arrow"
 #~ msgstr "Bulta"
 
 #, fuzzy
-#~| msgid "Rectangle"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Rectangle"
 #~ msgstr "Taisnstūris"
 
 #, fuzzy
-#~| msgid "Cyan Ellipse"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Ellipse"
 #~ msgstr "Ciāna krāsas elipse"
 
 #, fuzzy
-#~| msgid "Polygon"
 #~ msgctxt "@action:intoolbar Annotation tool, verb"
 #~ msgid "Draw Polygon"
 #~ msgstr "Daudzstūris"
 
 #, fuzzy
-#~| msgid "Highlighter"
 #~ msgid "Highlight in Yellow"
 #~ msgstr "Izgaismotājs"
 
 #, fuzzy
-#~| msgid "Highlight"
 #~ msgid "Highlight in Green"
 #~ msgstr "Izcelts"
 
 #, fuzzy
-#~| msgid "Inline Note"
 #~ msgid "Insert Inline Note"
 #~ msgstr "Iegulta piezīme"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar Annotation tool"
-#~| msgid "Popup Note"
 #~ msgid "Insert Popup Note"
 #~ msgstr "Izlecoša piezīme"
 
 #, fuzzy
-#~| msgid "Select text"
 #~ msgctxt "verb"
 #~ msgid "&Select Area"
 #~ msgstr "Iezīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Select text"
 #~ msgctxt "verb"
 #~ msgid "Select &Text"
 #~ msgstr "Iezīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Select text"
 #~ msgctxt "verb"
 #~ msgid "Select T&able"
 #~ msgstr "Iezīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Annotation"
-#~| msgid_plural "%1 Annotations"
 #~ msgid "Bookmark annotation"
 #~ msgstr "%1 anotācija"
 
 #, fuzzy
-#~| msgid "Change &colors"
 #~ msgid "&Toggle Change Colors"
 #~ msgstr "Mainīt &krāsas"
 
 #, fuzzy
-#~| msgid "Enable transitions"
 #~ msgctxt "@option:check Config dialog, presentation page, transitions"
 #~ msgid "Enable transitions"
 #~ msgstr "Ieslēgt pārejas"
 
 #, fuzzy
-#~| msgid "Advance every:"
 #~ msgctxt "@label:spinbox Config dialog, presentation page"
 #~ msgid "Advance every:"
 #~ msgstr "Iet uz nākamo ik pēc:"
 
 #, fuzzy
-#~| msgid "Background color:"
 #~ msgctxt "@label:listbox Config dialog, general page"
 #~ msgid "Custom background color:"
 #~ msgstr "Fona krāsa:"
@@ -6500,9 +6605,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "Lielas ikonas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Click to use the current selection tool\n"
-#~| "Click and hold to choose another selection tool"
 #~ msgid ""
 #~ "Click to use the current selection tool\n"
 #~ "Click on the arrow to choose another selection tool"
@@ -6549,8 +6651,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "T&abulu iezīmēšanas rīks"
 
 #, fuzzy
-#~| msgctxt "Symbol for caret annotations"
-#~| msgid "None"
 #~ msgid " None"
 #~ msgstr "Nav"
 
@@ -6595,10 +6695,6 @@ msgstr "Paslēpt sveiciena ekrānu"
 #~ msgstr "Saglabāt &kopiju kā..."
 
 #, fuzzy
-#~| msgid ""
-#~| "Your annotations are saved internally by Okular.\n"
-#~| "You can export the annotated document using File -> Export As -> "
-#~| "Document Archive"
 #~ msgid ""
 #~ "Your annotations will not be exported.\n"
 #~ "You can export the annotated document using File -> Export As -> Document "

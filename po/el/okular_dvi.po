@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular_dvi\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-05 00:43+0000\n"
+"POT-Creation-Date: 2026-09-22 15:58+0000\n"
 "PO-Revision-Date: 2024-09-19 17:11+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -228,9 +228,9 @@ msgstr ""
 "οριστεί."
 
 #: dviRenderer_draw.cpp:514 dviRenderer_prescan.cpp:802
-#, kde-format
+#, fuzzy, kde-format
 msgid "The DVI file contains an invalid special command."
-msgstr ""
+msgstr "Το αρχείο DVI περιέχει μια μη έγκυρη ειδική εντολή."
 
 #: dviRenderer_draw.cpp:542
 #, kde-format
@@ -281,7 +281,7 @@ msgstr ""
 "μπορεί να μην είναι αναγνώσιμο.</p><p><small><b>PATH:</b> %1</small></"
 "p><p><small>%2</small></p></qt>"
 
-#: fontpool.cpp:269
+#: fontpool.cpp:273
 #, kde-format
 msgid ""
 "<qt><p>There were problems running <em>kpsewhich</em>. As a result, some "
@@ -297,7 +297,7 @@ msgstr ""
 "σας, ή να μην μπορεί να εντοπιστεί στην τρέχουσα διαδρομή αναζήτησης.</"
 "p><p><small><b>PATH:</b> %1</small></p><p><small>%2</small></p></qt>"
 
-#: fontpool.cpp:290
+#: fontpool.cpp:294
 #, kde-format
 msgid ""
 "<qt>The font generation by <em>kpsewhich</em> was aborted (exit code %1, "
@@ -309,11 +309,11 @@ msgstr ""
 "δε θα μπορέσουν να φορτωθούν και μπορεί το έγγραφό σας να μην είναι "
 "αναγνώσιμο.</qt>"
 
-#: fontpool.cpp:467
+#: fontpool.cpp:471
 #, fuzzy, kde-format
 #| msgid "Currently generating %1 at %2 dpi..."
 msgid "Currently generating %1 at %2 dpi…"
-msgstr "Δημιουργία της γραμματοσειράς %1 στα %2 dpi..."
+msgstr "Δημιουργείται %1 στα %2 dpi..."
 
 #: generator_dvi.cpp:293
 #, kde-format
@@ -325,7 +325,7 @@ msgstr "Δημιουργός/Ημερομηνία"
 msgid "Font file not found"
 msgstr "Το αρχείο γραμματοσειράς δε βρέθηκε"
 
-#: psgs.cpp:286
+#: psgs.cpp:285
 #, kde-format
 msgid ""
 "The version of Ghostview that is installed on this computer does not contain "

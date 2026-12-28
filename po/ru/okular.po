@@ -19,9 +19,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
-"PO-Revision-Date: 2026-09-06 19:58+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
+"PO-Revision-Date: 2026-12-19 09:17+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -157,115 +157,115 @@ msgstr "Fabio D'Urso"
 msgid "Annotation improvements"
 msgstr "Улучшения комментариев"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Go to page %1"
 msgstr "Перейти на страницу %1"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Open external file"
 msgstr "Открыть внешний файл"
 
-#: core/action.cpp:197
+#: core/action.cpp:184
 #, kde-format
 msgid "Execute '%1'…"
 msgstr "Выполнить «%1»…"
 
-#: core/action.cpp:294
+#: core/action.cpp:281
 #, kde-format
 msgid "First Page"
 msgstr "Первая страница"
 
-#: core/action.cpp:296 part/presentationwidget.cpp:184
+#: core/action.cpp:283 part/presentationwidget.cpp:184
 #, kde-format
 msgid "Previous Page"
 msgstr "Предыдущая страница"
 
-#: core/action.cpp:298 part/presentationwidget.cpp:201
+#: core/action.cpp:285 part/presentationwidget.cpp:201
 #, kde-format
 msgid "Next Page"
 msgstr "Следующая страница"
 
-#: core/action.cpp:300
+#: core/action.cpp:287
 #, kde-format
 msgid "Last Page"
 msgstr "Последняя страница"
 
-#: core/action.cpp:302
+#: core/action.cpp:289
 #, kde-format
 msgid "Back"
 msgstr "Назад"
 
-#: core/action.cpp:304
+#: core/action.cpp:291
 #, kde-format
 msgid "Forward"
 msgstr "Вперёд"
 
-#: core/action.cpp:306
+#: core/action.cpp:293
 #, kde-format
 msgid "Quit"
 msgstr "Выйти"
 
-#: core/action.cpp:308
+#: core/action.cpp:295
 #, kde-format
 msgid "Start Presentation"
 msgstr "Перейти в режим презентации"
 
-#: core/action.cpp:310
+#: core/action.cpp:297
 #, kde-format
 msgid "End Presentation"
 msgstr "Выйти из режима презентации"
 
-#: core/action.cpp:312
+#: core/action.cpp:299
 #, kde-format
 msgid "Find…"
 msgstr "Найти…"
 
-#: core/action.cpp:314
+#: core/action.cpp:301
 #, kde-format
 msgid "Go To Page…"
 msgstr "Перейти на страницу…"
 
-#: core/action.cpp:365
+#: core/action.cpp:352
 #, kde-format
 msgid "Play sound…"
 msgstr "Воспроизвести звук…"
 
-#: core/action.cpp:433 core/action.cpp:549
+#: core/action.cpp:420 core/action.cpp:536
 #, kde-format
 msgid "JavaScript Script"
 msgstr "Скрипт JavaScript"
 
-#: core/action.cpp:483
+#: core/action.cpp:470
 #, kde-format
 msgid "Play movie…"
 msgstr "Воспроизвести видео…"
 
-#: core/action.cpp:554
+#: core/action.cpp:541
 #, kde-format
 msgid "Play movie"
 msgstr "Воспроизвести видео"
 
-#: core/action.cpp:556
+#: core/action.cpp:543
 #, kde-format
 msgid "Stop movie"
 msgstr "Остановить видео"
 
-#: core/action.cpp:558
+#: core/action.cpp:545
 #, kde-format
 msgid "Pause movie"
 msgstr "Приостановить"
 
-#: core/action.cpp:560
+#: core/action.cpp:547
 #, kde-format
 msgid "Resume movie"
 msgstr "Возобновить"
 
-#: core/audioplayer.cpp:315
+#: core/audioplayer.cpp:366
 #, kde-format
 msgid "This Okular is built without audio support"
-msgstr "Эта программа Okular собрана без поддержки звука"
+msgstr "Okular собран без поддержки звука"
 
 #: core/chooseenginedialog.cpp:22
 #, kde-format
@@ -281,65 +281,65 @@ msgstr ""
 "<qt>Найдено несколько модулей поддержки формата для этого типа MIME: <br /"
 "><b>%1</b> (%2).<br /><br />Выберите один модуль:</qt>"
 
-#: core/document.cpp:199
+#: core/document.cpp:200
 #, kde-format
 msgctxt "@info %1 is a page size"
 msgid "Most pages are %1."
-msgstr "Большинство страниц %1"
+msgstr "Большинство страниц %1."
 
-#: core/document.cpp:220
+#: core/document.cpp:221
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Portrait %1"
 msgstr "Портретная %1"
 
-#: core/document.cpp:222
+#: core/document.cpp:223
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Landscape %1"
 msgstr "Альбомная %1"
 
-#: core/document.cpp:245
+#: core/document.cpp:246
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 in (%3)"
-msgstr "%1 x %2 дюйм. (%3)"
+msgstr "%1 × %2 дюйм. (%3)"
 
-#: core/document.cpp:247
+#: core/document.cpp:248
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 mm (%3)"
 msgstr "%1 × %2 мм (%3)"
 
-#: core/document.cpp:1672
+#: core/document.cpp:1702
 #, kde-format
 msgid "Continuing search from beginning"
 msgstr "Поиск продолжен с начала"
 
-#: core/document.cpp:1675
+#: core/document.cpp:1705
 #, kde-format
 msgid "Continuing search from bottom"
 msgstr "Поиск продолжен с конца"
 
-#: core/document.cpp:2396
+#: core/document.cpp:2424
 #, kde-format
 msgid ""
 "Can not find a plugin which is able to handle the document being passed."
 msgstr "Невозможно найти модуль для обработки документа."
 
-#: core/document.cpp:2817
+#: core/document.cpp:2845
 #, kde-format
 msgctxt "Unsupported action"
 msgid "Signing not implemented for this document type"
 msgstr "Подписание документов этого типа не реализовано."
 
-#: core/document.cpp:3531
+#: core/document.cpp:3574
 #, kde-format
 msgctxt "remove a collection of annotations from the page"
 msgid "remove annotations"
 msgstr "удалить комментарии"
 
-#: core/document.cpp:4123 core/document.cpp:4129
+#: core/document.cpp:4160 core/document.cpp:4166
 #, kde-format
 msgid ""
 "The document is trying to execute an external application and, for your "
@@ -348,52 +348,52 @@ msgstr ""
 "Документ пытается выполнить внешнее приложение, но в целях вашей "
 "безопасности Okular препятствует этому."
 
-#: core/document.cpp:4139
+#: core/document.cpp:4176
 #, kde-format
 msgid "No application found for opening file of mimetype %1."
 msgstr "Не найдено приложение для показа файла типа %1."
 
-#: core/document.cpp:4799
+#: core/document.cpp:4802
 #, kde-format
 msgid "Could not open a temporary file"
 msgstr "Не удалось открыть временный файл"
 
-#: core/document.cpp:4801
+#: core/document.cpp:4804
 #, kde-format
 msgid "Print conversion failed"
 msgstr "Не удалось преобразовать файл для печати"
 
-#: core/document.cpp:4803
+#: core/document.cpp:4806
 #, kde-format
 msgid "Printing process crashed"
 msgstr "Процесс печати аварийно завершился"
 
-#: core/document.cpp:4805
+#: core/document.cpp:4808
 #, kde-format
 msgid "Printing process could not start"
 msgstr "Не удалось запустить процесс печати"
 
-#: core/document.cpp:4807
+#: core/document.cpp:4810
 #, kde-format
 msgid "Printing to file failed"
 msgstr "Не удалось выполнить печать в файл"
 
-#: core/document.cpp:4809
+#: core/document.cpp:4812
 #, kde-format
 msgid "Printer was in invalid state"
 msgstr "Принтер находится в недопустимом состоянии"
 
-#: core/document.cpp:4811
+#: core/document.cpp:4814
 #, kde-format
 msgid "Unable to find file to print"
 msgstr "Не удалось найти файл для печати"
 
-#: core/document.cpp:4813
+#: core/document.cpp:4816
 #, kde-format
 msgid "There was no file to print"
 msgstr "Не задан файл для печати"
 
-#: core/document.cpp:4815
+#: core/document.cpp:4818
 #, kde-format
 msgid ""
 "Could not find a suitable binary for printing. Make sure CUPS lpr binary is "
@@ -402,92 +402,93 @@ msgstr ""
 "Не удалось найти подходящую программу для печати. Проверьте наличие утилиты "
 "«lpr» из пакета CUPS."
 
-#: core/document.cpp:4817
+#: core/document.cpp:4820
 #, kde-format
 msgid "The page print size is invalid"
 msgstr "Недопустимый размер страницы для печати"
 
-#: core/document.cpp:5473 part/part.cpp:1141
+#: core/document.cpp:5459 part/part.cpp:1140
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "Не удалось открыть файл «%1». Файл не существует."
 
-#: core/document.cpp:5982
+#: core/document.cpp:5968
 #, kde-format
 msgid "Title"
 msgstr "Заголовок"
 
-#: core/document.cpp:5985
+#: core/document.cpp:5971
 #, kde-format
 msgid "Subject"
 msgstr "Тема"
 
-#: core/document.cpp:5988
+#: core/document.cpp:5974
 #, kde-format
 msgid "Description"
 msgstr "Описание"
 
-#: core/document.cpp:5991
+#: core/document.cpp:5977
 #, kde-format
 msgid "Author"
 msgstr "Автор"
 
-#: core/document.cpp:5994
+#: core/document.cpp:5980
 #, kde-format
 msgid "Creator"
 msgstr "Создатель"
 
-#: core/document.cpp:5997
+#: core/document.cpp:5983
 #, kde-format
 msgid "Producer"
 msgstr "Производитель"
 
-#: core/document.cpp:6000
+#: core/document.cpp:5986
 #, kde-format
 msgid "Copyright"
 msgstr "Авторское право"
 
-#: core/document.cpp:6003
+# BUGME: 'Pages' is used both as the document info field (number of pages, core/document.cpp) and as a radio button in the export image dialog (part/exportimagedialog.cpp) - needs a context --ayavorsky 2026-10-30
+#: core/document.cpp:5989 part/exportimagedialog.cpp:61
 #, kde-format
 msgid "Pages"
 msgstr "Число страниц"
 
-#: core/document.cpp:6006
+#: core/document.cpp:5992
 #, kde-format
 msgid "Created"
 msgstr "Создан"
 
-#: core/document.cpp:6009
+#: core/document.cpp:5995
 #, kde-format
 msgid "Modified"
 msgstr "Изменён"
 
-#: core/document.cpp:6012
+#: core/document.cpp:5998
 #, kde-format
 msgid "MIME Type"
 msgstr "Тип MIME"
 
-#: core/document.cpp:6015
+#: core/document.cpp:6001
 #, kde-format
 msgid "Category"
 msgstr "Категория"
 
-#: core/document.cpp:6018
+#: core/document.cpp:6004
 #, kde-format
 msgid "Keywords"
 msgstr "Ключевые слова"
 
-#: core/document.cpp:6021
+#: core/document.cpp:6007
 #, kde-format
 msgid "File Path"
 msgstr "Путь к файлу"
 
-#: core/document.cpp:6024
+#: core/document.cpp:6010
 #, kde-format
 msgid "File Size"
 msgstr "Размер файла"
 
-#: core/document.cpp:6027
+#: core/document.cpp:6013
 #, kde-format
 msgid "Page Size"
 msgstr "Размер страницы"
@@ -514,13 +515,13 @@ msgstr "изменить свойства комментария"
 #, kde-format
 msgctxt "Translate an annotation's position on the page"
 msgid "translate annotation"
-msgstr "перевести комментарий"
+msgstr "переместить комментарий"
 
 #: core/documentcommands.cpp:263
 #, kde-format
 msgctxt "Change an annotation's size"
 msgid "adjust annotation"
-msgstr "добавить комментарий"
+msgstr "изменить размер комментария"
 
 #: core/documentcommands.cpp:333
 #, kde-format
@@ -558,27 +559,32 @@ msgctxt "Edit the state of a group of form buttons"
 msgid "edit form button states"
 msgstr "изменить состояние кнопок формы"
 
-#: core/generator.cpp:790
+#: core/generator.cpp:785
 #, kde-format
 msgid "Plain &Text…"
 msgstr "&Текстовый формат…"
 
-#: core/generator.cpp:793
+#: core/generator.cpp:788
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: core/generator.cpp:797
+#: core/generator.cpp:792
 #, kde-format
 msgctxt "This is the document format"
 msgid "OpenDocument Text"
 msgstr "Текст в формате OpenDocument"
 
-#: core/generator.cpp:800
+#: core/generator.cpp:795
 #, kde-format
 msgctxt "This is the document format"
 msgid "HTML"
 msgstr "HTML"
+
+#: core/generator.cpp:798
+#, kde-format
+msgid "&Image"
+msgstr "&Изображение"
 
 #: core/printoptionswidget.cpp:19
 #, kde-format
@@ -600,25 +606,27 @@ msgstr "По размеру страницы"
 msgid "Scale mode:"
 msgstr "Масштаб:"
 
-#: core/script/js_app.cpp:206
+#: core/script/js_app.cpp:203
 #, kde-format
 msgid "Do not show this message again"
 msgstr "Не показывать это сообщение снова"
 
-#: core/signatureutils.cpp:19 part/signaturepropertiesdialog.cpp:34
+#: core/signatureutils.cpp:21 part/signaturepropertiesdialog.cpp:34
 #, kde-format
 msgid "Not Available"
 msgstr "Недоступно"
 
-#: core/signatureutils.cpp:508
+#: core/signatureutils.cpp:522
 #, kde-format
 msgctxt "signing error"
 msgid ""
 "Signing certificate not found. If you are using a smartcard, it might have "
 "been removed or the signature store changed"
 msgstr ""
+"Сертификат подписи не найден. Если используется смарт-карта, возможно, она "
+"была извлечена или изменилось хранилище подписей"
 
-#: core/signatureutils.cpp:511
+#: core/signatureutils.cpp:525
 #, kde-format
 msgctxt "%1 is a error code"
 msgid ""
@@ -628,23 +636,23 @@ msgstr ""
 "Внутренняя ошибка подписания. Просьба сообщить разработчикам об этой ошибке "
 "(с указанием шагов, позволяющих её воспроизвести). Код ошибки: %1"
 
-#: core/signatureutils.cpp:513
+#: core/signatureutils.cpp:527
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid "Could not sign the document: <filename>%1</filename>"
 msgstr "Не удалось подписать документ: <filename>%1</filename>"
 
-#: core/signatureutils.cpp:515
+#: core/signatureutils.cpp:529
 #, kde-format
 msgid "Signing cancelled by user"
 msgstr "Подписание отменено пользователем"
 
-#: core/signatureutils.cpp:517
+#: core/signatureutils.cpp:531
 #, kde-format
 msgid "Signing failed: Wrong passphrase"
 msgstr "Не удалось подписать. Неверная парольная фраза"
 
-#: core/signatureutils.cpp:519
+#: core/signatureutils.cpp:533
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid ""
@@ -654,7 +662,15 @@ msgstr ""
 "Не удалось сохранить подписанный документ по адресу <filename>%1</filename>, "
 "убедитесь в наличии права записи в выбранную папку"
 
-#: core/signatureutils.cpp:521
+#: core/signatureutils.cpp:535
+#, kde-format
+msgctxt ""
+"Unlikely error; user can choose a signature/key-combo and everything "
+"possible should be valid combinations"
+msgid "Unsupported signature type for current certificate"
+msgstr "Тип подписи не поддерживается текущим сертификатом"
+
+#: core/signatureutils.cpp:537
 #, kde-format
 msgid "Unknown signing error"
 msgstr "Неизвестная ошибка подписания"
@@ -738,19 +754,19 @@ msgid "Value"
 msgstr "Значение"
 
 #: gui/guiutils.cpp:39 part/editannottooldialog.cpp:88
-#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1484
+#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1343
 #, kde-format
 msgid "Pop-up Note"
-msgstr "Висящая заметка"
+msgstr "Всплывающая заметка"
 
 #: gui/guiutils.cpp:43 part/editannottooldialog.cpp:96
-#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1500
+#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1359
 #, kde-format
 msgid "Typewriter"
 msgstr "Пишущая машинка"
 
 #: gui/guiutils.cpp:46 part/editannottooldialog.cpp:89
-#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1482
+#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1341
 #, kde-format
 msgid "Inline Note"
 msgstr "Встроенная заметка"
@@ -764,7 +780,7 @@ msgstr "Стрелка, содержащая комментарий"
 #: gui/guiutils.cpp:56 part/data/tools.xml:103
 #, kde-format
 msgid "Arrow"
-msgstr "Стрела"
+msgstr "Стрелка"
 
 #: gui/guiutils.cpp:59
 #, kde-format
@@ -772,7 +788,7 @@ msgid "Straight Line with Comment"
 msgstr "Прямая линия, содержащая комментарий"
 
 #: gui/guiutils.cpp:59 part/editannottooldialog.cpp:91
-#: part/pageviewannotator.cpp:1494
+#: part/pageviewannotator.cpp:1353
 #, kde-format
 msgid "Straight Line"
 msgstr "Прямая линия"
@@ -783,7 +799,7 @@ msgid "Polygon with Comment"
 msgstr "Многоугольник, содержащий комментарий"
 
 #: gui/guiutils.cpp:63 part/editannottooldialog.cpp:92
-#: part/pageviewannotator.cpp:1486
+#: part/pageviewannotator.cpp:1345
 #, kde-format
 msgid "Polygon"
 msgstr "Многоугольник"
@@ -794,7 +810,7 @@ msgid "Rectangle with Comment"
 msgstr "Прямоугольник, содержащий комментарий"
 
 #: gui/guiutils.cpp:71 part/annotationwidgets.cpp:700
-#: part/pageviewannotator.cpp:1488
+#: part/pageviewannotator.cpp:1347
 #, kde-format
 msgid "Rectangle"
 msgstr "Прямоугольник"
@@ -805,7 +821,7 @@ msgid "Ellipse with Comment"
 msgstr "Эллипс, содержащий комментарий"
 
 #: gui/guiutils.cpp:74 part/annotationwidgets.cpp:701
-#: part/pageviewannotator.cpp:1476
+#: part/pageviewannotator.cpp:1335
 #, kde-format
 msgid "Ellipse"
 msgstr "Эллипс"
@@ -826,7 +842,7 @@ msgid "Squiggle with Comment"
 msgstr "Подчёркивание волнистой линией, содержащее комментарий"
 
 #: gui/guiutils.cpp:87 part/annotationwidgets.cpp:654
-#: part/pageviewannotator.cpp:1490
+#: part/pageviewannotator.cpp:1349
 #, kde-format
 msgid "Squiggle"
 msgstr "Волнистая линия"
@@ -837,7 +853,7 @@ msgid "Underline with Comment"
 msgstr "Подчёркивание текста, содержащее комментарий"
 
 #: gui/guiutils.cpp:91 part/annotationwidgets.cpp:655
-#: part/pageviewannotator.cpp:1498
+#: part/pageviewannotator.cpp:1357
 #, kde-format
 msgid "Underline"
 msgstr "Подчёркивание"
@@ -850,7 +866,7 @@ msgstr "Перечёркивание текста, содержащее комм
 #: gui/guiutils.cpp:95
 #, kde-format
 msgid "Strike Out"
-msgstr "Перечёркнутый текст"
+msgstr "Перечёркивание"
 
 #: gui/guiutils.cpp:102
 #, kde-format
@@ -858,7 +874,7 @@ msgid "Stamp with Comment"
 msgstr "Штамп, содержащий комментарий"
 
 #: gui/guiutils.cpp:102 part/editannottooldialog.cpp:95
-#: part/pageviewannotator.cpp:1492
+#: part/pageviewannotator.cpp:1351
 #, kde-format
 msgid "Stamp"
 msgstr "Штамп"
@@ -869,7 +885,7 @@ msgid "Freehand Line with Comment"
 msgstr "Произвольная линия, содержащая комментарий"
 
 #: gui/guiutils.cpp:106 part/editannottooldialog.cpp:90
-#: part/pageviewannotator.cpp:1480
+#: part/pageviewannotator.cpp:1339
 #, kde-format
 msgid "Freehand Line"
 msgstr "Произвольная линия"
@@ -877,12 +893,12 @@ msgstr "Произвольная линия"
 #: gui/guiutils.cpp:110
 #, kde-format
 msgid "Caret"
-msgstr "Поле ввода"
+msgstr "Знак вставки"
 
 #: gui/guiutils.cpp:114
 #, kde-format
 msgid "File Attachment"
-msgstr "Вложение файлов"
+msgstr "Вложенный файл"
 
 #: gui/guiutils.cpp:118
 #, kde-format
@@ -923,7 +939,7 @@ msgctxt "Unknown author"
 msgid "Unknown"
 msgstr "Неизвестный"
 
-#: gui/guiutils.cpp:189 part/presentationwidget.cpp:376
+#: gui/guiutils.cpp:189 part/presentationwidget.cpp:410
 #, kde-format
 msgid "Author: %1"
 msgstr "Автор: %1"
@@ -1117,7 +1133,7 @@ msgstr "Вид использования не указан"
 #, kde-format
 msgctxt "Joins the various ways a signature key can be used in a longer string"
 msgid ", "
-msgstr ","
+msgstr ", "
 
 #: gui/signatureguiutils.cpp:165
 #, kde-format
@@ -1186,12 +1202,12 @@ msgstr "Поле: %1 на странице %2"
 #: gui/signaturemodel.cpp:152
 #, kde-format
 msgid "Rev. %1: Signed By %2"
-msgstr "Редакция %1: Подписана %2"
+msgstr "Редакция %1: подписано %2"
 
 #: gui/signaturemodel.cpp:167
 #, kde-format
 msgid "Signing Time: %1"
-msgstr "Создание подписи: %1"
+msgstr "Время подписания: %1"
 
 #: gui/signaturemodel.cpp:172
 #, kde-format
@@ -1314,7 +1330,7 @@ msgstr "Толщина %1"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1%"
-msgstr "%1%"
+msgstr "%1 %"
 
 #: part/annotationactionhandler.cpp:295
 #, kde-format
@@ -1538,7 +1554,7 @@ msgstr "Волнистая линия"
 #, kde-format
 msgctxt "@action:intoolbar Annotation tool"
 msgid "Strike Out"
-msgstr "Перечёркнутый текст"
+msgstr "Перечёркивание"
 
 #: part/annotationactionhandler.cpp:561
 #, kde-format
@@ -1556,7 +1572,7 @@ msgstr "Встроенная заметка"
 #, kde-format
 msgctxt "@action:intoolbar Annotation tool"
 msgid "Popup Note"
-msgstr "Висящая заметка"
+msgstr "Всплывающая заметка"
 
 #: part/annotationactionhandler.cpp:564
 #, kde-format
@@ -1598,7 +1614,7 @@ msgstr "Многоугольник"
 #, kde-format
 msgctxt "@action"
 msgid "Geometrical shapes"
-msgstr "Геометрическая фигура"
+msgstr "Геометрические фигуры"
 
 #: part/annotationactionhandler.cpp:617
 #, kde-format
@@ -1628,7 +1644,7 @@ msgstr "Панель быстрого комментирования"
 msgctxt ""
 "@action:intoolbar Add current annotation tool to the quick annotations list"
 msgid "Add to Quick Annotations"
-msgstr "Добавить в панель инструментов комментирования"
+msgstr "Добавить в быстрое комментирование"
 
 #: part/annotationactionhandler.cpp:667
 #, kde-format
@@ -1642,7 +1658,7 @@ msgstr "Оставить активным"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep the annotation tool active after use"
-msgstr "Не закрывать "
+msgstr "Оставлять инструмент комментирования активным после использования"
 
 #: part/annotationactionhandler.cpp:673
 #, kde-format
@@ -1682,7 +1698,7 @@ msgctxt ""
 "@item:inlistbox Annotation opacity percentage level, make sure to include %1 "
 "in your translation"
 msgid "%1%"
-msgstr "%1%"
+msgstr "%1 %"
 
 #: part/annotationmodel.cpp:322
 #, kde-format
@@ -1690,12 +1706,12 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "Страница %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3207
+#: part/annotationmodel.cpp:324 part/part.cpp:3219
 #, kde-format
 msgid "Page %1"
 msgstr "Страница %1"
 
-#: part/annotationpopup.cpp:127
+#: part/annotationpopup.cpp:128
 #, kde-format
 msgctxt "Menu title"
 msgid "Annotation"
@@ -1705,67 +1721,77 @@ msgstr[1] "%1 комментария"
 msgstr[2] "%1 комментариев"
 msgstr[3] "Комментарий"
 
-#: part/annotationpopup.cpp:129 part/annotationpopup.cpp:199
+#: part/annotationpopup.cpp:130 part/annotationpopup.cpp:200
 #, kde-format
 msgid "&Open Pop-up Note"
 msgstr "&Открыть заметку"
 
-#: part/annotationpopup.cpp:137 part/annotationpopup.cpp:206
-#: part/bookmarklist.cpp:263 part/part.cpp:2288 part/part.cpp:3213
+#: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
+#: part/bookmarklist.cpp:263 part/part.cpp:2300 part/part.cpp:3225
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "Удалить закладку"
 
-#: part/annotationpopup.cpp:141 part/annotationpopup.cpp:209 part/part.cpp:3215
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3227
 #, kde-format
 msgid "Add Bookmark"
 msgstr "Добавить закладку"
 
-#: part/annotationpopup.cpp:146 part/annotationpopup.cpp:213
+#: part/annotationpopup.cpp:147 part/annotationpopup.cpp:214
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
 msgstr "Копировать"
 
-#: part/annotationpopup.cpp:150 part/annotationpopup.cpp:217
+#: part/annotationpopup.cpp:151 part/annotationpopup.cpp:218
 #, kde-format
 msgid "Paste"
 msgstr "Вставить"
 
-#: part/annotationpopup.cpp:155 part/annotationpopup.cpp:222
+#: part/annotationpopup.cpp:156 part/annotationpopup.cpp:223
 #, kde-format
 msgid "Copy Text to Clipboard"
 msgstr "Копировать текст в буфер обмена"
 
-#: part/annotationpopup.cpp:159 part/annotationpopup.cpp:226
-#: part/pageview.cpp:2588 part/pageview.cpp:2940 part/pageview.cpp:2942
-#: part/pageview.cpp:3102 part/pageview.cpp:3163 part/pageview.cpp:3165
+#: part/annotationpopup.cpp:160 part/annotationpopup.cpp:227
+#: part/pageview.cpp:2798 part/pageview.cpp:3150 part/pageview.cpp:3152
+#: part/pageview.cpp:3312 part/pageview.cpp:3373 part/pageview.cpp:3375
 #, kde-format
 msgid "Copy forbidden by DRM"
 msgstr "Копирование запрещено DRM"
 
-#: part/annotationpopup.cpp:164 part/annotationpopup.cpp:231
+#: part/annotationpopup.cpp:165 part/annotationpopup.cpp:232
 #, kde-format
 msgid "&Delete"
 msgstr "&Удалить"
 
-#: part/annotationpopup.cpp:178 part/annotationpopup.cpp:235 part/part.cpp:750
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:746
 #: part/propertiesdialog.cpp:54
 #, kde-format
 msgid "&Properties"
 msgstr "&Свойства"
 
-#: part/annotationpopup.cpp:185 part/annotationpopup.cpp:241
+#: part/annotationpopup.cpp:186 part/annotationpopup.cpp:242
 #, kde-format
 msgctxt "%1 is the name of the file to open"
 msgid "&Open '%1'…"
 msgstr "&Открыть «%1»…"
 
-#: part/annotationpopup.cpp:189 part/annotationpopup.cpp:245
+#: part/annotationpopup.cpp:190 part/annotationpopup.cpp:246
 #, kde-format
 msgctxt "%1 is the name of the file to save"
 msgid "&Save '%1'…"
 msgstr "&Сохранить «%1»…"
+
+#: part/annotationpopup.cpp:256 part/pageview.cpp:4852
+#, kde-format
+msgid "Play this Sound"
+msgstr "Воспроизвести этот звук"
+
+#: part/annotationpopup.cpp:259 part/pageview.cpp:4854
+#, kde-format
+msgid "Stop Sound"
+msgstr "Остановить звук"
 
 #: part/annotationpropertiesdialog.cpp:54
 #, kde-format
@@ -1795,7 +1821,7 @@ msgstr "Изменение:"
 #: part/annotationpropertiesdialog.cpp:108
 #, kde-format
 msgid "Pop-up Note Properties"
-msgstr "Свойства висящей заметки"
+msgstr "Свойства всплывающей заметки"
 
 #: part/annotationpropertiesdialog.cpp:111
 #, kde-format
@@ -1840,12 +1866,12 @@ msgstr "Свойства произвольной линии"
 #: part/annotationpropertiesdialog.cpp:137
 #, kde-format
 msgid "Caret Properties"
-msgstr "Свойства поля ввода"
+msgstr "Свойства знака вставки"
 
 #: part/annotationpropertiesdialog.cpp:140
 #, kde-format
 msgid "File Attachment Properties"
-msgstr "Свойства вложения файлов"
+msgstr "Свойства вложенного файла"
 
 #: part/annotationpropertiesdialog.cpp:143
 #, kde-format
@@ -1902,7 +1928,7 @@ msgstr "&Цвет:"
 #, kde-format
 msgctxt "@label:spinbox Suffix for the opacity level, e.g. '80%'"
 msgid "%v%"
-msgstr "%v%"
+msgstr "%v %"
 
 #: part/annotationwidgets.cpp:275 part/editdrawingtooldialog.cpp:68
 #, kde-format
@@ -2162,14 +2188,15 @@ msgid "Shape fill:"
 msgstr "Заливка:"
 
 #: part/annotationwidgets.cpp:651 part/annotationwidgets.cpp:685
+#: part/exportimagedialog.cpp:40
 #, kde-format
 msgid "Type:"
 msgstr "Тип:"
 
-#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1496
+#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1355
 #, kde-format
 msgid "Strike out"
-msgstr "Перечёркнутый текст"
+msgstr "Перечёркивание"
 
 #: part/annotationwidgets.cpp:745
 #, kde-format
@@ -2230,7 +2257,7 @@ msgstr "Описание:"
 #: part/annotationwidgets.cpp:843
 #, kde-format
 msgid "Caret symbol:"
-msgstr "Знак поля ввода:"
+msgstr "Символ знака вставки:"
 
 #: part/annotationwidgets.cpp:845
 #, kde-format
@@ -2282,7 +2309,7 @@ msgstr "Не удалось найти программу «latex»."
 #: part/annotwindow.cpp:577
 #, kde-format
 msgid "LaTeX rendering failed"
-msgstr "Вывести данные LaTeX не удалось"
+msgstr "Не удалось преобразовать LaTeX"
 
 #: part/annotwindow.cpp:567
 #, kde-format
@@ -2343,12 +2370,12 @@ msgstr "Показать для всех документов"
 msgid "Search…"
 msgstr "Поиск…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3195
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3207
 #, kde-format
 msgid "Expand All"
 msgstr "Развернуть всё"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3196
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3208
 #, kde-format
 msgid "Collapse All"
 msgstr "Свернуть всё"
@@ -2358,8 +2385,8 @@ msgstr "Свернуть всё"
 msgid "Go to This Bookmark"
 msgstr "Перейти к этой закладке"
 
-#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:692
-#: part/part.cpp:2483
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:688
+#: part/part.cpp:2495
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "Переименовать закладку"
@@ -2388,7 +2415,7 @@ msgstr "Экспортировать…"
 #: part/certificateviewer.cpp:56 part/preferencesdialog.cpp:41
 #, kde-format
 msgid "General"
-msgstr "Главное"
+msgstr "Общие"
 
 #: part/certificateviewer.cpp:63
 #, kde-format
@@ -2486,7 +2513,7 @@ msgstr "Не удалось выполнить экспорт сертифика
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Color Mode"
-msgstr "&Цветовой режим:"
+msgstr "&Цветовой режим"
 
 #: part/colormodemenu.cpp:20
 #, kde-format
@@ -2625,8 +2652,8 @@ msgstr "Изменить цвета"
 msgctxt "@info Config dialog, accessibility page"
 msgid "<b>Warning:</b> these options can badly affect drawing speed."
 msgstr ""
-"<b>Предупреждение</b>: этот параметр резко снижает скорость вывода "
-"изображения."
+"<b>Предупреждение:</b> эти параметры могут значительно снизить скорость "
+"отрисовки."
 
 #: part/dlgaccessibility.cpp:60
 #, kde-format
@@ -2730,31 +2757,31 @@ msgctxt "&label:listbox Config dialog, accessibility page"
 msgid "Text-to-speech voice:"
 msgstr "Голос синтеза речи:"
 
-#: part/dlgannotations.cpp:25
+#: part/dlgannotations.cpp:26
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Full Annotation Toolbar"
 msgstr "Полная панель рецензирования"
 
-#: part/dlgannotations.cpp:26
+#: part/dlgannotations.cpp:27
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Quick Annotation Toolbar"
 msgstr "Панель быстрого комментирования"
 
-#: part/dlgannotations.cpp:28
+#: part/dlgannotations.cpp:29
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "Annotation toolbar:"
 msgstr "Панель рецензирования:"
 
-#: part/dlgannotations.cpp:34
+#: part/dlgannotations.cpp:35
 #, kde-format
 msgctxt "@label:textbox Config dialog, annotations page"
 msgid "Author:"
 msgstr "Автор:"
 
-#: part/dlgannotations.cpp:38
+#: part/dlgannotations.cpp:39
 #, kde-format
 msgctxt "@info Config dialog, annotations page"
 msgid ""
@@ -2762,17 +2789,23 @@ msgid ""
 "information is saved in annotated documents, and so will be transmitted "
 "together with the document."
 msgstr ""
-"<b>Внимание:</b> эта информация используется только для создания примечаний. "
-"Данные  сохранены в рецензируемых документах и будут передаваться вместе с "
+"<b>Примечание:</b> эта информация используется только для комментариев. "
+"Данные сохраняются в рецензируемых документах и будут передаваться вместе с "
 "ними."
 
-#: part/dlgannotations.cpp:48
+#: part/dlgannotations.cpp:46
+#, kde-format
+msgctxt "@option:check Config dialog, annotations page"
+msgid "Prefill new annotations with the selected text."
+msgstr "Заполнять новые примечания выделенным текстом"
+
+#: part/dlgannotations.cpp:56
 #, kde-format
 msgctxt ""
 "@label Config dialog, annotations page, heading line for Quick Annotations "
 "tool manager"
 msgid "<h3>Quick Annotation Tools</h3>"
-msgstr "<h3>Инструменты комментирования</h3>"
+msgstr "<h3>Инструменты быстрого комментирования</h3>"
 
 #: part/dlgeditor.cpp:28
 #, kde-format
@@ -2865,115 +2898,115 @@ msgctxt "@label:textbox Config dialog, editor page"
 msgid "Command:"
 msgstr "Команда:"
 
-#: part/dlggeneral.cpp:35
+#: part/dlggeneral.cpp:91
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Use smooth scrolling"
 msgstr "Использовать плавную прокрутку"
 
-#: part/dlggeneral.cpp:37
+#: part/dlggeneral.cpp:93
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Appearance:"
 msgstr "Внешний вид:"
 
-#: part/dlggeneral.cpp:41
+#: part/dlggeneral.cpp:97
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show scrollbars"
 msgstr "Показывать полосы прокрутки"
 
-#: part/dlggeneral.cpp:48
+#: part/dlggeneral.cpp:104
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Link the thumbnails with the page"
 msgstr "Связать миниатюры с показом страницы"
 
-#: part/dlggeneral.cpp:55
+#: part/dlggeneral.cpp:111
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show hints and info messages"
 msgstr "Показывать подсказки и информационные сообщения"
 
-#: part/dlggeneral.cpp:61
+#: part/dlggeneral.cpp:117
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Notify about embedded files, forms, or signatures"
 msgstr "Показывать уведомление о внедрённых файлах, формах или подписях"
 
-#: part/dlggeneral.cpp:68
+#: part/dlggeneral.cpp:124
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Display document title in titlebar if available"
 msgstr "Показывать заголовок документа в заголовке окна, если возможно"
 
-#: part/dlggeneral.cpp:74
+#: part/dlggeneral.cpp:130
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display file name only"
 msgstr "Выводить только имя файла"
 
-#: part/dlggeneral.cpp:75
+#: part/dlggeneral.cpp:131
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display full file path"
 msgstr "Выводить полный путь к файлу"
 
-#: part/dlggeneral.cpp:77
+#: part/dlggeneral.cpp:133
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "When not displaying document title:"
 msgstr "Когда не выводится заголовок документа:"
 
-#: part/dlggeneral.cpp:92
+#: part/dlggeneral.cpp:148
 #, kde-format
 msgctxt "@label:listbox Config dialog, general page"
 msgid "Use custom background color:"
 msgstr "Задать цвет фона:"
 
-#: part/dlggeneral.cpp:114
+#: part/dlggeneral.cpp:170
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Program features:"
-msgstr "Параметры программы:"
+msgstr "Параметры приложения:"
 
-#: part/dlggeneral.cpp:121
+#: part/dlggeneral.cpp:177
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open new files in tabs"
 msgstr "Открывать новые файлы во вкладках"
 
-#: part/dlggeneral.cpp:126
+#: part/dlggeneral.cpp:182
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Switch to existing tab if file is already open"
 msgstr "Не открывать один и тот же файл в двух вкладках"
 
-#: part/dlggeneral.cpp:139
+#: part/dlggeneral.cpp:195
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Obey DRM limitations"
-msgstr "Соблюдение авторских прав"
+msgstr "Соблюдать ограничения DRM"
 
-#: part/dlggeneral.cpp:148
+#: part/dlggeneral.cpp:204
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Reload document on file change"
-msgstr "Обновлять файлы при обнаружении их изменения"
+msgstr "Перезагружать документ при изменении файла"
 
-#: part/dlggeneral.cpp:155
+#: part/dlggeneral.cpp:211
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show backend selection dialog"
 msgstr "Выводить диалог выбора модуля формата"
 
-#: part/dlggeneral.cpp:162
+#: part/dlggeneral.cpp:218
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Right to left reading direction"
 msgstr "Чтение справа налево"
 
-#: part/dlggeneral.cpp:168
+#: part/dlggeneral.cpp:224
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid ""
@@ -2983,50 +3016,50 @@ msgstr ""
 "Использовать сведения о файлах для принятия решения об открытии в режиме "
 "«рулоном» по умолчанию"
 
-#: part/dlggeneral.cpp:178
+#: part/dlggeneral.cpp:236
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "For files without file information, open in continuous mode by default"
 msgstr "По умолчанию открывать файлы без сведений в режиме «рулоном»"
 
-#: part/dlggeneral.cpp:180
+#: part/dlggeneral.cpp:238
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open in continuous mode by default"
 msgstr "Открывать по умолчанию в режиме «рулоном»"
 
-#: part/dlggeneral.cpp:188
+#: part/dlggeneral.cpp:246
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Continue from last viewed page"
-msgstr "Продолжить с последней просмотренной страницы"
+msgstr "Продолжать с последней просмотренной страницы"
 
-#: part/dlggeneral.cpp:195
+#: part/dlggeneral.cpp:253
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "When using Browse Tool, wrap cursor at screen edges"
 msgstr ""
 "Переносить курсор при его выходе за край экрана в режиме перетаскивания"
 
-#: part/dlggeneral.cpp:203
+#: part/dlggeneral.cpp:261
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Items in recent history:"
 msgstr "Длина журнала последних файлов:"
 
-#: part/dlggeneral.cpp:218
+#: part/dlggeneral.cpp:276
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Overview columns:"
 msgstr "Столбцов в режиме обзора:"
 
-#: part/dlggeneral.cpp:225
+#: part/dlggeneral.cpp:283
 #, kde-format
 msgctxt "@item:spinbox Config dialog, general page, page overlap factor"
 msgid "%v%"
-msgstr "%v%"
+msgstr "%v %"
 
-#: part/dlggeneral.cpp:226
+#: part/dlggeneral.cpp:284
 #, kde-format
 msgctxt "@info:tooltip Config dialog, general page"
 msgid ""
@@ -3036,49 +3069,63 @@ msgstr ""
 "Определяет, какая часть текущей видимой области будет оставаться видна при "
 "перемещении клавишами Page Up/Page Down."
 
-#: part/dlggeneral.cpp:228
+#: part/dlggeneral.cpp:286
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Page Up/Down overlap:"
 msgstr "Перекрытие Page Up/Down:"
 
-#: part/dlggeneral.cpp:233
+#: part/dlggeneral.cpp:293
+#, kde-format
+msgctxt "@info:tooltip Config dialog, general page"
+msgid "Defines the vertical spacing between pages in continuous mode."
+msgstr ""
+"Задаёт расстояние между страницами по вертикали в режиме непрерывной "
+"прокрутки."
+
+#: part/dlggeneral.cpp:295
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Vertical page spacing:"
+msgstr "Расстояние между страницами:"
+
+#: part/dlggeneral.cpp:300
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, custom zoom factor"
 msgid "%v%"
-msgstr "%v%"
+msgstr "%v %"
 
-#: part/dlggeneral.cpp:237
+#: part/dlggeneral.cpp:304
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "100%"
-msgstr "100%"
+msgstr "100 %"
 
-#: part/dlggeneral.cpp:238
+#: part/dlggeneral.cpp:305
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Width"
 msgstr "По ширине страницы"
 
-#: part/dlggeneral.cpp:239
+#: part/dlggeneral.cpp:306
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Page"
 msgstr "Страница целиком"
 
-#: part/dlggeneral.cpp:240
+#: part/dlggeneral.cpp:307
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Auto Fit"
 msgstr "Автоматическая подгонка"
 
-#: part/dlggeneral.cpp:241
+#: part/dlggeneral.cpp:308
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Custom"
 msgstr "Пользовательский"
 
-#: part/dlggeneral.cpp:242
+#: part/dlggeneral.cpp:309
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid ""
@@ -3089,7 +3136,7 @@ msgstr ""
 "открываемые впервые. Для уже открывавшихся файлов применяется масштаб, "
 "установленный ранее."
 
-#: part/dlggeneral.cpp:246
+#: part/dlggeneral.cpp:313
 #, kde-format
 msgctxt "label:listbox Config dialog, general page, default zoom"
 msgid "Default zoom:"
@@ -3194,8 +3241,8 @@ msgid ""
 "maximum 50% of your total memory or your free memory, whatever is bigger.)"
 msgstr ""
 "Загружать и держать всё в памяти. Использовать предварительную загрузку всех "
-"страниц. Будет использована вся свободная память, но не более 50% от общего "
-"объёма оперативной памяти."
+"страниц. Будет использовано не более 50 % общего объёма памяти или весь "
+"объём свободной памяти — в зависимости от того, что больше."
 
 #: part/dlgpresentation.cpp:38
 #, kde-format
@@ -3217,7 +3264,7 @@ msgstr "Перелистывать автоматически:"
 #, kde-format
 msgctxt "@option:check Config dialog, presentation page"
 msgid "Loop after last page"
-msgstr "Начать сначала при достижении конца документа"
+msgstr "Начинать сначала при достижении конца документа"
 
 #: part/dlgpresentation.cpp:59
 #, kde-format
@@ -3253,7 +3300,7 @@ msgstr "Цвет фона:"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, presentation page, cursor visibility"
 msgid "Hidden after delay"
-msgstr "Скрыть с задержкой"
+msgstr "Скрывать с задержкой"
 
 #: part/dlgpresentation.cpp:77
 #, kde-format
@@ -3265,7 +3312,7 @@ msgstr "Показывать всегда"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, presentation page, cursor visibility"
 msgid "Always hidden"
-msgstr "Скрыть"
+msgstr "Всегда скрывать"
 
 #: part/dlgpresentation.cpp:80
 #, kde-format
@@ -3277,13 +3324,13 @@ msgstr "Курсор мыши:"
 #, kde-format
 msgctxt "@option:check Config dialog, presentation page"
 msgid "Show progress indicator"
-msgstr "Индикатор выполнения"
+msgstr "Показывать индикатор выполнения"
 
 #: part/dlgpresentation.cpp:90
 #, kde-format
 msgctxt "@option:check Config dialog, presentation page"
 msgid "Show summary page"
-msgstr "Показывать сведения"
+msgstr "Показывать страницу со сводкой"
 
 #: part/dlgpresentation.cpp:100
 #, kde-format
@@ -3337,7 +3384,7 @@ msgstr "Растворение"
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, presentation page, transitions"
 msgid "Fade"
-msgstr "Постепенное исчезание"
+msgstr "Постепенное исчезновение"
 
 #: part/dlgpresentation.cpp:109
 #, kde-format
@@ -3492,12 +3539,12 @@ msgstr "Геометрическая фигура"
 #: part/editannottooldialog.cpp:101
 #, kde-format
 msgid "Create annotation tool"
-msgstr "Создание комментария"
+msgstr "Создание инструмента комментирования"
 
 #: part/editannottooldialog.cpp:103
 #, kde-format
 msgid "Edit annotation tool"
-msgstr "Изменение комментария"
+msgstr "Изменение инструмента комментирования"
 
 #: part/editdrawingtooldialog.cpp:51
 #, kde-format
@@ -3589,13 +3636,92 @@ msgstr "Сохранить &как…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&View…"
-msgstr "&Вид…"
+msgstr "&Просмотреть…"
 
 #: part/embeddedfilesdialog.cpp:171
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open…"
 msgstr "&Открыть…"
+
+#: part/exportimagedialog.cpp:41
+#, kde-format
+msgid "PNG"
+msgstr "PNG"
+
+#: part/exportimagedialog.cpp:44
+#, kde-format
+msgid "Output path:"
+msgstr "Папка назначения:"
+
+#: part/exportimagedialog.cpp:48
+#, kde-format
+msgid "..."
+msgstr "…"
+
+#: part/exportimagedialog.cpp:50
+#, kde-format
+msgid ""
+"The images would be exported in a subfolder in this path of the same name as "
+"the file"
+msgstr ""
+"Изображения будут экспортированы во вложенную папку с именем, совпадающим с "
+"именем файла"
+
+#: part/exportimagedialog.cpp:54
+#, kde-format
+msgid "Export range"
+msgstr "Диапазон экспорта"
+
+#: part/exportimagedialog.cpp:57
+#, kde-format
+msgid "Export all"
+msgstr "Все страницы"
+
+#: part/exportimagedialog.cpp:59
+#, kde-format
+msgid "Pages from"
+msgstr "Страницы с"
+
+#: part/exportimagedialog.cpp:60
+#, kde-format
+msgid "to"
+msgstr "по"
+
+#: part/exportimagedialog.cpp:111
+#, kde-format
+msgid "Export"
+msgstr "Экспортировать"
+
+#: part/exportimagedialog.cpp:130
+#, kde-format
+msgid "Export Image"
+msgstr "Экспорт в изображения"
+
+#: part/exportimagedialog.cpp:225
+#, kde-format
+msgid "Failed to save a file %1"
+msgstr "Не удалось сохранить файл «%1»."
+
+#: part/exportimagedialog.cpp:225 part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed"
+msgstr "Ошибка"
+
+#: part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed creating folder to save images to: %1"
+msgstr "Не удалось создать папку для сохранения изображений: %1"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Exporting images"
+msgstr "Экспорт изображений"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Cancel"
+msgstr "Отмена"
 
 #: part/fileprinterpreview.cpp:113
 #, kde-format
@@ -3665,23 +3791,23 @@ msgstr "С текущей страницы"
 msgid "Find as you type"
 msgstr "Поиск по мере набора"
 
-#: part/formwidgets.cpp:874
+#: part/formwidgets.cpp:872
 #, kde-format
 msgid "All Files (*)"
 msgstr "Все файлы (*)"
 
-#: part/formwidgets.cpp:1284
+#: part/formwidgets.cpp:1282
 #, kde-format
 msgctxt "Digital signature"
 msgid "Signature placeholder (Click to Sign)"
 msgstr "Поле подписи (нажмите для подписания)"
 
-#: part/formwidgets.cpp:1350 part/signaturepanel.cpp:97
+#: part/formwidgets.cpp:1348 part/signaturepanel.cpp:97
 #, kde-format
 msgid "&Sign…"
 msgstr "&Подписать…"
 
-#: part/formwidgets.cpp:1354 part/signaturepropertiesdialog.cpp:43
+#: part/formwidgets.cpp:1352 part/signaturepropertiesdialog.cpp:43
 #, kde-format
 msgid "Signature Properties"
 msgstr "Свойства подписи"
@@ -3703,7 +3829,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "Регулярное выражение"
 
-#: part/layers.cpp:33 part/part.cpp:2331
+#: part/layers.cpp:33 part/part.cpp:2343
 #, kde-format
 msgid "Layers"
 msgstr "Слои"
@@ -3714,210 +3840,210 @@ msgctxt "Layouted like: '5 [pages] of 10'"
 msgid "of"
 msgstr "из"
 
-#: part/pageview.cpp:533
+#: part/pageview.cpp:729
 #, kde-format
 msgid "Zoom"
 msgstr "Масштаб"
 
-#: part/pageview.cpp:545
+#: part/pageview.cpp:741
 #, kde-format
 msgid "Zoom to 100%"
-msgstr "Масштаб 100%"
+msgstr "Масштаб 100 %"
 
-#: part/pageview.cpp:556
+#: part/pageview.cpp:752
 #, kde-format
 msgid "Rotate &Right"
 msgstr "По &часовой стрелке"
 
-#: part/pageview.cpp:557
+#: part/pageview.cpp:753
 #, kde-format
 msgctxt "Rotate right"
 msgid "Right"
 msgstr "По часовой стрелке"
 
-#: part/pageview.cpp:561
+#: part/pageview.cpp:757
 #, kde-format
 msgid "Rotate &Left"
 msgstr "П&ротив часовой стрелки"
 
-#: part/pageview.cpp:562
+#: part/pageview.cpp:758
 #, kde-format
 msgctxt "Rotate left"
 msgid "Left"
 msgstr "Против часовой стрелки"
 
-#: part/pageview.cpp:566
+#: part/pageview.cpp:762
 #, kde-format
 msgid "Original Orientation"
 msgstr "Исходная ориентация"
 
-#: part/pageview.cpp:572
+#: part/pageview.cpp:768
 #, kde-format
 msgid "&Trim View"
 msgstr "Об&резать"
 
-#: part/pageview.cpp:576
+#: part/pageview.cpp:772
 #, kde-format
 msgid "&Trim Margins"
 msgstr "Обр&езать поля"
 
-#: part/pageview.cpp:583
+#: part/pageview.cpp:779
 #, kde-format
 msgid "Trim To &Selection"
 msgstr "Обрезать по в&ыделению"
 
-#: part/pageview.cpp:589
+#: part/pageview.cpp:785
 #, kde-format
 msgid "Fit &Width"
 msgstr "По &ширине страницы"
 
-#: part/pageview.cpp:593
+#: part/pageview.cpp:789
 #, kde-format
 msgid "Fit &Page"
 msgstr "Страница &целиком"
 
-#: part/pageview.cpp:597
+#: part/pageview.cpp:793
 #, kde-format
 msgid "&Auto Fit"
 msgstr "&Автоматическая подгонка"
 
-#: part/pageview.cpp:601
+#: part/pageview.cpp:797
 #, kde-format
 msgid "Fit Wi&ndow to Page"
 msgstr "О&кно по размеру страницы"
 
-#: part/pageview.cpp:608
+#: part/pageview.cpp:804
 #, kde-format
 msgid "&View Mode"
 msgstr "Ре&жим просмотра"
 
-#: part/pageview.cpp:620
+#: part/pageview.cpp:816
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Single Page"
 msgstr "&Одна страница"
 
-#: part/pageview.cpp:621
+#: part/pageview.cpp:817
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Facing Pages"
 msgstr "&Развороты"
 
-#: part/pageview.cpp:622
+#: part/pageview.cpp:818
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Facing Pages (&Center First Page)"
 msgstr "Развороты (&первая страница отдельно)"
 
-#: part/pageview.cpp:625
+#: part/pageview.cpp:821
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Overview"
 msgstr "О&бзор"
 
-#: part/pageview.cpp:637
+#: part/pageview.cpp:833
 #, kde-format
 msgid "&Continuous"
 msgstr "&Рулоном"
 
-#: part/pageview.cpp:644
+#: part/pageview.cpp:840
 #, kde-format
 msgctxt "@action page layout"
 msgid "Use Right to Left Reading Direction"
 msgstr "Чтение справа налево"
 
-#: part/pageview.cpp:653
+#: part/pageview.cpp:849
 #, kde-format
 msgid "&Browse"
 msgstr "&Перетаскивание"
 
-#: part/pageview.cpp:661
+#: part/pageview.cpp:857
 #, kde-format
 msgid "&Zoom"
 msgstr "&Масштаб"
 
-#: part/pageview.cpp:681
+#: part/pageview.cpp:877
 #, kde-format
 msgid "Area &Selection"
 msgstr "Выделение &области"
 
-#: part/pageview.cpp:688
+#: part/pageview.cpp:884
 #, kde-format
 msgid "&Text Selection"
 msgstr "Выделение &текста"
 
-#: part/pageview.cpp:695
+#: part/pageview.cpp:891
 #, kde-format
 msgid "T&able Selection"
 msgstr "Выделение &таблиц"
 
-#: part/pageview.cpp:702
+#: part/pageview.cpp:898
 #, kde-format
 msgid "&Magnifier"
 msgstr "&Лупа"
 
-#: part/pageview.cpp:711
+#: part/pageview.cpp:907
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tools"
 msgstr "Инструменты выделения"
 
-#: part/pageview.cpp:737
+#: part/pageview.cpp:933
 #, kde-format
 msgid "Digitally &Sign…"
 msgstr "Цифровая &подпись…"
 
-#: part/pageview.cpp:743
+#: part/pageview.cpp:939
 #, kde-format
 msgid "Speak Whole Document"
 msgstr "Зачитать весь документ"
 
-#: part/pageview.cpp:748
+#: part/pageview.cpp:944
 #, kde-format
 msgid "Speak From Current Page"
 msgstr "Зачитать начиная с текущей страницы"
 
-#: part/pageview.cpp:753
+#: part/pageview.cpp:949
 #, kde-format
 msgid "Speak Current Page"
 msgstr "Зачитать текущую страницу"
 
-#: part/pageview.cpp:758
+#: part/pageview.cpp:954
 #, kde-format
 msgid "Stop Speaking"
 msgstr "Прекратить зачитывание"
 
-#: part/pageview.cpp:763
+#: part/pageview.cpp:959
 #, kde-format
 msgid "Pause/Resume Speaking"
 msgstr "Приостановить / продолжить зачитывание"
 
-#: part/pageview.cpp:775
+#: part/pageview.cpp:971
 #, kde-format
 msgid "Scroll Up"
 msgstr "Автоматическая прокрутка вверх"
 
-#: part/pageview.cpp:781
+#: part/pageview.cpp:977
 #, kde-format
 msgid "Scroll Down"
 msgstr "Автоматическая прокрутка вниз"
 
-#: part/pageview.cpp:787
+#: part/pageview.cpp:983
 #, kde-format
 msgid "Scroll Page Up"
 msgstr "Прокрутить на страницу вверх"
 
-#: part/pageview.cpp:793
+#: part/pageview.cpp:989
 #, kde-format
 msgid "Scroll Page Down"
 msgstr "Прокрутить на страницу вниз"
 
-#: part/pageview.cpp:799
+#: part/pageview.cpp:995
 #, kde-format
 msgid "Show Forms"
 msgstr "Показывать формы"
 
-#: part/pageview.cpp:1311
+#: part/pageview.cpp:1512
 #, kde-format
 msgid " Loaded a one-page document."
 msgid_plural " Loaded a %1-page document."
@@ -3926,12 +4052,12 @@ msgstr[1] " Загружен документ (%1 страницы)."
 msgstr[2] " Загружен документ (%1 страниц)."
 msgstr[3] " Загружен документ (%1 страница)."
 
-#: part/pageview.cpp:2582
+#: part/pageview.cpp:2792
 #, kde-format
 msgid "Copy Table Contents to Clipboard"
 msgstr "Копировать таблицу в буфер обмена"
 
-#: part/pageview.cpp:2932
+#: part/pageview.cpp:3142
 #, kde-format
 msgid "Text (1 character)"
 msgid_plural "Text (%1 characters)"
@@ -3940,152 +4066,142 @@ msgstr[1] "Текст (%1 символа)"
 msgstr[2] "Текст (%1 символов)"
 msgstr[3] "Текст (%1 символ)"
 
-#: part/pageview.cpp:2933 part/pageview.cpp:2955
+#: part/pageview.cpp:3143 part/pageview.cpp:3165
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "Копировать в буфер обмена"
 
-#: part/pageview.cpp:2935 part/pageview.cpp:3154 part/part.cpp:843
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:841
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "Копировать текст (без разрывов строк)"
 
-#: part/pageview.cpp:2946 part/pageview.cpp:3158
+#: part/pageview.cpp:3156 part/pageview.cpp:3368
 #, kde-format
 msgid "Speak Text"
 msgstr "Зачитать текст"
 
-#: part/pageview.cpp:2954
+#: part/pageview.cpp:3164
 #, kde-format
 msgid "Image (%1 × %2 pixels)"
-msgstr "Изображение (%1 х %2 точек)"
+msgstr "Изображение (%1 × %2 пикселов)"
 
-#: part/pageview.cpp:2956
+#: part/pageview.cpp:3166
 #, kde-format
 msgid "Save to File…"
 msgstr "Сохранить в файл…"
 
-#: part/pageview.cpp:2976
+#: part/pageview.cpp:3186
 #, kde-format
 msgid "Image [%1 × %2] copied to clipboard."
 msgstr "Изображение %1×%2 скопировано в буфер обмена."
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Save file"
 msgstr "Сохранение изображения в файл"
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Images (*.png *.jpeg)"
 msgstr "Изображения (*.png *.jpeg)"
 
-#: part/pageview.cpp:2981
+#: part/pageview.cpp:3191
 #, kde-format
 msgid "File not saved."
 msgstr "Файл не сохранён."
 
-#: part/pageview.cpp:2992
+#: part/pageview.cpp:3202
 #, kde-format
 msgid "Image [%1 × %2] saved to %3 file."
 msgstr "Изображение %1×%2 сохранено в файл «%3»."
 
-#: part/pageview.cpp:3153
+#: part/pageview.cpp:3363
 #, kde-format
 msgid "Copy Text"
 msgstr "Копировать текст"
 
-#: part/pageview.cpp:3176
+#: part/pageview.cpp:3386
 #, kde-format
 msgid "Go to '%1'"
-msgstr "Перейти на страницу %1"
+msgstr "Перейти к «%1»"
 
-#: part/pageview.cpp:4207 part/part.cpp:3218
+#: part/pageview.cpp:4433 part/part.cpp:3230
 #, kde-format
 msgid "Fit Width"
 msgstr "По ширине страницы"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Fit Page"
 msgstr "Страница целиком"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Auto Fit"
 msgstr "Автоматическая подгонка"
 
-#: part/pageview.cpp:4230
+#: part/pageview.cpp:4456
 #, kde-format
 msgctxt ""
 "Zoom percentage value %1 will be replaced by the actual zoom factor value, "
 "so make sure you include it in your translation in order to not to break "
 "anything"
 msgid "%1%"
-msgstr "%1%"
+msgstr "%1 %"
 
-#: part/pageview.cpp:4513
+#: part/pageview.cpp:4809
 #, kde-format
 msgid "Search for '%1' with"
 msgstr "Поиск «%1» в"
 
-#: part/pageview.cpp:4527
+#: part/pageview.cpp:4823
 #, kde-format
 msgid "Configure Web Shortcuts…"
 msgstr "Настроить веб-сокращения…"
 
-#: part/pageview.cpp:4553
+#: part/pageview.cpp:4849
 #, kde-format
 msgid "Follow This Link"
 msgstr "Перейти по ссылке"
 
-#: part/pageview.cpp:4556
-#, kde-format
-msgid "Play this Sound"
-msgstr "Воспроизвести этот звук"
-
-#: part/pageview.cpp:4558
-#, kde-format
-msgid "Stop Sound"
-msgstr "Остановить звук"
-
-#: part/pageview.cpp:4564
+#: part/pageview.cpp:4860
 #, kde-format
 msgid "Copy Link Address"
-msgstr "Скопировать адрес ссылки"
+msgstr "Копировать адрес ссылки"
 
-#: part/pageview.cpp:4621
+#: part/pageview.cpp:4917
 #, kde-format
 msgid "Search for '%1' in this document"
 msgstr "Искать «%1» в этом документе"
 
-#: part/pageview.cpp:5153
+#: part/pageview.cpp:5450
 #, kde-format
 msgid "Welcome"
 msgstr "Добро пожаловать"
 
-#: part/pageview.cpp:5279
+#: part/pageview.cpp:5571
 #, kde-format
 msgid "Select zooming area. Right-click to zoom out."
 msgstr ""
 "Выберите область для увеличения. Щелчок правой кнопкой мыши уменьшит масштаб."
 
-#: part/pageview.cpp:5294
+#: part/pageview.cpp:5586
 #, kde-format
 msgid "Click to see the magnified view."
-msgstr "Щелкните мышью для просмотра увеличения."
+msgstr "Щёлкните, чтобы увидеть увеличенное изображение."
 
-#: part/pageview.cpp:5311
+#: part/pageview.cpp:5603
 #, kde-format
 msgid "Draw a rectangle around the text/graphics to copy."
 msgstr "Выделите прямоугольную область с текстом или графикой для копирования."
 
-#: part/pageview.cpp:5327
+#: part/pageview.cpp:5619
 #, kde-format
 msgid "Select text"
 msgstr "Выделить текст"
 
-#: part/pageview.cpp:5343
+#: part/pageview.cpp:5635
 #, kde-format
 msgid ""
 "Draw a rectangle around the table, then click near edges to divide up; press "
@@ -4094,7 +4210,7 @@ msgstr ""
 "Выделите прямоугольную область с таблицей, затем щёлкайте у краёв для "
 "разлиновки; нажмите Esc для очистки."
 
-#: part/pageview.cpp:5358 part/pageview.cpp:5366
+#: part/pageview.cpp:5650 part/pageview.cpp:5658
 #, kde-format
 msgid ""
 "All your signing certificates are invalid. In case signing worked before, "
@@ -4103,17 +4219,17 @@ msgstr ""
 "Все ваши сертификаты для создания подписей недействительны. Если они ранее "
 "использовались для подписания, проверьте срок их действия."
 
-#: part/pageview.cpp:5359
+#: part/pageview.cpp:5651
 #, kde-format
 msgid "No valid certificates"
-msgstr "Нет ни одного действительного действующего сертификата"
+msgstr "Нет ни одного действительного сертификата"
 
-#: part/pageview.cpp:5360 part/pageview.cpp:5375
+#: part/pageview.cpp:5652 part/pageview.cpp:5667
 #, kde-format
 msgid "Open Certificate Manager"
 msgstr "Открыть диспетчер сертификатов"
 
-#: part/pageview.cpp:5371
+#: part/pageview.cpp:5663
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>Launch Certificate Manager "
@@ -4123,37 +4239,37 @@ msgstr ""
 "Не найдено ни одного сертификата, пригодного для создания подписи.<br/"
 ">Используйте приложение «Диспетчер сертификатов» для импорта или управления "
 "сертификатами.<br/>Дополнительная информация приведена в руководстве "
-"пользователя программы в разделе <a href=\"%1\">Добавление цифровых "
+"пользователя приложения в разделе <a href=\"%1\">Добавление цифровых "
 "подписей</a>."
 
-#: part/pageview.cpp:5374 part/pageview.cpp:5386
+#: part/pageview.cpp:5666 part/pageview.cpp:5678
 #, kde-format
 msgid "No certificates found"
 msgstr "Не найдено ни одного сертификата"
 
-#: part/pageview.cpp:5384
+#: part/pageview.cpp:5676
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>For more information, "
 "please see the section about <a href=\"%1\">Adding Digital Signatures</a> in "
 "the manual."
 msgstr ""
-"Не найдено ни одного сертификата, пригодного для подписания.<br/> "
-"Дополнительная информация приведена в руководстве пользователя программы в "
+"Не найдено ни одного сертификата, пригодного для подписания.<br/"
+">Дополнительная информация приведена в руководстве пользователя приложения в "
 "разделе <a href=\"%1\">Добавление цифровых подписей</a>."
 
-#: part/pageview.cpp:5409
+#: part/pageview.cpp:5699
 #, kde-format
 msgid "You have unsaved changes. Please save the document before signing it."
 msgstr ""
 "Имеются несохранённые изменения, необходимо сохранить их до подписания."
 
-#: part/pageview.cpp:5432
+#: part/pageview.cpp:5722
 #, kde-format
 msgid "Draw a rectangle to insert the signature field"
 msgstr "Для вставки поля подписи нарисуйте прямоугольник"
 
-#: part/pageview.cpp:5582
+#: part/pageview.cpp:5872
 #, kde-format
 msgid "Draw a rectangle around the page area you wish to keep visible"
 msgstr "Выделите прямоугольную область, которая останется видимой"
@@ -4168,140 +4284,116 @@ msgstr "Новая текстовая заметка"
 msgid "Text of the new note:"
 msgstr "Текст новой заметки:"
 
-#: part/pageviewannotator.cpp:409
+#: part/pageviewannotator.cpp:408
 #, kde-format
 msgid ""
 "Signed by: %1\n"
 "\n"
 "Date: %2"
 msgstr ""
-"Подпись: %1\n"
+"Подписано: %1\n"
 "\n"
 "Дата: %2"
 
-#: part/pageviewannotator.cpp:486
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"A signature of this size may be too small to read. If you would like to "
-"create a potentially more readable signature, press <interface>Start over</"
-"interface> and draw a bigger rectangle."
-msgstr ""
-"Подпись заданного размера очень маленькая для прочтения. Чтобы создать более "
-"читаемую подпись нажмите <interface>Начать заново</interface> и нарисуйте "
-"прямоугольник большего размера."
-
-#: part/pageviewannotator.cpp:488
-#, kde-format
-msgctxt "@action:button"
-msgid "Start Over"
-msgstr "Начать заново"
-
-#: part/pageviewannotator.cpp:489
-#, kde-format
-msgctxt "@action:button"
-msgid "Sign"
-msgstr "Подписать"
-
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name"
 msgstr "Автор"
 
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name for the annotation:"
 msgstr "Имя автора для комментария:"
 
-#: part/pageviewannotator.cpp:1395
+#: part/pageviewannotator.cpp:1254
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw an ellipse (drag to select a zone)"
 msgstr "Нарисуйте эллипс (выделите область мышью)"
 
-#: part/pageviewannotator.cpp:1397
+#: part/pageviewannotator.cpp:1256
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Highlight text"
 msgstr "Выделите текст"
 
-#: part/pageviewannotator.cpp:1399
+#: part/pageviewannotator.cpp:1258
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a freehand line"
 msgstr "Нарисуйте линию от руки"
 
-#: part/pageviewannotator.cpp:1401
+#: part/pageviewannotator.cpp:1260
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Inline Text Annotation (drag to select a zone)"
 msgstr "Встроенный комментарий (выделите мышью область)"
 
-#: part/pageviewannotator.cpp:1403
+#: part/pageviewannotator.cpp:1262
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a pop-up note"
-msgstr "Добавьте висящую заметку"
+msgstr "Добавьте всплывающую заметку"
 
-#: part/pageviewannotator.cpp:1405
+#: part/pageviewannotator.cpp:1264
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a polygon (click on the first point to close it)"
 msgstr "Нарисуйте многоугольник (щёлкните первую точку, чтобы замкнуть его)"
 
-#: part/pageviewannotator.cpp:1407
+#: part/pageviewannotator.cpp:1266
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a rectangle"
 msgstr "Нарисуйте прямоугольник"
 
-#: part/pageviewannotator.cpp:1409
+#: part/pageviewannotator.cpp:1268
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Squiggle text"
 msgstr "Подчеркните текст (волнистой линией)"
 
-#: part/pageviewannotator.cpp:1411
+#: part/pageviewannotator.cpp:1270
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a stamp symbol"
 msgstr "Поставьте штамп"
 
-#: part/pageviewannotator.cpp:1413
+#: part/pageviewannotator.cpp:1272
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a straight line"
 msgstr "Нарисуйте прямую линию"
 
-#: part/pageviewannotator.cpp:1415
+#: part/pageviewannotator.cpp:1274
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Strike out text"
 msgstr "Перечеркните текст"
 
-#: part/pageviewannotator.cpp:1417
+#: part/pageviewannotator.cpp:1276
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Underline text"
 msgstr "Подчеркните текст"
 
-#: part/pageviewannotator.cpp:1419
+#: part/pageviewannotator.cpp:1278
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Typewriter Annotation (drag to select a zone)"
 msgstr "Комментарий «пишущая машинка» (выделите мышью область)"
 
-#: part/pageviewannotator.cpp:1478
+#: part/pageviewannotator.cpp:1337
 #, kde-format
 msgid "Highlighter"
 msgstr "Выделение"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Add favorite annotation"
 msgstr "Добавить избранный инструмент комментирования"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Custom annotation name:"
 msgstr "Название инструмента:"
@@ -4361,7 +4453,7 @@ msgid ""
 "<br/>Please save to a file in order to move them if you want to continue to "
 "edit the document."
 msgstr ""
-"Этот документ содержит примечания или данные форм, которые сохранены в "
+"Этот документ содержит комментарии или данные форм, которые сохранены в "
 "документе предыдущей версией Okular. Сохранение данных внутри документа "
 "<b>более не поддерживается</b>.<br/> Для продолжения редактирования "
 "документа необходимо сохранить данные в отдельный файл."
@@ -4387,212 +4479,212 @@ msgstr ""
 "показаны иначе. При работе с важными документами следует проверить оба "
 "варианта."
 
-#: part/part.cpp:480
+#: part/part.cpp:479
 #, kde-format
 msgid ""
 "Signing in progress. You can adjust the position and size of the signature"
 msgstr "Выполняется подписание. Вы можете настроить положение и размер подписи"
 
-#: part/part.cpp:482
+#: part/part.cpp:481
 #, kde-format
 msgctxt "@action:button finish the signing process"
 msgid "Finish Signing"
 msgstr "Завершить подписание"
 
-#: part/part.cpp:655
+#: part/part.cpp:651
 #, kde-format
 msgctxt "Previous page"
 msgid "Previous"
 msgstr "Предыдущая"
 
-#: part/part.cpp:656
+#: part/part.cpp:652
 #, kde-format
 msgid "Go back to the Previous Page"
 msgstr "Перейти к предыдущей странице"
 
-#: part/part.cpp:657
+#: part/part.cpp:653
 #, kde-format
 msgid "Moves to the previous page of the document"
 msgstr "Предыдущая страница документа"
 
-#: part/part.cpp:664
+#: part/part.cpp:660
 #, kde-format
 msgctxt "Next page"
 msgid "Next"
 msgstr "Следующая"
 
-#: part/part.cpp:665
+#: part/part.cpp:661
 #, kde-format
 msgid "Advance to the Next Page"
 msgstr "Перейти к следующей странице"
 
-#: part/part.cpp:666
+#: part/part.cpp:662
 #, kde-format
 msgid "Moves to the next page of the document"
 msgstr "Следующая страница документа"
 
-#: part/part.cpp:674
+#: part/part.cpp:670
 #, kde-format
 msgid "Beginning of the document"
 msgstr "В начало документа"
 
-#: part/part.cpp:675
+#: part/part.cpp:671
 #, kde-format
 msgid "Moves to the beginning of the document"
 msgstr "Перейти в начало документа"
 
-#: part/part.cpp:679
+#: part/part.cpp:675
 #, kde-format
 msgid "End of the document"
 msgstr "В конец документа"
 
-#: part/part.cpp:680
+#: part/part.cpp:676
 #, kde-format
 msgid "Moves to the end of the document"
 msgstr "Перейти в конец документа"
 
-#: part/part.cpp:694
+#: part/part.cpp:690
 #, kde-format
 msgid "Rename the current bookmark"
 msgstr "Переименовать текущую закладку"
 
-#: part/part.cpp:698
+#: part/part.cpp:694
 #, kde-format
 msgid "Previous Bookmark"
 msgstr "Предыдущая закладка"
 
-#: part/part.cpp:700
+#: part/part.cpp:696
 #, kde-format
 msgid "Go to the previous bookmark"
 msgstr "Перейти к предыдущей закладке"
 
-#: part/part.cpp:704
+#: part/part.cpp:700
 #, kde-format
 msgid "Next Bookmark"
 msgstr "Следующая закладка"
 
-#: part/part.cpp:706
+#: part/part.cpp:702
 #, kde-format
 msgid "Go to the next bookmark"
 msgstr "Перейти к следующей закладке"
 
-#: part/part.cpp:736
+#: part/part.cpp:732
 #, kde-format
 msgid "Configure Okular…"
 msgstr "Настроить Okular…"
 
-#: part/part.cpp:739
+#: part/part.cpp:735
 #, kde-format
 msgid "Configure Viewer…"
-msgstr "Настройка просмотра документа…"
+msgstr "Настроить просмотр документов…"
 
-#: part/part.cpp:774
+#: part/part.cpp:771
 #, kde-format
 msgid "About Backend"
 msgstr "О модуле формата…"
 
-#: part/part.cpp:779
+#: part/part.cpp:776
 #, kde-format
 msgid "Reloa&d"
 msgstr "О&бновить"
 
-#: part/part.cpp:781
+#: part/part.cpp:778
 #, kde-format
 msgid "Reload the current document from disk."
 msgstr "Обновить текущий документ с диска."
 
-#: part/part.cpp:787
+#: part/part.cpp:784
 #, kde-format
 msgid "Close &Find Bar"
 msgstr "&Закрыть панель поиска"
 
-#: part/part.cpp:792
+#: part/part.cpp:789
 #, kde-format
 msgid "Page Number"
 msgstr "Номер страницы"
 
-#: part/part.cpp:796
+#: part/part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Configure Color Modes…"
-msgstr "Настроить режим цвета…"
+msgstr "Настроить цветовые режимы…"
 
-#: part/part.cpp:835 part/part.cpp:3223
+#: part/part.cpp:833 part/part.cpp:3235
 #, kde-format
 msgid "Paste Annotation"
 msgstr "Вставить комментарий"
 
-#: part/part.cpp:853
+#: part/part.cpp:851
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "Выделить весь текст на текущей странице"
 
-#: part/part.cpp:866
+#: part/part.cpp:864
 #, kde-format
 msgid "Show S&idebar"
-msgstr "Боковая панель"
+msgstr "Показать бо&ковую панель"
 
-#: part/part.cpp:875
+#: part/part.cpp:873
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "Показать панель номера &страницы"
 
-#: part/part.cpp:881
+#: part/part.cpp:879
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "Показать панель &подписей"
 
-#: part/part.cpp:892
+#: part/part.cpp:890
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&Встроенные файлы"
 
-#: part/part.cpp:898
+#: part/part.cpp:896
 #, kde-format
 msgid "E&xport As"
 msgstr "&Экспорт в"
 
-#: part/part.cpp:910
+#: part/part.cpp:913
 #, kde-format
 msgid "S&hare"
 msgstr "Под&елиться"
 
-#: part/part.cpp:919
+#: part/part.cpp:922
 #, kde-format
 msgid "P&resentation"
 msgstr "&Режим презентации"
 
-#: part/part.cpp:926
+#: part/part.cpp:929
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "Открыть &папку файла"
 
-#: part/part.cpp:940
+#: part/part.cpp:943
 #, kde-format
 msgid "&Import PostScript as PDF…"
-msgstr "&Импорт Postscript в PDF…"
+msgstr "&Импорт PostScript в PDF…"
 
-#: part/part.cpp:944
+#: part/part.cpp:947
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "Переключиться в режим пустого экрана"
 
-#: part/part.cpp:952
+#: part/part.cpp:955
 #, kde-format
 msgid "Erase Drawing"
 msgstr "Стереть рисунок"
 
-#: part/part.cpp:957
+#: part/part.cpp:960
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "Настроить комментарии…"
 
-#: part/part.cpp:962
+#: part/part.cpp:965
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "Запустить/приостановить презентацию"
 
-#: part/part.cpp:1118
+#: part/part.cpp:1117
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4603,27 +4695,27 @@ msgstr ""
 "сохранить.\n"
 "Все изменения будут потеряны при закрытии Okular."
 
-#: part/part.cpp:1119
+#: part/part.cpp:1118
 #, kde-format
 msgid "Document can't be saved"
 msgstr "Невозможно сохранить документ"
 
-#: part/part.cpp:1148
+#: part/part.cpp:1147
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "Не удалось открыть файл «%1» (%2)."
 
-#: part/part.cpp:1201
+#: part/part.cpp:1200
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "Загрузка %1 была отменена."
 
-#: part/part.cpp:1217
+#: part/part.cpp:1216
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "Невозможно открыть %1. Причина: %2"
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4632,55 +4724,55 @@ msgstr ""
 "Программа «ps2pdf» не найдена, поэтому Okular не может импортировать файлы "
 "PostScript."
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "ps2pdf отсутствует в системе"
 
-#: part/part.cpp:1316
+#: part/part.cpp:1315
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "Файлы PostScript (%1)"
 
-#: part/part.cpp:1332
+#: part/part.cpp:1330
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
-msgstr "Импорт Postscript в PDF (это может занять некоторое время)…"
+msgstr "Импорт PostScript в PDF (это может занять некоторое время)…"
 
-#: part/part.cpp:1464
+#: part/part.cpp:1462
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "Введите пароль для просмотра документа: %1"
 
-#: part/part.cpp:1466
+#: part/part.cpp:1464
 #, kde-format
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "Неправильный пароль. Повторите попытку: %1"
 
-#: part/part.cpp:1477
+#: part/part.cpp:1475
 #, kde-format
 msgid "Document Password"
 msgstr "Пароль к документу"
 
-#: part/part.cpp:1600
+#: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr ""
 "Этот документ содержит формы XFA, которые <b>не поддерживаются</b> в "
 "настоящее время."
 
-#: part/part.cpp:1607
+#: part/part.cpp:1605
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
 "View -> Show Forms."
 msgstr ""
-"Документ содержит формы. Нажмите на кнопке для включения взаимодействия с "
-"ними или используйте пункт меню Вид -> Показать формы"
+"Документ содержит формы. Нажмите кнопку для включения взаимодействия с ними "
+"или используйте пункт меню Вид -> Показать формы."
 
-#: part/part.cpp:1624
+#: part/part.cpp:1622
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4689,7 +4781,7 @@ msgstr ""
 "Редактирование и интерактивные функции отключены для этого документа. Чтобы "
 "внести правки, сохраните копию и заново откройте этот документ."
 
-#: part/part.cpp:1743
+#: part/part.cpp:1754
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4698,27 +4790,27 @@ msgstr ""
 "Этот документ предназначен для просмотра в полноэкранном режиме.\n"
 "Перейти в режим презентации?"
 
-#: part/part.cpp:1745
+#: part/part.cpp:1756
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "Изменение режима просмотра"
 
-#: part/part.cpp:1746
+#: part/part.cpp:1757
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "Войти в режим презентации"
 
-#: part/part.cpp:1747
+#: part/part.cpp:1758
 #, kde-format
 msgid "Deny Request"
 msgstr "Отклонить запрос"
 
-#: part/part.cpp:1837
+#: part/part.cpp:1848
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "Невозможно открыть файл %1. %2"
 
-#: part/part.cpp:1867
+#: part/part.cpp:1878
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4729,25 +4821,25 @@ msgid ""
 msgstr ""
 "В файле <filename>%1</filename> имеются несохранённые изменения, но он был "
 "изменён сторонней программой. При перезагрузке этого файла несохранённые "
-"изменения будут заменены на изменения, внесенные с помощью сторонней "
+"изменения будут заменены на изменения, внесённые с помощью сторонней "
 "программы.<nl/><nl/>Продолжить перезагрузку файла?"
 
-#: part/part.cpp:1871 part/part.cpp:1881
+#: part/part.cpp:1882 part/part.cpp:1892
 #, kde-format
 msgid "File Changed"
 msgstr "Файл изменён"
 
-#: part/part.cpp:1872
+#: part/part.cpp:1883
 #, kde-format
 msgid "Continue Reloading"
-msgstr "Продолжить открытие"
+msgstr "Продолжить перезагрузку"
 
-#: part/part.cpp:1873
+#: part/part.cpp:1884
 #, kde-format
 msgid "Abort Reloading"
-msgstr "Отменить открытие"
+msgstr "Отменить перезагрузку"
 
-#: part/part.cpp:1877
+#: part/part.cpp:1888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4758,100 +4850,100 @@ msgid ""
 msgstr ""
 "В файле <filename>%1</filename> имеются несохранённые изменения, но он был "
 "изменён сторонней программой. При закрытии этого файла несохранённые "
-"изменения будут заменены на изменения, внесенные с помощью сторонней "
-"программы.<nl/><nl/>Продолжить перезагрузку файла?"
+"изменения будут заменены на изменения, внесённые с помощью сторонней "
+"программы.<nl/><nl/>Продолжить закрытие файла?"
 
-#: part/part.cpp:1882
+#: part/part.cpp:1893
 #, kde-format
 msgid "Continue Closing"
 msgstr "Закрыть"
 
-#: part/part.cpp:1883
+#: part/part.cpp:1894
 #, kde-format
 msgid "Abort Closing"
 msgstr "Отменить закрытие"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr "Сохранить изменения, внесённые в «%1», или отклонить (забыть) их?"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Close Document"
 msgstr "Закрытие документа"
 
-#: part/part.cpp:2022
+#: part/part.cpp:2036
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
 "the embedded viewer."
 msgstr ""
 "Эта ссылка закрывает документ, но эта возможность не поддерживается при "
-"встроенном просмотре в другой программе."
+"встроенном просмотре в другом приложении."
 
-#: part/part.cpp:2028
+#: part/part.cpp:2042
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
 "the embedded viewer."
 msgstr ""
 "Эта ссылка закрывает приложение, но эта возможность не поддерживается при "
-"встроенном просмотре в другой программе."
+"встроенном просмотре в другом приложении."
 
-#: part/part.cpp:2120 part/part.cpp:2142
+#: part/part.cpp:2134 part/part.cpp:2154
 #, kde-format
 msgid "Reloading the document…"
 msgstr "Обновление документа…"
 
-#: part/part.cpp:2311 part/toc.cpp:36
+#: part/part.cpp:2323 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "Содержание"
 
-#: part/part.cpp:2340 part/signaturepanel.cpp:45
+#: part/part.cpp:2352 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "Подписи"
 
-#: part/part.cpp:2367
+#: part/part.cpp:2379
 #, kde-format
 msgid "Go to Page"
 msgstr "Перейти на страницу"
 
-#: part/part.cpp:2390
+#: part/part.cpp:2402
 #, kde-format
 msgid "&Page:"
 msgstr "&Страница:"
 
-#: part/part.cpp:2483
+#: part/part.cpp:2495
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "Введите новое название закладки:"
 
-#: part/part.cpp:2529
+#: part/part.cpp:2541
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "Переименовать эту закладку"
 
-#: part/part.cpp:2532
+#: part/part.cpp:2544
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "Удалить эту закладку"
 
-#: part/part.cpp:2618 part/part.cpp:2619 part/part.cpp:3535
-#: part/signaturepartutils.cpp:273
+#: part/part.cpp:2630 part/part.cpp:2631 part/part.cpp:3585
+#: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2626 part/revisionviewer.cpp:44
+#: part/part.cpp:2638 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "Сохранение в файл"
 
-#: part/part.cpp:2643
+#: part/part.cpp:2655
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4860,18 +4952,18 @@ msgstr ""
 "Выбрано сохранение архива Okular без расширения «%1» в конце имени файла. "
 "Такое действие запрещено. Выбрать новое имя?"
 
-#: part/part.cpp:2644
+#: part/part.cpp:2656
 #, kde-format
 msgid "Unsupported extension"
 msgstr "Неподдерживаемое расширение"
 
-#: part/part.cpp:2645
+#: part/part.cpp:2657
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "Выбрать новое имя"
 
-#: part/part.cpp:2688
+#: part/part.cpp:2700
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4883,34 +4975,34 @@ msgstr ""
 "выполнить сохранение сейчас, все выполненные с её помощью изменения будут "
 "потеряны. Продолжить?"
 
-#: part/part.cpp:2691 part/part.cpp:2710 part/part.cpp:2762
+#: part/part.cpp:2703 part/part.cpp:2722 part/part.cpp:2774
 #, kde-format
 msgid "Save - Warning"
 msgstr "Предупреждение"
 
-#: part/part.cpp:2693
+#: part/part.cpp:2705
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "Сохранить копию в другом месте"
 
-#: part/part.cpp:2709
+#: part/part.cpp:2721
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
 "the file needs to be reloaded. You will be asked for the password again and "
 "your undo/redo history will be lost.<br />Do you want to continue?"
 msgstr ""
-"Текущий документ защищён паролем.<br />Чтобы сохранить документ, программе "
-"Okular нужно загрузить его заново, поэтому от вас требуется снова ввести "
-"пароль. При этом будет потеряна история операций редактирования для действий "
-"«Правка -> Отменить/Повторить».<br />Продолжить сохранение?"
+"Текущий документ защищён паролем.<br />Чтобы сохранить документ, Okular "
+"нужно загрузить его заново, поэтому от вас требуется снова ввести пароль. "
+"При этом будет потеряна история операций редактирования для действий «Правка "
+"-> Отменить/Повторить».<br />Продолжить сохранение?"
 
-#: part/part.cpp:2736
+#: part/part.cpp:2748
 #, kde-format
 msgid "Could not open the temporary file for saving."
-msgstr "Не удалось открыть временный файл для сохранения.s"
+msgstr "Не удалось открыть временный файл для сохранения."
 
-#: part/part.cpp:2749
+#: part/part.cpp:2761
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4921,7 +5013,7 @@ msgstr ""
 "только для чтения. Попробуйте выполнить сохранение в другой папке или "
 "изменить разрешения этого файла."
 
-#: part/part.cpp:2761
+#: part/part.cpp:2773
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4931,22 +5023,22 @@ msgstr ""
 "после его сохранения, но при этом будет потеряна история операций "
 "редактирования для действий «Правка -> Отменить/Повторить».<br />Продолжить?"
 
-#: part/part.cpp:2776 part/part.cpp:2845 part/part.cpp:2866 part/part.cpp:3550
+#: part/part.cpp:2788 part/part.cpp:2857 part/part.cpp:2878 part/part.cpp:3633
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr "Не удалось сохранить файл «%1». Попробуйте сохранить в другой папке."
 
-#: part/part.cpp:2789
+#: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
 msgstr "Содержимое форм"
 
-#: part/part.cpp:2792
+#: part/part.cpp:2804
 #, kde-format
 msgid "User annotations"
 msgstr "Пользовательские комментарии"
 
-#: part/part.cpp:2797
+#: part/part.cpp:2809
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4957,17 +5049,17 @@ msgstr ""
 "хранения перечисленных ниже элементов. Чтобы сохранить изменения, сохраните "
 "документ в формате <i>Okular document archive</i>."
 
-#: part/part.cpp:2801 part/part.cpp:2823
+#: part/part.cpp:2813 part/part.cpp:2835
 #, kde-format
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: part/part.cpp:2802 part/part.cpp:2824
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "Сохранить в формате Okular document archive…"
 
-#: part/part.cpp:2814
+#: part/part.cpp:2826
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4980,7 +5072,7 @@ msgstr ""
 "документ в формате <i>Okular document archive</i>. Чтобы сохранить документ "
 "и не сохранять неподдерживаемые элементы, нажмите <i>Продолжить</i>."
 
-#: part/part.cpp:2817
+#: part/part.cpp:2829
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4991,25 +5083,25 @@ msgstr ""
 "Подготовлено сохранение изменений, но текущий формат файла не поддерживает "
 "хранения перечисленных ниже элементов. Чтобы сохранить изменения, сохраните "
 "документ в формате <i>Okular document archive</i>. Чтобы сохранить документ, "
-"нажмите <i>Продолжить</i>, но эти эти элементы и история операций "
-"редактирования для действий «Правка -> Отменить/Повторить» будут утеряны."
+"нажмите <i>Продолжить</i>, но эти элементы и история операций редактирования "
+"для действий «Правка -> Отменить/Повторить» будут утеряны."
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue"
 msgstr "Продолжить"
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue losing changes"
 msgstr "Продолжить без сохранения изменений"
 
-#: part/part.cpp:2847
+#: part/part.cpp:2859
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "Не удалось сохранить файл «%1». %2"
 
-#: part/part.cpp:2886
+#: part/part.cpp:2898
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -5020,7 +5112,7 @@ msgstr ""
 "\n"
 "Документ более не существует."
 
-#: part/part.cpp:2922
+#: part/part.cpp:2934
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -5029,44 +5121,49 @@ msgstr ""
 "Невозможно сохранить файл «%1». Ошибка: «%2». Попробуйте сохранить в другой "
 "папке."
 
-#: part/part.cpp:3193
+#: part/part.cpp:3205
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "Развернуть раздел"
 
-#: part/part.cpp:3194
+#: part/part.cpp:3206
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "Свернуть раздел"
 
-#: part/part.cpp:3210
+#: part/part.cpp:3222
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "Синхронизировать миниатюру с показом страницы"
 
-#: part/part.cpp:3242
+#: part/part.cpp:3254
 #, kde-format
 msgid "Tools"
 msgstr "Сервис"
 
-#: part/part.cpp:3430
+#: part/part.cpp:3442
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "Зачитать"
 
-#: part/part.cpp:3588
+#: part/part.cpp:3597
+#, kde-format
+msgid "Invalid options have been received."
+msgstr "Получены недопустимые параметры."
+
+#: part/part.cpp:3671
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "Печать"
 
-#: part/part.cpp:3651
+#: part/part.cpp:3728
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "Печать документа запрещена."
 
-#: part/part.cpp:3664
+#: part/part.cpp:3741
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
@@ -5074,7 +5171,7 @@ msgstr ""
 "Не удалось напечатать документ. Произошла неизвестная ошибка. Сообщите об "
 "этой проблеме на bugs.kde.org"
 
-#: part/part.cpp:3666
+#: part/part.cpp:3743
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5083,17 +5180,17 @@ msgstr ""
 "Не удалось напечатать документ. Сообщение об ошибке: «%1». Сообщите об этой "
 "проблеме на bugs.kde.org"
 
-#: part/part.cpp:3758
+#: part/part.cpp:3833
 #, kde-format
 msgid "Go to the place you were before"
-msgstr "Перейти на позицию где вы были раньше"
+msgstr "Вернуться к предыдущей позиции"
 
-#: part/part.cpp:3762
+#: part/part.cpp:3837
 #, kde-format
 msgid "Go to the place you were after"
-msgstr "Перейти на позицию где вы были позднее"
+msgstr "Перейти к следующей позиции"
 
-#: part/part.cpp:3787
+#: part/part.cpp:3862
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5102,7 +5199,7 @@ msgstr ""
 "<qt><strong>Ошибка файловой операции!</strong> Невозможно создать временный "
 "файл <nobr><strong>%1</strong></nobr>.</qt>"
 
-#: part/part.cpp:3799
+#: part/part.cpp:3874
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5112,7 +5209,7 @@ msgstr ""
 "<nobr><strong>%1</strong></nobr> для распаковки. Файл не может быть загружен."
 "</qt>"
 
-#: part/part.cpp:3803
+#: part/part.cpp:3878
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5123,18 +5220,18 @@ msgstr ""
 "<qt>Эта ошибка обычно происходит, если у вас недостаточно прав на чтение "
 "выбранного файла. Вы можете проверить владельца и права доступа, нажав "
 "правой кнопкой мыши на файле в диспетчере файлов Dolphin, далее выбрав пункт "
-"меню «Свойства» и открыв вкладку «Права» в открывшемся окне.</qt>"
+"меню «Свойства» и открыв вкладку «Права доступа» в открывшемся окне.</qt>"
 
-#: part/part.cpp:3825
+#: part/part.cpp:3900
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
 "%1</strong></nobr>. The file will not be loaded.</qt>"
 msgstr ""
-"<qt><strong>Ошибка файловой системы!</strong> Невозможно распаковать файл "
+"<qt><strong>Ошибка файловой операции!</strong> Невозможно распаковать файл "
 "<nobr><strong>%1</strong></nobr>. Файл не может быть загружен.</qt>"
 
-#: part/part.cpp:3829
+#: part/part.cpp:3904
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5144,27 +5241,27 @@ msgstr ""
 "проверить целостность файла, попробуйте распаковать файл вручную в командной "
 "строке.</qt>"
 
-#: part/part.cpp:3855
+#: part/part.cpp:3930
 #, kde-format
 msgid "No Bookmarks"
 msgstr "Закладки отсутствуют"
 
-#: part/part.cpp:3926
+#: part/part.cpp:4001
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "Не удалось опубликовать документ: %1"
 
-#: part/part.cpp:3926 part/part.cpp:3932
+#: part/part.cpp:4001 part/part.cpp:4007
 #, kde-format
 msgid "Share"
 msgstr "Опубликовать"
 
-#: part/part.cpp:3930
+#: part/part.cpp:4005
 #, kde-format
 msgid "Document shared successfully"
 msgstr "Документ опубликован успешно"
 
-#: part/part.cpp:3932
+#: part/part.cpp:4007
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "Опубликованный документ доступен по адресу: <a href=\"%1\">%1</a>"
@@ -5307,34 +5404,34 @@ msgstr "Экран %1"
 msgid "Exit Presentation Mode"
 msgstr "Выйти из режима презентации"
 
-#: part/presentationwidget.cpp:373
+#: part/presentationwidget.cpp:407
 #, kde-format
 msgid "Title: %1"
 msgstr "Заголовок: %1"
 
-#: part/presentationwidget.cpp:378
+#: part/presentationwidget.cpp:412
 #, kde-format
 msgid "Pages: %1"
 msgstr "Страниц: %1"
 
-#: part/presentationwidget.cpp:379
+#: part/presentationwidget.cpp:413
 #, kde-format
 msgid "Click to begin"
 msgstr "Нажмите для начала работы"
 
-#: part/presentationwidget.cpp:521
+#: part/presentationwidget.cpp:555
 #, kde-format
 msgctxt "For Presentation"
 msgid "Pause"
 msgstr "Приостановить"
 
-#: part/presentationwidget.cpp:524
+#: part/presentationwidget.cpp:558
 #, kde-format
 msgctxt "For Presentation"
 msgid "Play"
 msgstr "Запустить"
 
-#: part/presentationwidget.cpp:1622
+#: part/presentationwidget.cpp:1675
 #, kde-format
 msgid ""
 "There are two ways of exiting presentation mode, you can press either ESC "
@@ -5345,7 +5442,7 @@ msgstr ""
 "мышью на кнопку закрытия в правом верхнем углу экрана. Кроме того, вы можете "
 "переключиться на другое окно (нажав комбинацию клавиш Alt+Tab)"
 
-#: part/presentationwidget.cpp:1718
+#: part/presentationwidget.cpp:1771
 #, kde-format
 msgctxt ""
 "Reason for inhibiting the screensaver activation, when the presentation mode "
@@ -5555,7 +5652,7 @@ msgstr "Предварительный просмотр редакции"
 #: part/revisionviewer.cpp:53
 #, kde-format
 msgid "Where do you want to save this revision?"
-msgstr "Выбор расположения для сохранения ревизии"
+msgstr "Выбор расположения для сохранения редакции"
 
 #: part/revisionviewer.cpp:56
 #, kde-format
@@ -5662,10 +5759,16 @@ msgid "Choose..."
 msgstr "Выбрать…"
 
 #. i18n: ectx: property (text), widget (QLabel, recentLabel)
-#: part/selectcertificatedialog.ui:135
+#: part/selectcertificatedialog.ui:136
 #, kde-format
 msgid "Recent backgrounds:"
 msgstr "Последние фоны:"
+
+#. i18n: ectx: property (text), widget (QLabel, signatureTypeLabel)
+#: part/selectcertificatedialog.ui:152
+#, kde-format
+msgid "Signature Type"
+msgstr "Тип подписи"
 
 #: part/side_reviews.cpp:64
 #, kde-format
@@ -5706,50 +5809,92 @@ msgstr "Свернуть все элементы"
 msgid "Properties"
 msgstr "Свойства"
 
-#: part/signaturepartutils.cpp:181
+#: part/signaturepartutils.cpp:57
+#, kde-format
+msgctxt ""
+"This string is describing a default entry that generally shouldn't be shown "
+"to the user. To a point where it would be a coding bug somewhere to have it"
+msgid "NONE"
+msgstr "НЕТ"
+
+#: part/signaturepartutils.cpp:59
+#, kde-format
+msgctxt "Signature type"
+msgid "Adobe PKCS7 signature"
+msgstr "Подпись Adobe PKCS7"
+
+#: part/signaturepartutils.cpp:61
+#, kde-format
+msgctxt "Signature type"
+msgid "Basic eIDAS signature"
+msgstr "Базовая подпись eIDAS"
+
+#: part/signaturepartutils.cpp:63
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp"
+msgstr "Подпись eIDAS с меткой времени"
+
+#: part/signaturepartutils.cpp:65
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp for long term validation"
+msgstr "Подпись eIDAS с меткой времени для долгосрочной проверки"
+
+#: part/signaturepartutils.cpp:67
+#, kde-format
+msgctxt "Signature type"
+msgid ""
+"eIDAS signature with timestamp for long term validation and support for re-"
+"validation"
+msgstr ""
+"Подпись eIDAS с меткой времени для долгосрочной проверки и поддержкой "
+"повторной проверки"
+
+#: part/signaturepartutils.cpp:222
 #, kde-format
 msgctxt "file types in a file open dialog"
 msgid "Images (%1)"
 msgstr "Изображения (%1)"
 
-#: part/signaturepartutils.cpp:182
+#: part/signaturepartutils.cpp:223
 #, kde-format
 msgid "Select background image"
 msgstr "Выбор фонового изображения"
 
-#: part/signaturepartutils.cpp:187
+#: part/signaturepartutils.cpp:228
 #, kde-format
 msgid "Forget image"
 msgstr "Удалить изображение"
 
-#: part/signaturepartutils.cpp:188
+#: part/signaturepartutils.cpp:229
 #, kde-format
 msgid "Forget all images"
 msgstr "Удалить все изображения"
 
-#: part/signaturepartutils.cpp:231
+#: part/signaturepartutils.cpp:272
 #, kde-format
 msgid "Enter password/pin (if any) to unlock certificate: %1"
 msgstr "Введите пароль (если используется) для разблокирования сертификата: %1"
 
-#: part/signaturepartutils.cpp:256
+#: part/signaturepartutils.cpp:297
 #, kde-format
 msgid "Enter document password"
 msgstr "Введите пароль к документу"
 
-#: part/signaturepartutils.cpp:283
+#: part/signaturepartutils.cpp:331
 #, kde-format
 msgid "Save Signed File As"
 msgstr "Сохранение подписанного файла"
 
-#: part/signaturepartutils.cpp:285
+#: part/signaturepartutils.cpp:333
 #, kde-format
 msgctxt "Error message"
 msgid ""
 "The original file cannot be overwritten. Please choose a different filename."
 msgstr "Невозможно перезаписать исходный файл. Выберите другое имя файла."
 
-#: part/signaturepartutils.h:62
+#: part/signaturepartutils.h:63
 #, kde-format
 msgctxt ""
 "Used when suggesting a new name for a digitally signed file. %1 is the old "
@@ -5780,12 +5925,12 @@ msgstr "Дополнительные сведения"
 #: part/signaturepropertiesdialog.cpp:66
 #, kde-format
 msgid "Signed By:"
-msgstr "Подпись:"
+msgstr "Подписано:"
 
 #: part/signaturepropertiesdialog.cpp:67
 #, kde-format
 msgid "Signing Time:"
-msgstr "Создание подписи:"
+msgstr "Время подписания:"
 
 #: part/signaturepropertiesdialog.cpp:83
 #, kde-format
@@ -5801,7 +5946,7 @@ msgstr "Редакция документа %1 из %2"
 #: part/signaturepropertiesdialog.cpp:88
 #, kde-format
 msgid "View Signed Version…"
-msgstr "Посмотреть подписанную версию…"
+msgstr "Просмотреть подписанную версию…"
 
 #: part/signaturepropertiesdialog.cpp:95
 #, kde-format
@@ -5832,35 +5977,35 @@ msgstr "PGP"
 #: part/thumbnaillist.cpp:1013
 #, kde-format
 msgid "Show bookmarked pages only"
-msgstr "Показывать только выбранные страницы"
+msgstr "Показывать только страницы с закладками"
 
-#: part/videowidget.cpp:143
+#: part/videowidget.cpp:187
 #, kde-format
 msgctxt "start the movie playback"
 msgid "Play"
 msgstr "Воспроизвести"
 
-#: part/videowidget.cpp:146
+#: part/videowidget.cpp:190
 #, kde-format
 msgctxt "pause the movie playback"
 msgid "Pause"
 msgstr "Приостановить"
 
-#: part/videowidget.cpp:252
+#: part/videowidget.cpp:324
 #, kde-format
 msgctxt "stop the movie playback"
 msgid "Stop"
 msgstr "Остановить"
 
-#: part/videowidget.cpp:501
+#: part/videowidget.cpp:587
 #, kde-format
 msgid "Videos not supported in this okular"
-msgstr "Эта программа Okular не поддерживает видео"
+msgstr "Эта сборка Okular не поддерживает видео"
 
-#: part/videowidget.cpp:505
+#: part/videowidget.cpp:591
 #, kde-format
 msgid "Videos not supported in this Okular"
-msgstr "Эта программа Okular не поддерживает видео"
+msgstr "Эта сборка Okular не поддерживает видео"
 
 #: part/widgetconfigurationtoolsbase.cpp:28
 #, kde-format
@@ -5870,7 +6015,7 @@ msgstr "&Добавить…"
 #: part/widgetconfigurationtoolsbase.cpp:31
 #, kde-format
 msgid "&Edit…"
-msgstr "&Правка…"
+msgstr "&Изменить…"
 
 #: part/widgetconfigurationtoolsbase.cpp:35
 #, kde-format
@@ -5902,7 +6047,7 @@ msgstr ""
 #: part/widgetdrawingtools.cpp:139 part/widgetdrawingtools.cpp:183
 #, kde-format
 msgid "Duplicated Name"
-msgstr "Повторяющиеся названия"
+msgstr "Повторяющееся название"
 
 #: shell/main.cpp:114
 #, kde-format
@@ -6020,79 +6165,79 @@ msgstr ""
 msgid "Unable to find the Okular component."
 msgstr "Невозможно найти компонент Okular."
 
-#: shell/shell.cpp:567
+#: shell/shell.cpp:569
 #, kde-format
 msgid ""
 "Click to open a file\n"
 "Click and hold to open a recent file"
 msgstr ""
 "Нажмите для открытия файла\n"
-"Нажмите и удерживайте кнопку мыши для открытия последнего файла"
+"Нажмите и удерживайте кнопку мыши для открытия недавнего файла"
 
-#: shell/shell.cpp:568
+#: shell/shell.cpp:570
 #, kde-format
 msgid ""
 "<b>Click</b> to open a file or <b>Click and hold</b> to select a recent file"
 msgstr ""
 "<b>Нажмите</b> для открытия файла или <b>нажмите и удерживайте кнопку мыши</"
-"b> для открытия последнего файла"
+"b> для выбора недавнего файла"
 
-#: shell/shell.cpp:583
+#: shell/shell.cpp:585
 #, kde-format
 msgid "Next Tab"
 msgstr "Следующая вкладка"
 
-#: shell/shell.cpp:589
+#: shell/shell.cpp:591
 #, kde-format
 msgid "Previous Tab"
 msgstr "Предыдущая вкладка"
 
-#: shell/shell.cpp:597
+#: shell/shell.cpp:599
 #, kde-format
 msgid "Switch to Tab %1"
 msgstr "Перейти на вкладку %1"
 
-#: shell/shell.cpp:613
+#: shell/shell.cpp:615
 #, kde-format
 msgid "Undo close tab"
 msgstr "Восстановить закрытую вкладку"
 
-#: shell/shell.cpp:622
+#: shell/shell.cpp:624
 #, kde-format
 msgid "Lock Sidebar"
 msgstr "Зафиксировать боковую панель"
 
-#: shell/shell.cpp:722
+#: shell/shell.cpp:724
 #, kde-format
 msgid "All files (*)"
 msgstr "Все файлы (*)"
 
-#: shell/shell.cpp:723
+#: shell/shell.cpp:725
 #, kde-format
 msgid "All supported files (%1)"
 msgstr "Все поддерживаемые файлы (%1)"
 
-#: shell/shell.cpp:727
+#: shell/shell.cpp:729
 #, kde-format
 msgid "Open Document"
 msgstr "Открыть документ"
 
-#: shell/shell.cpp:841
+#: shell/shell.cpp:843
 #, kde-format
 msgid "Confirm Close"
 msgstr "Подтверждение выхода"
 
-#: shell/shell.cpp:845
+#: shell/shell.cpp:847
 #, kde-format
 msgid "Close Tabs"
 msgstr "Закрыть вкладки"
 
-#: shell/shell.cpp:852
+#: shell/shell.cpp:854
 #, kde-format
 msgid "You are about to close %1 tabs. Are you sure you want to continue?"
 msgstr "Будут закрыты %1 вкладок. Продолжить?"
 
-#: shell/shell.cpp:854
+#: shell/shell.cpp:856
 #, kde-format
 msgid "Warn me when I attempt to close multiple tabs"
 msgstr "Предупреждать при попытке закрытия нескольких вкладок"
@@ -6152,6 +6297,24 @@ msgstr "Очистить список"
 msgid "Hide welcome screen"
 msgstr "Не использовать экран приветствия"
 
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "A signature of this size may be too small to read. If you would like to "
+#~ "create a potentially more readable signature, press <interface>Start "
+#~ "over</interface> and draw a bigger rectangle."
+#~ msgstr ""
+#~ "Подпись такого размера может оказаться слишком мелкой для прочтения. "
+#~ "Чтобы создать более читаемую подпись, нажмите <interface>Начать заново</"
+#~ "interface> и нарисуйте прямоугольник большего размера."
+
+#~ msgctxt "@action:button"
+#~ msgid "Start Over"
+#~ msgstr "Начать заново"
+
+#~ msgctxt "@action:button"
+#~ msgid "Sign"
+#~ msgstr "Подписать"
+
 #~ msgid "Enter certificate password"
 #~ msgstr "Ввод пароля сертификата"
 
@@ -6179,9 +6342,6 @@ msgstr "Не использовать экран приветствия"
 
 #~ msgid "Modified: %1"
 #~ msgstr "Изменёно: %1"
-
-#~ msgid "Find..."
-#~ msgstr "Найти…"
 
 #~ msgid "Go To Page..."
 #~ msgstr "Перейти на страницу…"
@@ -6237,10 +6397,6 @@ msgstr "Не использовать экран приветствия"
 #~ msgctxt "Signature type"
 #~ msgid "Unknown"
 #~ msgstr "Неизвестно"
-
-#~ msgctxt "Signature type"
-#~ msgid "Unsigned signature"
-#~ msgstr "Неподписанная подпись"
 
 #~ msgctxt "Suffix for the opacity level, eg '80%'"
 #~ msgid "%"

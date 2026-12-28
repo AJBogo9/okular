@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
 "PO-Revision-Date: 2026-06-24 11:19+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -141,112 +141,112 @@ msgstr "Fabio D'Urso"
 msgid "Annotation improvements"
 msgstr "Endurbætur á glósum"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Go to page %1"
 msgstr "Fara á síðu %1"
 
-#: core/action.cpp:137
+#: core/action.cpp:124
 #, kde-format
 msgid "Open external file"
 msgstr "Opna ytri skrá"
 
-#: core/action.cpp:197
+#: core/action.cpp:184
 #, kde-format
 msgid "Execute '%1'…"
 msgstr "Keyra '%1'…"
 
-#: core/action.cpp:294
+#: core/action.cpp:281
 #, kde-format
 msgid "First Page"
 msgstr "Fyrsta síða"
 
-#: core/action.cpp:296 part/presentationwidget.cpp:184
+#: core/action.cpp:283 part/presentationwidget.cpp:184
 #, kde-format
 msgid "Previous Page"
 msgstr "Fyrri síða"
 
-#: core/action.cpp:298 part/presentationwidget.cpp:201
+#: core/action.cpp:285 part/presentationwidget.cpp:201
 #, kde-format
 msgid "Next Page"
 msgstr "Næsta síða"
 
-#: core/action.cpp:300
+#: core/action.cpp:287
 #, kde-format
 msgid "Last Page"
 msgstr "Síðasta síða"
 
-#: core/action.cpp:302
+#: core/action.cpp:289
 #, kde-format
 msgid "Back"
 msgstr "Til baka"
 
-#: core/action.cpp:304
+#: core/action.cpp:291
 #, kde-format
 msgid "Forward"
 msgstr "Áfram"
 
-#: core/action.cpp:306
+#: core/action.cpp:293
 #, kde-format
 msgid "Quit"
 msgstr "Hætta"
 
-#: core/action.cpp:308
+#: core/action.cpp:295
 #, kde-format
 msgid "Start Presentation"
 msgstr "Byrja kynningu"
 
-#: core/action.cpp:310
+#: core/action.cpp:297
 #, kde-format
 msgid "End Presentation"
 msgstr "Ljúka kynningu"
 
-#: core/action.cpp:312
+#: core/action.cpp:299
 #, kde-format
 msgid "Find…"
 msgstr "Finna…"
 
-#: core/action.cpp:314
+#: core/action.cpp:301
 #, kde-format
 msgid "Go To Page…"
 msgstr "Fara á síðu…"
 
-#: core/action.cpp:365
+#: core/action.cpp:352
 #, kde-format
 msgid "Play sound…"
 msgstr "Spila hljóð…"
 
-#: core/action.cpp:433 core/action.cpp:549
+#: core/action.cpp:420 core/action.cpp:536
 #, kde-format
 msgid "JavaScript Script"
 msgstr "JavaScript-skrifta"
 
-#: core/action.cpp:483
+#: core/action.cpp:470
 #, kde-format
 msgid "Play movie…"
 msgstr "Spila myndskeið…"
 
-#: core/action.cpp:554
+#: core/action.cpp:541
 #, kde-format
 msgid "Play movie"
 msgstr "Spila myndskeið"
 
-#: core/action.cpp:556
+#: core/action.cpp:543
 #, kde-format
 msgid "Stop movie"
 msgstr "Stöðva myndskeið"
 
-#: core/action.cpp:558
+#: core/action.cpp:545
 #, kde-format
 msgid "Pause movie"
 msgstr "Gera hlé á myndskeiði"
 
-#: core/action.cpp:560
+#: core/action.cpp:547
 #, kde-format
 msgid "Resume movie"
 msgstr "Halda áfram með myndskeið"
 
-#: core/audioplayer.cpp:315
+#: core/audioplayer.cpp:366
 #, kde-format
 msgid "This Okular is built without audio support"
 msgstr "Þessi útgáfa af Okular styður ekki hljóð"
@@ -265,65 +265,65 @@ msgstr ""
 "<qt>Fleiri einn bakendi fannst fyrir MIME-gerðina:<br /><b>%1</b> (%2).<br /"
 "><br />Veldu hvern þeirra á að nota:</qt>"
 
-#: core/document.cpp:199
+#: core/document.cpp:200
 #, kde-format
 msgctxt "@info %1 is a page size"
 msgid "Most pages are %1."
 msgstr "Flestar síður eru %1"
 
-#: core/document.cpp:220
+#: core/document.cpp:221
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Portrait %1"
 msgstr "Skammsnið %1"
 
-#: core/document.cpp:222
+#: core/document.cpp:223
 #, kde-format
 msgctxt "paper type and orientation (eg: Portrait A4)"
 msgid "Landscape %1"
 msgstr "Langsnið %1"
 
-#: core/document.cpp:245
+#: core/document.cpp:246
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 in (%3)"
 msgstr "%1 x %2 in (%3)"
 
-#: core/document.cpp:247
+#: core/document.cpp:248
 #, kde-format
 msgctxt "%1 is width, %2 is height, %3 is paper size name"
 msgid "%1 × %2 mm (%3)"
 msgstr "%1 x %2 mm (%3)"
 
-#: core/document.cpp:1672
+#: core/document.cpp:1702
 #, kde-format
 msgid "Continuing search from beginning"
 msgstr "Halda leit áfram frá byrjun"
 
-#: core/document.cpp:1675
+#: core/document.cpp:1705
 #, kde-format
 msgid "Continuing search from bottom"
 msgstr "Halda leit áfram neðan frá"
 
-#: core/document.cpp:2396
+#: core/document.cpp:2424
 #, kde-format
 msgid ""
 "Can not find a plugin which is able to handle the document being passed."
 msgstr "Finn enga viðbót sem getur unnið með skjalið sem um ræðir."
 
-#: core/document.cpp:2817
+#: core/document.cpp:2845
 #, kde-format
 msgctxt "Unsupported action"
 msgid "Signing not implemented for this document type"
 msgstr "Undirritun er ekki útfært enn fyrir þessa tegund skjala"
 
-#: core/document.cpp:3531
+#: core/document.cpp:3574
 #, kde-format
 msgctxt "remove a collection of annotations from the page"
 msgid "remove annotations"
 msgstr "fjarlægja glósu"
 
-#: core/document.cpp:4123 core/document.cpp:4129
+#: core/document.cpp:4160 core/document.cpp:4166
 #, kde-format
 msgid ""
 "The document is trying to execute an external application and, for your "
@@ -332,52 +332,52 @@ msgstr ""
 "Skjalið er að reyna að keyra ytra forrit og af öryggisástæðum leyfir Okular "
 "það ekki."
 
-#: core/document.cpp:4139
+#: core/document.cpp:4176
 #, kde-format
 msgid "No application found for opening file of mimetype %1."
 msgstr "Ekkert forrit fannst sem getur opnað skrá af gerðinni %1."
 
-#: core/document.cpp:4799
+#: core/document.cpp:4802
 #, kde-format
 msgid "Could not open a temporary file"
 msgstr "Gat ekki opnað bráðabirgðaskrá"
 
-#: core/document.cpp:4801
+#: core/document.cpp:4804
 #, kde-format
 msgid "Print conversion failed"
 msgstr "Umbreyting fyrir prentun mistókst"
 
-#: core/document.cpp:4803
+#: core/document.cpp:4806
 #, kde-format
 msgid "Printing process crashed"
 msgstr "Prentferlið hrundi"
 
-#: core/document.cpp:4805
+#: core/document.cpp:4808
 #, kde-format
 msgid "Printing process could not start"
 msgstr "Ekki var hægt að ræsa prentferlið"
 
-#: core/document.cpp:4807
+#: core/document.cpp:4810
 #, kde-format
 msgid "Printing to file failed"
 msgstr "Prentun í skrá mistókst"
 
-#: core/document.cpp:4809
+#: core/document.cpp:4812
 #, kde-format
 msgid "Printer was in invalid state"
 msgstr "Prentarinn var í ógildu ástandi"
 
-#: core/document.cpp:4811
+#: core/document.cpp:4814
 #, kde-format
 msgid "Unable to find file to print"
 msgstr "Get ekki fundið skrá til að prenta"
 
-#: core/document.cpp:4813
+#: core/document.cpp:4816
 #, kde-format
 msgid "There was no file to print"
 msgstr "Það var engin skrá til að prenta"
 
-#: core/document.cpp:4815
+#: core/document.cpp:4818
 #, kde-format
 msgid ""
 "Could not find a suitable binary for printing. Make sure CUPS lpr binary is "
@@ -386,92 +386,92 @@ msgstr ""
 "Gat ekki fundið hentugt forrit til að prenta með. Gakktu úr skugga um að "
 "CUPS lpr-tvíundaskráin (forritið) sé tiltæk"
 
-#: core/document.cpp:4817
+#: core/document.cpp:4820
 #, kde-format
 msgid "The page print size is invalid"
 msgstr "Prentstærð síðunnar er ógild"
 
-#: core/document.cpp:5473 part/part.cpp:1141
+#: core/document.cpp:5459 part/part.cpp:1140
 #, kde-format
 msgid "Could not open '%1'. File does not exist"
 msgstr "Gat ekki opnað '%1'. Skráin er ekki til."
 
-#: core/document.cpp:5982
+#: core/document.cpp:5968
 #, kde-format
 msgid "Title"
 msgstr "Titill"
 
-#: core/document.cpp:5985
+#: core/document.cpp:5971
 #, kde-format
 msgid "Subject"
 msgstr "Efni"
 
-#: core/document.cpp:5988
+#: core/document.cpp:5974
 #, kde-format
 msgid "Description"
 msgstr "Lýsing"
 
-#: core/document.cpp:5991
+#: core/document.cpp:5977
 #, kde-format
 msgid "Author"
 msgstr "Höfundur"
 
-#: core/document.cpp:5994
+#: core/document.cpp:5980
 #, kde-format
 msgid "Creator"
 msgstr "Skapari"
 
-#: core/document.cpp:5997
+#: core/document.cpp:5983
 #, kde-format
 msgid "Producer"
 msgstr "Framleiðandi"
 
-#: core/document.cpp:6000
+#: core/document.cpp:5986
 #, kde-format
 msgid "Copyright"
 msgstr "Höfundarréttur"
 
-#: core/document.cpp:6003
+#: core/document.cpp:5989 part/exportimagedialog.cpp:61
 #, kde-format
 msgid "Pages"
 msgstr "Síður"
 
-#: core/document.cpp:6006
+#: core/document.cpp:5992
 #, kde-format
 msgid "Created"
 msgstr "Búið til"
 
-#: core/document.cpp:6009
+#: core/document.cpp:5995
 #, kde-format
 msgid "Modified"
 msgstr "Breytt"
 
-#: core/document.cpp:6012
+#: core/document.cpp:5998
 #, kde-format
 msgid "MIME Type"
 msgstr "Mime-gerð"
 
-#: core/document.cpp:6015
+#: core/document.cpp:6001
 #, kde-format
 msgid "Category"
 msgstr "Flokkur"
 
-#: core/document.cpp:6018
+#: core/document.cpp:6004
 #, kde-format
 msgid "Keywords"
 msgstr "Stikkorð"
 
-#: core/document.cpp:6021
+#: core/document.cpp:6007
 #, kde-format
 msgid "File Path"
 msgstr "Skráarslóð"
 
-#: core/document.cpp:6024
+#: core/document.cpp:6010
 #, kde-format
 msgid "File Size"
 msgstr "Skráarstærð"
 
-#: core/document.cpp:6027
+#: core/document.cpp:6013
 #, kde-format
 msgid "Page Size"
 msgstr "Síðustærð"
@@ -542,27 +542,32 @@ msgctxt "Edit the state of a group of form buttons"
 msgid "edit form button states"
 msgstr "breyta stöðu formhnapps"
 
-#: core/generator.cpp:790
+#: core/generator.cpp:785
 #, kde-format
 msgid "Plain &Text…"
 msgstr "Hreinn &texti…"
 
-#: core/generator.cpp:793
+#: core/generator.cpp:788
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: core/generator.cpp:797
+#: core/generator.cpp:792
 #, kde-format
 msgctxt "This is the document format"
 msgid "OpenDocument Text"
 msgstr "OpenDocument-texti"
 
-#: core/generator.cpp:800
+#: core/generator.cpp:795
 #, kde-format
 msgctxt "This is the document format"
 msgid "HTML"
 msgstr "HTML"
+
+#: core/generator.cpp:798
+#, kde-format
+msgid "&Image"
+msgstr ""
 
 #: core/printoptionswidget.cpp:19
 #, kde-format
@@ -584,17 +589,17 @@ msgstr "Laga að síðu"
 msgid "Scale mode:"
 msgstr "Stærðarsnið:"
 
-#: core/script/js_app.cpp:206
+#: core/script/js_app.cpp:203
 #, kde-format
 msgid "Do not show this message again"
 msgstr "Ekki sýna þessi skilaboð aftur"
 
-#: core/signatureutils.cpp:19 part/signaturepropertiesdialog.cpp:34
+#: core/signatureutils.cpp:21 part/signaturepropertiesdialog.cpp:34
 #, kde-format
 msgid "Not Available"
 msgstr "Ekki tiltækt"
 
-#: core/signatureutils.cpp:508
+#: core/signatureutils.cpp:522
 #, kde-format
 msgctxt "signing error"
 msgid ""
@@ -602,7 +607,7 @@ msgid ""
 "been removed or the signature store changed"
 msgstr ""
 
-#: core/signatureutils.cpp:511
+#: core/signatureutils.cpp:525
 #, kde-format
 msgctxt "%1 is a error code"
 msgid ""
@@ -612,24 +617,24 @@ msgstr ""
 "Innri undirskriftarvilla. Sendu villuskýrslu og lýstu því hvernig hægt er að "
 "kalla hana fram. Villuboð %1"
 
-#: core/signatureutils.cpp:513
+#: core/signatureutils.cpp:527
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid "Could not sign the document: <filename>%1</filename>"
 msgstr "Gat ekki undirritað skjalið: <filename>%1</filename>"
 
-#: core/signatureutils.cpp:515
+#: core/signatureutils.cpp:529
 #, kde-format
 msgid "Signing cancelled by user"
 msgstr "Notandi hætti við undirritun"
 
-#: core/signatureutils.cpp:517
+#: core/signatureutils.cpp:531
 #, fuzzy, kde-format
 #| msgid "Could not sign. Wrong passphrase"
 msgid "Signing failed: Wrong passphrase"
 msgstr "Gat ekki undirritað. Röng lykilsetning"
 
-#: core/signatureutils.cpp:519
+#: core/signatureutils.cpp:533
 #, kde-kuit-format
 msgctxt "%1 is a filename with path"
 msgid ""
@@ -639,7 +644,15 @@ msgstr ""
 "Gat ekki skrifað undirritað skjal á <filename>%1</filename>, gakktu úr "
 "skugga um að þú hafir valið möppu sem má skrifa í."
 
-#: core/signatureutils.cpp:521
+#: core/signatureutils.cpp:535
+#, kde-format
+msgctxt ""
+"Unlikely error; user can choose a signature/key-combo and everything "
+"possible should be valid combinations"
+msgid "Unsupported signature type for current certificate"
+msgstr ""
+
+#: core/signatureutils.cpp:537
 #, kde-format
 msgid "Unknown signing error"
 msgstr "Óþekkt undirritunarvilla"
@@ -723,19 +736,19 @@ msgid "Value"
 msgstr "Gildi"
 
 #: gui/guiutils.cpp:39 part/editannottooldialog.cpp:88
-#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1484
+#: part/pageviewannotator.cpp:277 part/pageviewannotator.cpp:1343
 #, kde-format
 msgid "Pop-up Note"
 msgstr "Gulur minnismiði"
 
 #: gui/guiutils.cpp:43 part/editannottooldialog.cpp:96
-#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1500
+#: part/pageviewannotator.cpp:264 part/pageviewannotator.cpp:1359
 #, kde-format
 msgid "Typewriter"
 msgstr "Innsláttur"
 
 #: gui/guiutils.cpp:46 part/editannottooldialog.cpp:89
-#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1482
+#: part/pageviewannotator.cpp:259 part/pageviewannotator.cpp:1341
 #, kde-format
 msgid "Inline Note"
 msgstr "Innfelldur minnismiði"
@@ -757,7 +770,7 @@ msgid "Straight Line with Comment"
 msgstr "Bein lína með athugasemd"
 
 #: gui/guiutils.cpp:59 part/editannottooldialog.cpp:91
-#: part/pageviewannotator.cpp:1494
+#: part/pageviewannotator.cpp:1353
 #, kde-format
 msgid "Straight Line"
 msgstr "Bein lína"
@@ -768,7 +781,7 @@ msgid "Polygon with Comment"
 msgstr "Marghyrningur með athugasemd"
 
 #: gui/guiutils.cpp:63 part/editannottooldialog.cpp:92
-#: part/pageviewannotator.cpp:1486
+#: part/pageviewannotator.cpp:1345
 #, kde-format
 msgid "Polygon"
 msgstr "Marghyrningur"
@@ -779,7 +792,7 @@ msgid "Rectangle with Comment"
 msgstr "Ferhyrningur með athugasemd"
 
 #: gui/guiutils.cpp:71 part/annotationwidgets.cpp:700
-#: part/pageviewannotator.cpp:1488
+#: part/pageviewannotator.cpp:1347
 #, kde-format
 msgid "Rectangle"
 msgstr "Rétthyrningur"
@@ -790,7 +803,7 @@ msgid "Ellipse with Comment"
 msgstr "Sporbaugur með athugasemd"
 
 #: gui/guiutils.cpp:74 part/annotationwidgets.cpp:701
-#: part/pageviewannotator.cpp:1476
+#: part/pageviewannotator.cpp:1335
 #, kde-format
 msgid "Ellipse"
 msgstr "Sporbaugur"
@@ -811,7 +824,7 @@ msgid "Squiggle with Comment"
 msgstr "Hlykkjalína með athugasemd"
 
 #: gui/guiutils.cpp:87 part/annotationwidgets.cpp:654
-#: part/pageviewannotator.cpp:1490
+#: part/pageviewannotator.cpp:1349
 #, kde-format
 msgid "Squiggle"
 msgstr "Hlykkjalína"
@@ -822,7 +835,7 @@ msgid "Underline with Comment"
 msgstr "Undirstrikun með athugasemd"
 
 #: gui/guiutils.cpp:91 part/annotationwidgets.cpp:655
-#: part/pageviewannotator.cpp:1498
+#: part/pageviewannotator.cpp:1357
 #, kde-format
 msgid "Underline"
 msgstr "Undirstrikun"
@@ -843,7 +856,7 @@ msgid "Stamp with Comment"
 msgstr "Stimpill með athugasemd"
 
 #: gui/guiutils.cpp:102 part/editannottooldialog.cpp:95
-#: part/pageviewannotator.cpp:1492
+#: part/pageviewannotator.cpp:1351
 #, kde-format
 msgid "Stamp"
 msgstr "Stimpill"
@@ -854,7 +867,7 @@ msgid "Freehand Line with Comment"
 msgstr "Fríhendislína með athugasemd"
 
 #: gui/guiutils.cpp:106 part/editannottooldialog.cpp:90
-#: part/pageviewannotator.cpp:1480
+#: part/pageviewannotator.cpp:1339
 #, kde-format
 msgid "Freehand Line"
 msgstr "Fríhendislína"
@@ -908,7 +921,7 @@ msgctxt "Unknown author"
 msgid "Unknown"
 msgstr "Óþekkt"
 
-#: gui/guiutils.cpp:189 part/presentationwidget.cpp:376
+#: gui/guiutils.cpp:189 part/presentationwidget.cpp:410
 #, kde-format
 msgid "Author: %1"
 msgstr "Höfundur: %1"
@@ -1675,12 +1688,12 @@ msgctxt "Page label (number)"
 msgid "Page %1 (%2)"
 msgstr "Síða %1 (%2)"
 
-#: part/annotationmodel.cpp:324 part/part.cpp:3207
+#: part/annotationmodel.cpp:324 part/part.cpp:3219
 #, kde-format
 msgid "Page %1"
 msgstr "Síða %1"
 
-#: part/annotationpopup.cpp:127
+#: part/annotationpopup.cpp:128
 #, kde-format
 msgctxt "Menu title"
 msgid "Annotation"
@@ -1688,68 +1701,78 @@ msgid_plural "%1 Annotations"
 msgstr[0] "Glósa"
 msgstr[1] "%1 glósur"
 
-#: part/annotationpopup.cpp:129 part/annotationpopup.cpp:199
+#: part/annotationpopup.cpp:130 part/annotationpopup.cpp:200
 #, kde-format
 msgid "&Open Pop-up Note"
 msgstr "&Opna minnismiða"
 
-#: part/annotationpopup.cpp:137 part/annotationpopup.cpp:206
-#: part/bookmarklist.cpp:263 part/part.cpp:2288 part/part.cpp:3213
+#: part/annotationpopup.cpp:138 part/annotationpopup.cpp:207
+#: part/bookmarklist.cpp:263 part/part.cpp:2300 part/part.cpp:3225
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "Fjarlægja bókamerki"
 
-#: part/annotationpopup.cpp:141 part/annotationpopup.cpp:209 part/part.cpp:3215
+#: part/annotationpopup.cpp:142 part/annotationpopup.cpp:210 part/part.cpp:3227
 #, kde-format
 msgid "Add Bookmark"
 msgstr "Setja bókamerki"
 
-#: part/annotationpopup.cpp:146 part/annotationpopup.cpp:213
+#: part/annotationpopup.cpp:147 part/annotationpopup.cpp:214
 #, fuzzy, kde-format
 #| msgid "Copy"
 msgctxt "@action"
 msgid "Copy"
 msgstr "Afrita"
 
-#: part/annotationpopup.cpp:150 part/annotationpopup.cpp:217
+#: part/annotationpopup.cpp:151 part/annotationpopup.cpp:218
 #, kde-format
 msgid "Paste"
 msgstr "Líma"
 
-#: part/annotationpopup.cpp:155 part/annotationpopup.cpp:222
+#: part/annotationpopup.cpp:156 part/annotationpopup.cpp:223
 #, kde-format
 msgid "Copy Text to Clipboard"
 msgstr "Afrita texta á klippispjald"
 
-#: part/annotationpopup.cpp:159 part/annotationpopup.cpp:226
-#: part/pageview.cpp:2588 part/pageview.cpp:2940 part/pageview.cpp:2942
-#: part/pageview.cpp:3102 part/pageview.cpp:3163 part/pageview.cpp:3165
+#: part/annotationpopup.cpp:160 part/annotationpopup.cpp:227
+#: part/pageview.cpp:2798 part/pageview.cpp:3150 part/pageview.cpp:3152
+#: part/pageview.cpp:3312 part/pageview.cpp:3373 part/pageview.cpp:3375
 #, kde-format
 msgid "Copy forbidden by DRM"
 msgstr "Afritun bönnuð með DRM"
 
-#: part/annotationpopup.cpp:164 part/annotationpopup.cpp:231
+#: part/annotationpopup.cpp:165 part/annotationpopup.cpp:232
 #, kde-format
 msgid "&Delete"
 msgstr "&Eyða"
 
-#: part/annotationpopup.cpp:178 part/annotationpopup.cpp:235 part/part.cpp:750
+#: part/annotationpopup.cpp:179 part/annotationpopup.cpp:236 part/part.cpp:746
 #: part/propertiesdialog.cpp:54
 #, kde-format
 msgid "&Properties"
 msgstr "&Eiginleikar"
 
-#: part/annotationpopup.cpp:185 part/annotationpopup.cpp:241
+#: part/annotationpopup.cpp:186 part/annotationpopup.cpp:242
 #, kde-format
 msgctxt "%1 is the name of the file to open"
 msgid "&Open '%1'…"
 msgstr "&Opna '%1'…"
 
-#: part/annotationpopup.cpp:189 part/annotationpopup.cpp:245
+#: part/annotationpopup.cpp:190 part/annotationpopup.cpp:246
 #, kde-format
 msgctxt "%1 is the name of the file to save"
 msgid "&Save '%1'…"
 msgstr "Vi&sta '%1'…"
+
+#: part/annotationpopup.cpp:256 part/pageview.cpp:4852
+#, kde-format
+msgid "Play this Sound"
+msgstr "Spila þetta hljóð"
+
+#: part/annotationpopup.cpp:259 part/pageview.cpp:4854
+#, kde-format
+msgid "Stop Sound"
+msgstr "Stöðva hljóð"
 
 #: part/annotationpropertiesdialog.cpp:54
 #, kde-format
@@ -2146,11 +2169,12 @@ msgid "Shape fill:"
 msgstr "Formfylling:"
 
 #: part/annotationwidgets.cpp:651 part/annotationwidgets.cpp:685
+#: part/exportimagedialog.cpp:40
 #, kde-format
 msgid "Type:"
 msgstr "Tegund:"
 
-#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1496
+#: part/annotationwidgets.cpp:656 part/pageviewannotator.cpp:1355
 #, kde-format
 msgid "Strike out"
 msgstr "Yfirstrikað"
@@ -2319,12 +2343,12 @@ msgstr "Sýna fyrir öll skjöl"
 msgid "Search…"
 msgstr "Leita…"
 
-#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3195
+#: part/bookmarklist.cpp:259 part/bookmarklist.cpp:293 part/part.cpp:3207
 #, kde-format
 msgid "Expand All"
 msgstr "Fella allt út"
 
-#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3196
+#: part/bookmarklist.cpp:260 part/bookmarklist.cpp:294 part/part.cpp:3208
 #, kde-format
 msgid "Collapse All"
 msgstr "Fella allt saman"
@@ -2334,8 +2358,8 @@ msgstr "Fella allt saman"
 msgid "Go to This Bookmark"
 msgstr "Fara á þetta bókamerki"
 
-#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:692
-#: part/part.cpp:2483
+#: part/bookmarklist.cpp:262 part/bookmarklist.cpp:299 part/part.cpp:688
+#: part/part.cpp:2495
 #, kde-format
 msgid "Rename Bookmark"
 msgstr "Endurnefna bókamerki"
@@ -2705,31 +2729,31 @@ msgctxt "&label:listbox Config dialog, accessibility page"
 msgid "Text-to-speech voice:"
 msgstr "Rödd fyrir upplestur:"
 
-#: part/dlgannotations.cpp:25
+#: part/dlgannotations.cpp:26
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Full Annotation Toolbar"
 msgstr "Fullbúin glósustika"
 
-#: part/dlgannotations.cpp:26
+#: part/dlgannotations.cpp:27
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Quick Annotation Toolbar"
 msgstr "Flýtistika fyrir glósur"
 
-#: part/dlgannotations.cpp:28
+#: part/dlgannotations.cpp:29
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "Annotation toolbar:"
 msgstr "Glósustika:"
 
-#: part/dlgannotations.cpp:34
+#: part/dlgannotations.cpp:35
 #, kde-format
 msgctxt "@label:textbox Config dialog, annotations page"
 msgid "Author:"
 msgstr "Höfundur:"
 
-#: part/dlgannotations.cpp:38
+#: part/dlgannotations.cpp:39
 #, kde-format
 msgctxt "@info Config dialog, annotations page"
 msgid ""
@@ -2741,7 +2765,13 @@ msgstr ""
 "Upplýsingarnar eru vistaðar í glósaða skjalinu og verða sendar áfram með því "
 "skjali."
 
-#: part/dlgannotations.cpp:48
+#: part/dlgannotations.cpp:46
+#, kde-format
+msgctxt "@option:check Config dialog, annotations page"
+msgid "Prefill new annotations with the selected text."
+msgstr ""
+
+#: part/dlgannotations.cpp:56
 #, kde-format
 msgctxt ""
 "@label Config dialog, annotations page, heading line for Quick Annotations "
@@ -2840,115 +2870,115 @@ msgctxt "@label:textbox Config dialog, editor page"
 msgid "Command:"
 msgstr "Skipun:"
 
-#: part/dlggeneral.cpp:35
+#: part/dlggeneral.cpp:91
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Use smooth scrolling"
 msgstr "Nota mjúkt skrun"
 
-#: part/dlggeneral.cpp:37
+#: part/dlggeneral.cpp:93
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Appearance:"
 msgstr "Útlit:"
 
-#: part/dlggeneral.cpp:41
+#: part/dlggeneral.cpp:97
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show scrollbars"
 msgstr "Sýna skrunstikur"
 
-#: part/dlggeneral.cpp:48
+#: part/dlggeneral.cpp:104
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Link the thumbnails with the page"
 msgstr "Tengja smámyndirnar við síðuna"
 
-#: part/dlggeneral.cpp:55
+#: part/dlggeneral.cpp:111
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show hints and info messages"
 msgstr "Sýna vísbendingar og upplýsingaboð"
 
-#: part/dlggeneral.cpp:61
+#: part/dlggeneral.cpp:117
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Notify about embedded files, forms, or signatures"
 msgstr "Tilkynna um innfelldar skrár, form eða undirskriftir"
 
-#: part/dlggeneral.cpp:68
+#: part/dlggeneral.cpp:124
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Display document title in titlebar if available"
 msgstr "Birta titil skjals á titilstiku ef hann er tiltækur"
 
-#: part/dlggeneral.cpp:74
+#: part/dlggeneral.cpp:130
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display file name only"
 msgstr "Birta bara skráarheiti"
 
-#: part/dlggeneral.cpp:75
+#: part/dlggeneral.cpp:131
 #, kde-format
 msgctxt "item:inlistbox Config dialog, general page"
 msgid "Display full file path"
 msgstr "Birta fulla slóð skráar"
 
-#: part/dlggeneral.cpp:77
+#: part/dlggeneral.cpp:133
 #, kde-format
 msgctxt "label:listbox Config dialog, general page"
 msgid "When not displaying document title:"
 msgstr "Þegar titill skjals er ekki birtur:"
 
-#: part/dlggeneral.cpp:92
+#: part/dlggeneral.cpp:148
 #, kde-format
 msgctxt "@label:listbox Config dialog, general page"
 msgid "Use custom background color:"
 msgstr "Nota sérsniðinn bakgrunnslit:"
 
-#: part/dlggeneral.cpp:114
+#: part/dlggeneral.cpp:170
 #, kde-format
 msgctxt "@title:group Config dialog, general page"
 msgid "Program features:"
 msgstr "Eiginleikar forrits:"
 
-#: part/dlggeneral.cpp:121
+#: part/dlggeneral.cpp:177
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open new files in tabs"
 msgstr "Opna nýjar skrár í flipum"
 
-#: part/dlggeneral.cpp:126
+#: part/dlggeneral.cpp:182
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Switch to existing tab if file is already open"
 msgstr "Skipta í flipa sem er til staðar ef skráin er nú þegar opin"
 
-#: part/dlggeneral.cpp:139
+#: part/dlggeneral.cpp:195
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Obey DRM limitations"
 msgstr "Lúta DRM-takmörkunum"
 
-#: part/dlggeneral.cpp:148
+#: part/dlggeneral.cpp:204
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Reload document on file change"
 msgstr "Endurhlaða skjal þegar skrá breytist"
 
-#: part/dlggeneral.cpp:155
+#: part/dlggeneral.cpp:211
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Show backend selection dialog"
 msgstr "Sýna valglugga fyrir bakenda"
 
-#: part/dlggeneral.cpp:162
+#: part/dlggeneral.cpp:218
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Right to left reading direction"
 msgstr "Lesið frá hægri til vinstri"
 
-#: part/dlggeneral.cpp:168
+#: part/dlggeneral.cpp:224
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid ""
@@ -2958,49 +2988,49 @@ msgstr ""
 "Nota skrárupplýsingar til að greina hvort opna eigi sjálfgefið í samfelldu "
 "sniði"
 
-#: part/dlggeneral.cpp:178
+#: part/dlggeneral.cpp:236
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "For files without file information, open in continuous mode by default"
 msgstr "Fyrir skrár án skrárupplýsinga, opna sjálfgefið í samfelldu sniði"
 
-#: part/dlggeneral.cpp:180
+#: part/dlggeneral.cpp:238
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Open in continuous mode by default"
 msgstr "Opna sjálfgefið í samfelldu sniði"
 
-#: part/dlggeneral.cpp:188
+#: part/dlggeneral.cpp:246
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "Continue from last viewed page"
 msgstr "Halda áfram frá síðast skoðaðri síðu"
 
-#: part/dlggeneral.cpp:195
+#: part/dlggeneral.cpp:253
 #, kde-format
 msgctxt "@option:check Config dialog, general page"
 msgid "When using Browse Tool, wrap cursor at screen edges"
 msgstr "Bendill fer hringinn við skjábrúnir þegar færsluverkfæri er notað"
 
-#: part/dlggeneral.cpp:203
+#: part/dlggeneral.cpp:261
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Items in recent history:"
 msgstr "Nýleg atriði í ferilskrá:"
 
-#: part/dlggeneral.cpp:218
+#: part/dlggeneral.cpp:276
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Overview columns:"
 msgstr "Yfirlitsdálkar:"
 
-#: part/dlggeneral.cpp:225
+#: part/dlggeneral.cpp:283
 #, kde-format
 msgctxt "@item:spinbox Config dialog, general page, page overlap factor"
 msgid "%v%"
 msgstr "%v%"
 
-#: part/dlggeneral.cpp:226
+#: part/dlggeneral.cpp:284
 #, kde-format
 msgctxt "@info:tooltip Config dialog, general page"
 msgid ""
@@ -3010,49 +3040,61 @@ msgstr ""
 "Skilgreinir hversu mikið af núverandi skoðunarsvæði er enn sýnilegt þegar "
 "ýtt er á lyklana fyrir Upp/niður um síðu."
 
-#: part/dlggeneral.cpp:228
+#: part/dlggeneral.cpp:286
 #, kde-format
 msgctxt "@label:spinbox Config dialog, general page"
 msgid "Page Up/Down overlap:"
 msgstr "Skörun á síðum við Upp/niður um síðu:"
 
-#: part/dlggeneral.cpp:233
+#: part/dlggeneral.cpp:293
+#, kde-format
+msgctxt "@info:tooltip Config dialog, general page"
+msgid "Defines the vertical spacing between pages in continuous mode."
+msgstr ""
+
+#: part/dlggeneral.cpp:295
+#, kde-format
+msgctxt "@label:spinbox Config dialog, general page"
+msgid "Vertical page spacing:"
+msgstr ""
+
+#: part/dlggeneral.cpp:300
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, custom zoom factor"
 msgid "%v%"
 msgstr "%v%"
 
-#: part/dlggeneral.cpp:237
+#: part/dlggeneral.cpp:304
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "100%"
 msgstr "100%"
 
-#: part/dlggeneral.cpp:238
+#: part/dlggeneral.cpp:305
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Width"
 msgstr "Passa á breidd"
 
-#: part/dlggeneral.cpp:239
+#: part/dlggeneral.cpp:306
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Fit Page"
 msgstr "Passa á síðu"
 
-#: part/dlggeneral.cpp:240
+#: part/dlggeneral.cpp:307
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Auto Fit"
 msgstr "Aðlaga sjálfvirkt"
 
-#: part/dlggeneral.cpp:241
+#: part/dlggeneral.cpp:308
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid "Custom"
 msgstr "Sérsnið"
 
-#: part/dlggeneral.cpp:242
+#: part/dlggeneral.cpp:309
 #, kde-format
 msgctxt "@item:inlistbox Config dialog, general page, default zoom"
 msgid ""
@@ -3062,7 +3104,7 @@ msgstr ""
 "Tilgreinir sjálfgefið aðdráttarsnið fyrir skrár sem hafa ekki verið opnaðar "
 "áður. Fyrir skrár sem hafa verið opnaðar áður er fyrri aðdráttur notaður."
 
-#: part/dlggeneral.cpp:246
+#: part/dlggeneral.cpp:313
 #, kde-format
 msgctxt "label:listbox Config dialog, general page, default zoom"
 msgid "Default zoom:"
@@ -3568,6 +3610,94 @@ msgctxt "@action:inmenu"
 msgid "&Open…"
 msgstr "&Opna…"
 
+#: part/exportimagedialog.cpp:41
+#, fuzzy, kde-format
+#| msgid "PGP"
+msgid "PNG"
+msgstr "PGP"
+
+#: part/exportimagedialog.cpp:44
+#, kde-format
+msgid "Output path:"
+msgstr ""
+
+#: part/exportimagedialog.cpp:48
+#, fuzzy, kde-format
+#| msgid "Find..."
+msgid "..."
+msgstr "Finna..."
+
+#: part/exportimagedialog.cpp:50
+#, kde-format
+msgid ""
+"The images would be exported in a subfolder in this path of the same name as "
+"the file"
+msgstr ""
+
+#: part/exportimagedialog.cpp:54
+#, fuzzy, kde-format
+#| msgid "E&xport As"
+msgid "Export range"
+msgstr "Fl&ytja út sem"
+
+#: part/exportimagedialog.cpp:57
+#, fuzzy, kde-format
+#| msgid "E&xport As"
+msgid "Export all"
+msgstr "Fl&ytja út sem"
+
+#: part/exportimagedialog.cpp:59
+#, fuzzy, kde-format
+#| msgid "Pages"
+msgid "Pages from"
+msgstr "Síður"
+
+#: part/exportimagedialog.cpp:60
+#, fuzzy, kde-format
+#| msgctxt "stop the movie playback"
+#| msgid "Stop"
+msgid "to"
+msgstr "Stöðva"
+
+#: part/exportimagedialog.cpp:111
+#, fuzzy, kde-format
+#| msgid "Export…"
+msgid "Export"
+msgstr "Flytja út…"
+
+#: part/exportimagedialog.cpp:130
+#, fuzzy, kde-format
+#| msgid "Forget image"
+msgid "Export Image"
+msgstr "Gleyma mynd"
+
+#: part/exportimagedialog.cpp:225
+#, fuzzy, kde-format
+#| msgid "Could not save file %1."
+msgid "Failed to save a file %1"
+msgstr "Gat ekki vistað skrána %1"
+
+#: part/exportimagedialog.cpp:225 part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed"
+msgstr ""
+
+#: part/exportimagedialog.cpp:252
+#, kde-format
+msgid "Failed creating folder to save images to: %1"
+msgstr ""
+
+#: part/exportimagedialog.cpp:255
+#, fuzzy, kde-format
+#| msgid "Forget image"
+msgid "Exporting images"
+msgstr "Gleyma mynd"
+
+#: part/exportimagedialog.cpp:255
+#, kde-format
+msgid "Cancel"
+msgstr ""
+
 #: part/fileprinterpreview.cpp:113
 #, kde-format
 msgid "Could not load print preview part"
@@ -3636,23 +3766,23 @@ msgstr "Af núverandi síðu"
 msgid "Find as you type"
 msgstr "Leita við innslátt"
 
-#: part/formwidgets.cpp:874
+#: part/formwidgets.cpp:872
 #, kde-format
 msgid "All Files (*)"
 msgstr "Allar skrár (*)"
 
-#: part/formwidgets.cpp:1284
+#: part/formwidgets.cpp:1282
 #, kde-format
 msgctxt "Digital signature"
 msgid "Signature placeholder (Click to Sign)"
 msgstr "Óútfylltur undirritunarreitur (smelltu til að undirrita)"
 
-#: part/formwidgets.cpp:1350 part/signaturepanel.cpp:97
+#: part/formwidgets.cpp:1348 part/signaturepanel.cpp:97
 #, kde-format
 msgid "&Sign…"
 msgstr "&Undirrita…"
 
-#: part/formwidgets.cpp:1354 part/signaturepropertiesdialog.cpp:43
+#: part/formwidgets.cpp:1352 part/signaturepropertiesdialog.cpp:43
 #, kde-format
 msgid "Signature Properties"
 msgstr "Eiginleikar undirskriftar"
@@ -3674,7 +3804,7 @@ msgctxt "Enable regular expression search in the side navigation panels"
 msgid "Regular Expression"
 msgstr "Regluleg segð"
 
-#: part/layers.cpp:33 part/part.cpp:2331
+#: part/layers.cpp:33 part/part.cpp:2343
 #, kde-format
 msgid "Layers"
 msgstr "Lög"
@@ -3685,304 +3815,304 @@ msgctxt "Layouted like: '5 [pages] of 10'"
 msgid "of"
 msgstr "af"
 
-#: part/pageview.cpp:533
+#: part/pageview.cpp:729
 #, kde-format
 msgid "Zoom"
 msgstr "Aðdráttur"
 
-#: part/pageview.cpp:545
+#: part/pageview.cpp:741
 #, kde-format
 msgid "Zoom to 100%"
 msgstr "Aðdráttur í 100%"
 
-#: part/pageview.cpp:556
+#: part/pageview.cpp:752
 #, kde-format
 msgid "Rotate &Right"
 msgstr "Snúa til hæg&ri"
 
-#: part/pageview.cpp:557
+#: part/pageview.cpp:753
 #, kde-format
 msgctxt "Rotate right"
 msgid "Right"
 msgstr "Hægri"
 
-#: part/pageview.cpp:561
+#: part/pageview.cpp:757
 #, kde-format
 msgid "Rotate &Left"
 msgstr "Snúa ti&l vinstri"
 
-#: part/pageview.cpp:562
+#: part/pageview.cpp:758
 #, kde-format
 msgctxt "Rotate left"
 msgid "Left"
 msgstr "Vinstri"
 
-#: part/pageview.cpp:566
+#: part/pageview.cpp:762
 #, kde-format
 msgid "Original Orientation"
 msgstr "Upprunaleg stefna"
 
-#: part/pageview.cpp:572
+#: part/pageview.cpp:768
 #, kde-format
 msgid "&Trim View"
 msgstr "S&kera af yfirliti"
 
-#: part/pageview.cpp:576
+#: part/pageview.cpp:772
 #, kde-format
 msgid "&Trim Margins"
 msgstr "S&kera af spássíum"
 
-#: part/pageview.cpp:583
+#: part/pageview.cpp:779
 #, kde-format
 msgid "Trim To &Selection"
 msgstr "&Skera að vali"
 
-#: part/pageview.cpp:589
+#: part/pageview.cpp:785
 #, kde-format
 msgid "Fit &Width"
 msgstr "Passa á &breidd"
 
-#: part/pageview.cpp:593
+#: part/pageview.cpp:789
 #, kde-format
 msgid "Fit &Page"
 msgstr "&Passa á síðu"
 
-#: part/pageview.cpp:597
+#: part/pageview.cpp:793
 #, kde-format
 msgid "&Auto Fit"
 msgstr "&Aðlaga sjálfkrafa"
 
-#: part/pageview.cpp:601
+#: part/pageview.cpp:797
 #, kde-format
 msgid "Fit Wi&ndow to Page"
 msgstr "Gluggi &passi við síðu"
 
-#: part/pageview.cpp:608
+#: part/pageview.cpp:804
 #, kde-format
 msgid "&View Mode"
 msgstr "&Skoðunarsnið"
 
-#: part/pageview.cpp:620
+#: part/pageview.cpp:816
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Single Page"
 msgstr "&Ein síða"
 
-#: part/pageview.cpp:621
+#: part/pageview.cpp:817
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Facing Pages"
 msgstr "Síð&uopna"
 
-#: part/pageview.cpp:622
+#: part/pageview.cpp:818
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Facing Pages (&Center First Page)"
 msgstr "Síðuopna (&fyrsta síða miðjuð)"
 
-#: part/pageview.cpp:625
+#: part/pageview.cpp:821
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Overview"
 msgstr "&Yfirlit"
 
-#: part/pageview.cpp:637
+#: part/pageview.cpp:833
 #, kde-format
 msgid "&Continuous"
 msgstr "S&amfellt"
 
-#: part/pageview.cpp:644
+#: part/pageview.cpp:840
 #, kde-format
 msgctxt "@action page layout"
 msgid "Use Right to Left Reading Direction"
 msgstr "Lesa frá hægri til vinstri"
 
-#: part/pageview.cpp:653
+#: part/pageview.cpp:849
 #, kde-format
 msgid "&Browse"
 msgstr "&Færa"
 
-#: part/pageview.cpp:661
+#: part/pageview.cpp:857
 #, kde-format
 msgid "&Zoom"
 msgstr "&Aðdráttur"
 
-#: part/pageview.cpp:681
+#: part/pageview.cpp:877
 #, kde-format
 msgid "Area &Selection"
 msgstr "&Svæðisval"
 
-#: part/pageview.cpp:688
+#: part/pageview.cpp:884
 #, kde-format
 msgid "&Text Selection"
 msgstr "&Textaval"
 
-#: part/pageview.cpp:695
+#: part/pageview.cpp:891
 #, kde-format
 msgid "T&able Selection"
 msgstr "T&öfluval"
 
-#: part/pageview.cpp:702
+#: part/pageview.cpp:898
 #, kde-format
 msgid "&Magnifier"
 msgstr "Stæ&kkunargler"
 
-#: part/pageview.cpp:711
+#: part/pageview.cpp:907
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tools"
 msgstr "Valverkfæri"
 
-#: part/pageview.cpp:737
+#: part/pageview.cpp:933
 #, kde-format
 msgid "Digitally &Sign…"
 msgstr "Undirrita &stafrænt…"
 
-#: part/pageview.cpp:743
+#: part/pageview.cpp:939
 #, kde-format
 msgid "Speak Whole Document"
 msgstr "Lesa upp allt skjalið"
 
-#: part/pageview.cpp:748
+#: part/pageview.cpp:944
 #, kde-format
 msgid "Speak From Current Page"
 msgstr "Lesa upp af núverandi síðu"
 
-#: part/pageview.cpp:753
+#: part/pageview.cpp:949
 #, kde-format
 msgid "Speak Current Page"
 msgstr "Lesa upp núverandi síðu"
 
-#: part/pageview.cpp:758
+#: part/pageview.cpp:954
 #, kde-format
 msgid "Stop Speaking"
 msgstr "Stöðva upplestur"
 
-#: part/pageview.cpp:763
+#: part/pageview.cpp:959
 #, kde-format
 msgid "Pause/Resume Speaking"
 msgstr "Pása/halda áfram upplestri"
 
-#: part/pageview.cpp:775
+#: part/pageview.cpp:971
 #, kde-format
 msgid "Scroll Up"
 msgstr "Skruna upp"
 
-#: part/pageview.cpp:781
+#: part/pageview.cpp:977
 #, kde-format
 msgid "Scroll Down"
 msgstr "Skruna niður"
 
-#: part/pageview.cpp:787
+#: part/pageview.cpp:983
 #, kde-format
 msgid "Scroll Page Up"
 msgstr "Skruna upp um síðu"
 
-#: part/pageview.cpp:793
+#: part/pageview.cpp:989
 #, kde-format
 msgid "Scroll Page Down"
 msgstr "Skruna niður um síðu"
 
-#: part/pageview.cpp:799
+#: part/pageview.cpp:995
 #, kde-format
 msgid "Show Forms"
 msgstr "Sýna form"
 
-#: part/pageview.cpp:1311
+#: part/pageview.cpp:1512
 #, kde-format
 msgid " Loaded a one-page document."
 msgid_plural " Loaded a %1-page document."
 msgstr[0] " Hlóð inn skjali með einni síðu."
 msgstr[1] " Hlóð inn skjali með %1 síðum."
 
-#: part/pageview.cpp:2582
+#: part/pageview.cpp:2792
 #, kde-format
 msgid "Copy Table Contents to Clipboard"
 msgstr "Afrita innihald töflu á klippispjald"
 
-#: part/pageview.cpp:2932
+#: part/pageview.cpp:3142
 #, kde-format
 msgid "Text (1 character)"
 msgid_plural "Text (%1 characters)"
 msgstr[0] "Texti (1 stafur)"
 msgstr[1] "Texti (%1 stafir)"
 
-#: part/pageview.cpp:2933 part/pageview.cpp:2955
+#: part/pageview.cpp:3143 part/pageview.cpp:3165
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "Afrita á klippispjald"
 
-#: part/pageview.cpp:2935 part/pageview.cpp:3154 part/part.cpp:843
+#: part/pageview.cpp:3145 part/pageview.cpp:3364 part/part.cpp:841
 #, kde-format
 msgid "Copy Text (Without line breaks)"
 msgstr "Afrita texta (án línuskiptinga)"
 
-#: part/pageview.cpp:2946 part/pageview.cpp:3158
+#: part/pageview.cpp:3156 part/pageview.cpp:3368
 #, kde-format
 msgid "Speak Text"
 msgstr "Lesa upp texta"
 
-#: part/pageview.cpp:2954
+#: part/pageview.cpp:3164
 #, kde-format
 msgid "Image (%1 × %2 pixels)"
 msgstr "Mynd (%1 x %2 pixlar)"
 
-#: part/pageview.cpp:2956
+#: part/pageview.cpp:3166
 #, kde-format
 msgid "Save to File…"
 msgstr "Vista í skrá..."
 
-#: part/pageview.cpp:2976
+#: part/pageview.cpp:3186
 #, kde-format
 msgid "Image [%1 × %2] copied to clipboard."
 msgstr "Mynd [%1 × %2] afrituð á klippispjald."
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Save file"
 msgstr "Vista skrá"
 
-#: part/pageview.cpp:2979
+#: part/pageview.cpp:3189
 #, kde-format
 msgid "Images (*.png *.jpeg)"
 msgstr "Myndir (*.png *.jpeg)"
 
-#: part/pageview.cpp:2981
+#: part/pageview.cpp:3191
 #, kde-format
 msgid "File not saved."
 msgstr "Skrá ekki vistuð."
 
-#: part/pageview.cpp:2992
+#: part/pageview.cpp:3202
 #, kde-format
 msgid "Image [%1 × %2] saved to %3 file."
 msgstr "Mynd [%1 × %2] vistuð í skrá %3."
 
-#: part/pageview.cpp:3153
+#: part/pageview.cpp:3363
 #, kde-format
 msgid "Copy Text"
 msgstr "Afrita texta"
 
-#: part/pageview.cpp:3176
+#: part/pageview.cpp:3386
 #, kde-format
 msgid "Go to '%1'"
 msgstr "Fara á '%1'"
 
-#: part/pageview.cpp:4207 part/part.cpp:3218
+#: part/pageview.cpp:4433 part/part.cpp:3230
 #, kde-format
 msgid "Fit Width"
 msgstr "Passa á breidd"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Fit Page"
 msgstr "Passa á síðu"
 
-#: part/pageview.cpp:4207
+#: part/pageview.cpp:4433
 #, kde-format
 msgid "Auto Fit"
 msgstr "Aðlaga sjálfvirkt"
 
-#: part/pageview.cpp:4230
+#: part/pageview.cpp:4456
 #, kde-format
 msgctxt ""
 "Zoom percentage value %1 will be replaced by the actual zoom factor value, "
@@ -3991,67 +4121,57 @@ msgctxt ""
 msgid "%1%"
 msgstr "%1%"
 
-#: part/pageview.cpp:4513
+#: part/pageview.cpp:4809
 #, kde-format
 msgid "Search for '%1' with"
 msgstr "Leita að '%1' með"
 
-#: part/pageview.cpp:4527
+#: part/pageview.cpp:4823
 #, kde-format
 msgid "Configure Web Shortcuts…"
 msgstr "Grunnstilla vefskammstafanir…"
 
-#: part/pageview.cpp:4553
+#: part/pageview.cpp:4849
 #, kde-format
 msgid "Follow This Link"
 msgstr "Fylgja þessum tengli"
 
-#: part/pageview.cpp:4556
-#, kde-format
-msgid "Play this Sound"
-msgstr "Spila þetta hljóð"
-
-#: part/pageview.cpp:4558
-#, kde-format
-msgid "Stop Sound"
-msgstr "Stöðva hljóð"
-
-#: part/pageview.cpp:4564
+#: part/pageview.cpp:4860
 #, kde-format
 msgid "Copy Link Address"
 msgstr "Afrita vistfang tengils"
 
-#: part/pageview.cpp:4621
+#: part/pageview.cpp:4917
 #, kde-format
 msgid "Search for '%1' in this document"
 msgstr "Leita að '%1' í þessu skjali"
 
-#: part/pageview.cpp:5153
+#: part/pageview.cpp:5450
 #, kde-format
 msgid "Welcome"
 msgstr "Velkomin"
 
-#: part/pageview.cpp:5279
+#: part/pageview.cpp:5571
 #, kde-format
 msgid "Select zooming area. Right-click to zoom out."
 msgstr "Veldu stækkunarsvæði. Hægrismelltu til að minnka aðdrátt."
 
-#: part/pageview.cpp:5294
+#: part/pageview.cpp:5586
 #, kde-format
 msgid "Click to see the magnified view."
 msgstr "Smelltu til að opna stækkunarglerið."
 
-#: part/pageview.cpp:5311
+#: part/pageview.cpp:5603
 #, kde-format
 msgid "Draw a rectangle around the text/graphics to copy."
 msgstr "Dragðu ferhyrning yfir textann/myndina sem þú vilt afrita."
 
-#: part/pageview.cpp:5327
+#: part/pageview.cpp:5619
 #, kde-format
 msgid "Select text"
 msgstr "Velja texta"
 
-#: part/pageview.cpp:5343
+#: part/pageview.cpp:5635
 #, kde-format
 msgid ""
 "Draw a rectangle around the table, then click near edges to divide up; press "
@@ -4060,7 +4180,7 @@ msgstr ""
 "Dragðu ferhyrning í kringum töfluna, smelltu nálægt brúnunum til að skipta "
 "upp; ýttu á Esc til að hreinsa."
 
-#: part/pageview.cpp:5358 part/pageview.cpp:5366
+#: part/pageview.cpp:5650 part/pageview.cpp:5658
 #, kde-format
 msgid ""
 "All your signing certificates are invalid. In case signing worked before, "
@@ -4069,17 +4189,17 @@ msgstr ""
 "Öll skilríki þín til undirritunar eru ógild. Hafi undirritun virkað áður, "
 "ættirðu að athuga gildistíma skilríkjanna."
 
-#: part/pageview.cpp:5359
+#: part/pageview.cpp:5651
 #, kde-format
 msgid "No valid certificates"
 msgstr "Engin gild skilríki"
 
-#: part/pageview.cpp:5360 part/pageview.cpp:5375
+#: part/pageview.cpp:5652 part/pageview.cpp:5667
 #, kde-format
 msgid "Open Certificate Manager"
 msgstr "Skoða í skilríkjastjórann"
 
-#: part/pageview.cpp:5371
+#: part/pageview.cpp:5663
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>Launch Certificate Manager "
@@ -4090,12 +4210,12 @@ msgstr ""
 "flytja inn eða sýsla með skilríki.<br/>Skoðaðu kaflann <a href=\"%1\">Adding "
 "Digital Signatures</a> (Bæta við rafrænum undirskriftum) í handbókinni."
 
-#: part/pageview.cpp:5374 part/pageview.cpp:5386
+#: part/pageview.cpp:5666 part/pageview.cpp:5678
 #, kde-format
 msgid "No certificates found"
 msgstr "Engin skilríki fundust"
 
-#: part/pageview.cpp:5384
+#: part/pageview.cpp:5676
 #, kde-format
 msgid ""
 "There are no available signing certificates.<br/>For more information, "
@@ -4106,18 +4226,18 @@ msgstr ""
 "\"%1\">Adding Digital Signatures</a> (Bæta við rafrænum undirskriftum) í "
 "handbókinni."
 
-#: part/pageview.cpp:5409
+#: part/pageview.cpp:5699
 #, kde-format
 msgid "You have unsaved changes. Please save the document before signing it."
 msgstr ""
 "Þú ert með óvistaðar breytingar. Vistaðu skjalið áður en það er undirritað."
 
-#: part/pageview.cpp:5432
+#: part/pageview.cpp:5722
 #, kde-format
 msgid "Draw a rectangle to insert the signature field"
 msgstr "Dragðu ferhyrning til að setja inn undirskriftarreit"
 
-#: part/pageview.cpp:5582
+#: part/pageview.cpp:5872
 #, kde-format
 msgid "Draw a rectangle around the page area you wish to keep visible"
 msgstr "Dragðu ferhyrning yfir svæðið á síðunni sem þú vilt halda sýnilegu."
@@ -4132,7 +4252,7 @@ msgstr "Nýr textaminnismiði"
 msgid "Text of the new note:"
 msgstr "Texti á nýjum minnismiða:"
 
-#: part/pageviewannotator.cpp:409
+#: part/pageviewannotator.cpp:408
 #, kde-format
 msgid ""
 "Signed by: %1\n"
@@ -4143,129 +4263,105 @@ msgstr ""
 "\n"
 "Dags.: %2"
 
-#: part/pageviewannotator.cpp:486
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"A signature of this size may be too small to read. If you would like to "
-"create a potentially more readable signature, press <interface>Start over</"
-"interface> and draw a bigger rectangle."
-msgstr ""
-"Undirskrift af þessari stærð er e.t.v. of lítil til að vera læsileg. Ef þú "
-"vilt útbúa læsilegri undirskrift skaltu ýta á <interface>Byrja aftur</"
-"interface> og draga stærri ferhyrning."
-
-#: part/pageviewannotator.cpp:488
-#, kde-format
-msgctxt "@action:button"
-msgid "Start Over"
-msgstr "Byrja aftur"
-
-#: part/pageviewannotator.cpp:489
-#, kde-format
-msgctxt "@action:button"
-msgid "Sign"
-msgstr "Undirrita"
-
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name"
 msgstr "Nafn höfundar"
 
-#: part/pageviewannotator.cpp:1334
+#: part/pageviewannotator.cpp:1193
 #, kde-format
 msgid "Author name for the annotation:"
 msgstr "Nafn höfundar fyrir glósuna:"
 
-#: part/pageviewannotator.cpp:1395
+#: part/pageviewannotator.cpp:1254
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw an ellipse (drag to select a zone)"
 msgstr "Teikna sporbaug (draga til að velja svæði)"
 
-#: part/pageviewannotator.cpp:1397
+#: part/pageviewannotator.cpp:1256
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Highlight text"
 msgstr "Áherslulita texta"
 
-#: part/pageviewannotator.cpp:1399
+#: part/pageviewannotator.cpp:1258
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a freehand line"
 msgstr "Teikna fríhendislínu"
 
-#: part/pageviewannotator.cpp:1401
+#: part/pageviewannotator.cpp:1260
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Inline Text Annotation (drag to select a zone)"
 msgstr "Innfelld textaglósa (draga til að velja svæði)"
 
-#: part/pageviewannotator.cpp:1403
+#: part/pageviewannotator.cpp:1262
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a pop-up note"
 msgstr "Setja inn gulan minnismiða"
 
-#: part/pageviewannotator.cpp:1405
+#: part/pageviewannotator.cpp:1264
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a polygon (click on the first point to close it)"
 msgstr "Teikna marghyrning (smella á fyrsta punkt til að loka)"
 
-#: part/pageviewannotator.cpp:1407
+#: part/pageviewannotator.cpp:1266
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a rectangle"
 msgstr "Teikna rétthyrning"
 
-#: part/pageviewannotator.cpp:1409
+#: part/pageviewannotator.cpp:1268
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Squiggle text"
 msgstr "Hlykkjalínu undir texta"
 
-#: part/pageviewannotator.cpp:1411
+#: part/pageviewannotator.cpp:1270
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Put a stamp symbol"
 msgstr "Setja stimpilmerki"
 
-#: part/pageviewannotator.cpp:1413
+#: part/pageviewannotator.cpp:1272
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Draw a straight line"
 msgstr "Teikna beina línu"
 
-#: part/pageviewannotator.cpp:1415
+#: part/pageviewannotator.cpp:1274
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Strike out text"
 msgstr "Yfirstrika texta"
 
-#: part/pageviewannotator.cpp:1417
+#: part/pageviewannotator.cpp:1276
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Underline text"
 msgstr "Undirstrika texta"
 
-#: part/pageviewannotator.cpp:1419
+#: part/pageviewannotator.cpp:1278
 #, kde-format
 msgctxt "Annotation tool"
 msgid "Typewriter Annotation (drag to select a zone)"
 msgstr "Innsláttarglósa (draga til að velja svæði)"
 
-#: part/pageviewannotator.cpp:1478
+#: part/pageviewannotator.cpp:1337
 #, kde-format
 msgid "Highlighter"
 msgstr "Áherslulitun"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Add favorite annotation"
 msgstr "Bæta við eftirlætisglósu"
 
-#: part/pageviewannotator.cpp:1775
+#: part/pageviewannotator.cpp:1634
 #, kde-format
 msgid "Custom annotation name:"
 msgstr "Nafn á sérsniðna glósu:"
@@ -4347,213 +4443,213 @@ msgid ""
 "printed. For important documents, please verify both."
 msgstr ""
 
-#: part/part.cpp:480
+#: part/part.cpp:479
 #, kde-format
 msgid ""
 "Signing in progress. You can adjust the position and size of the signature"
 msgstr ""
 "Undirritun í gangi. Þú getur breytt staðsetningu og stærð undirskriftarinnar"
 
-#: part/part.cpp:482
+#: part/part.cpp:481
 #, kde-format
 msgctxt "@action:button finish the signing process"
 msgid "Finish Signing"
 msgstr "Ljúka undirritun"
 
-#: part/part.cpp:655
+#: part/part.cpp:651
 #, kde-format
 msgctxt "Previous page"
 msgid "Previous"
 msgstr "Fyrri"
 
-#: part/part.cpp:656
+#: part/part.cpp:652
 #, kde-format
 msgid "Go back to the Previous Page"
 msgstr "Fara til baka á síðuna á undan"
 
-#: part/part.cpp:657
+#: part/part.cpp:653
 #, kde-format
 msgid "Moves to the previous page of the document"
 msgstr "Fer á síðuna á undan í skjalinu"
 
-#: part/part.cpp:664
+#: part/part.cpp:660
 #, kde-format
 msgctxt "Next page"
 msgid "Next"
 msgstr "Næsta"
 
-#: part/part.cpp:665
+#: part/part.cpp:661
 #, kde-format
 msgid "Advance to the Next Page"
 msgstr "Fara á næstu síðu"
 
-#: part/part.cpp:666
+#: part/part.cpp:662
 #, kde-format
 msgid "Moves to the next page of the document"
 msgstr "Fer á næstu síðu í skjalinu"
 
-#: part/part.cpp:674
+#: part/part.cpp:670
 #, kde-format
 msgid "Beginning of the document"
 msgstr "Byrjunin á skjalinu"
 
-#: part/part.cpp:675
+#: part/part.cpp:671
 #, kde-format
 msgid "Moves to the beginning of the document"
 msgstr "Fer á byrjunina á skjalinu"
 
-#: part/part.cpp:679
+#: part/part.cpp:675
 #, kde-format
 msgid "End of the document"
 msgstr "Endir skjalsins"
 
-#: part/part.cpp:680
+#: part/part.cpp:676
 #, kde-format
 msgid "Moves to the end of the document"
 msgstr "Fer á enda skjalsins"
 
-#: part/part.cpp:694
+#: part/part.cpp:690
 #, kde-format
 msgid "Rename the current bookmark"
 msgstr "Endurnefna þetta bókamerki"
 
-#: part/part.cpp:698
+#: part/part.cpp:694
 #, kde-format
 msgid "Previous Bookmark"
 msgstr "Fyrra bókamerki"
 
-#: part/part.cpp:700
+#: part/part.cpp:696
 #, kde-format
 msgid "Go to the previous bookmark"
 msgstr "Fara á fyrra bókamerki"
 
-#: part/part.cpp:704
+#: part/part.cpp:700
 #, kde-format
 msgid "Next Bookmark"
 msgstr "Næsta bókamerki"
 
-#: part/part.cpp:706
+#: part/part.cpp:702
 #, kde-format
 msgid "Go to the next bookmark"
 msgstr "Fara á næsta bókamerki"
 
-#: part/part.cpp:736
+#: part/part.cpp:732
 #, kde-format
 msgid "Configure Okular…"
 msgstr "Grunnstilla Okular…"
 
-#: part/part.cpp:739
+#: part/part.cpp:735
 #, kde-format
 msgid "Configure Viewer…"
 msgstr "Grunnstilla skoðara…"
 
-#: part/part.cpp:774
+#: part/part.cpp:771
 #, kde-format
 msgid "About Backend"
 msgstr "Um bakenda"
 
-#: part/part.cpp:779
+#: part/part.cpp:776
 #, kde-format
 msgid "Reloa&d"
 msgstr "En&durhlaða"
 
-#: part/part.cpp:781
+#: part/part.cpp:778
 #, kde-format
 msgid "Reload the current document from disk."
 msgstr "Endurhlaða núverandi skjali af diski."
 
-#: part/part.cpp:787
+#: part/part.cpp:784
 #, kde-format
 msgid "Close &Find Bar"
 msgstr "Loka &leitarglugga"
 
-#: part/part.cpp:792
+#: part/part.cpp:789
 #, kde-format
 msgid "Page Number"
 msgstr "Blaðsíðutal"
 
-#: part/part.cpp:796
+#: part/part.cpp:793
 #, kde-format
 msgctxt "@action"
 msgid "Configure Color Modes…"
 msgstr "Grunnstilla litahami…"
 
-#: part/part.cpp:835 part/part.cpp:3223
+#: part/part.cpp:833 part/part.cpp:3235
 #, kde-format
 msgid "Paste Annotation"
 msgstr "Líma glósu"
 
-#: part/part.cpp:853
+#: part/part.cpp:851
 #, kde-format
 msgid "Select All Text on Current Page"
 msgstr "Velja allan texta á þessari síðu"
 
-#: part/part.cpp:866
+#: part/part.cpp:864
 #, kde-format
 msgid "Show S&idebar"
 msgstr "Sýna &hliðarstiku"
 
-#: part/part.cpp:875
+#: part/part.cpp:873
 #, kde-format
 msgid "Show &Page Bar"
 msgstr "Sýna &blaðsíðustiku"
 
-#: part/part.cpp:881
+#: part/part.cpp:879
 #, kde-format
 msgid "Show &Signatures Panel"
 msgstr "Sýna &undirskriftarstiku"
 
-#: part/part.cpp:892
+#: part/part.cpp:890
 #, kde-format
 msgid "&Embedded Files"
 msgstr "&Innfelldar skrár"
 
-#: part/part.cpp:898
+#: part/part.cpp:896
 #, kde-format
 msgid "E&xport As"
 msgstr "Fl&ytja út sem"
 
-#: part/part.cpp:910
+#: part/part.cpp:913
 #, kde-format
 msgid "S&hare"
 msgstr "&Deila"
 
-#: part/part.cpp:919
+#: part/part.cpp:922
 #, kde-format
 msgid "P&resentation"
 msgstr "&Kynning"
 
-#: part/part.cpp:926
+#: part/part.cpp:929
 #, kde-format
 msgid "Open Con&taining Folder"
 msgstr "Opna &möppu sem skráin er í"
 
-#: part/part.cpp:940
+#: part/part.cpp:943
 #, kde-format
 msgid "&Import PostScript as PDF…"
 msgstr "Flytja &inn PostScript sem PDF…"
 
-#: part/part.cpp:944
+#: part/part.cpp:947
 #, kde-format
 msgid "Switch Blackscreen Mode"
 msgstr "Myrkva/afmyrkva skjá"
 
-#: part/part.cpp:952
+#: part/part.cpp:955
 #, kde-format
 msgid "Erase Drawing"
 msgstr "Eyða teikningu"
 
-#: part/part.cpp:957
+#: part/part.cpp:960
 #, kde-format
 msgid "Configure Annotations…"
 msgstr "Grunnstilla glósur…"
 
-#: part/part.cpp:962
+#: part/part.cpp:965
 #, kde-format
 msgid "Play/Pause Presentation"
 msgstr "Spila/gera hlé á kynningu"
 
-#: part/part.cpp:1118
+#: part/part.cpp:1117
 #, kde-format
 msgid ""
 "You have just modified the open document, but this kind of document can not "
@@ -4564,27 +4660,27 @@ msgstr ""
 "af þessu tagi.\n"
 "Allar breytingar glatast þegar Okular er lokað."
 
-#: part/part.cpp:1119
+#: part/part.cpp:1118
 #, kde-format
 msgid "Document can't be saved"
 msgstr "Ekki hægt að vista skjal"
 
-#: part/part.cpp:1148
+#: part/part.cpp:1147
 #, kde-format
 msgid "Could not open '%1' (%2) "
 msgstr "Gat ekki opnað '%1' (%2) "
 
-#: part/part.cpp:1201
+#: part/part.cpp:1200
 #, kde-format
 msgid "The loading of %1 has been canceled."
 msgstr "Hætt var við að hlaða inn %1."
 
-#: part/part.cpp:1217
+#: part/part.cpp:1216
 #, kde-format
 msgid "Could not open %1. Reason: %2"
 msgstr "Gat ekki opnað %1. Ástæða: %2"
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid ""
 "The program \"ps2pdf\" was not found, so Okular can not import PS files "
@@ -4593,46 +4689,46 @@ msgstr ""
 "Forritið \"ps2pdf\" fannst ekki og því getur Okular ekki notað það til að "
 "flytja inn PS-skrár."
 
-#: part/part.cpp:1311
+#: part/part.cpp:1310
 #, kde-format
 msgid "ps2pdf not found"
 msgstr "ps2pdf fannst ekki"
 
-#: part/part.cpp:1316
+#: part/part.cpp:1315
 #, kde-format
 msgid "PostScript files (%1)"
 msgstr "PostScript-skrár (%1)"
 
-#: part/part.cpp:1332
+#: part/part.cpp:1330
 #, kde-format
 msgid "Importing PS file as PDF (this may take a while)…"
 msgstr "Flyt inn PS-skrá sem PDF (þetta gæti tekið nokkurn tíma)…"
 
-#: part/part.cpp:1464
+#: part/part.cpp:1462
 #, fuzzy, kde-format
 #| msgid "Please enter the password to read the document:"
 msgctxt "%1 is filename of the file to open"
 msgid "Please enter the password to read the document: %1"
 msgstr "Sláðu inn lykilorðið til að lesa skjalið:"
 
-#: part/part.cpp:1466
+#: part/part.cpp:1464
 #, fuzzy, kde-format
 #| msgid "Incorrect password. Try again:"
 msgctxt "%1 is filename of the file to open"
 msgid "Incorrect password. Try again: %1"
 msgstr "Rangt lykilorð. Reyndu aftur:"
 
-#: part/part.cpp:1477
+#: part/part.cpp:1475
 #, kde-format
 msgid "Document Password"
 msgstr "Lykilorð skjals"
 
-#: part/part.cpp:1600
+#: part/part.cpp:1598
 #, kde-format
 msgid "This document has XFA forms, which are currently <b>unsupported</b>."
 msgstr "Þetta skjal inniheldur XFA-form sem eru <b>ekki studd</b> eins og er."
 
-#: part/part.cpp:1607
+#: part/part.cpp:1605
 #, kde-format
 msgid ""
 "This document has forms. Click on the button to interact with them, or use "
@@ -4641,7 +4737,7 @@ msgstr ""
 "Þetta skjal inniheldur form. Smelltu á hnappinn til að vinna með þau eða "
 "notaðu 'Skoða -> Sýna form'."
 
-#: part/part.cpp:1624
+#: part/part.cpp:1622
 #, kde-format
 msgid ""
 "All editing and interactive features for this document are disabled. Please "
@@ -4650,7 +4746,7 @@ msgstr ""
 "Allir breytinga- og gagnvirknieiginleikar fyrir þetta skjal eru óvirkir. "
 "Vistaðu afrit og opnaðu skjalið aftur til að breyta því."
 
-#: part/part.cpp:1743
+#: part/part.cpp:1754
 #, kde-format
 msgid ""
 "This document wants to be shown full screen.\n"
@@ -4659,27 +4755,27 @@ msgstr ""
 "Þetta skjal er gert til að það sé birt á öllum skjánum.\n"
 "Hætta í venjulegu sniði og opna kynningarsnið?"
 
-#: part/part.cpp:1745
+#: part/part.cpp:1756
 #, kde-format
 msgid "Request to Change Viewing Mode"
 msgstr "Biðja um að breyta skoðunarsniði"
 
-#: part/part.cpp:1746
+#: part/part.cpp:1757
 #, kde-format
 msgid "Enter Presentation Mode"
 msgstr "Fara í kynningarsnið"
 
-#: part/part.cpp:1747
+#: part/part.cpp:1758
 #, kde-format
 msgid "Deny Request"
 msgstr "Hafna beiðni"
 
-#: part/part.cpp:1837
+#: part/part.cpp:1848
 #, kde-format
 msgid "Could not open %1. %2"
 msgstr "Gat ekki opnað %1. %2"
 
-#: part/part.cpp:1867
+#: part/part.cpp:1878
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4693,22 +4789,22 @@ msgstr ""
 "óvistuðum breytingum skipt út fyrir breytingar sem gerðar voru í hinu "
 "forritinu.<nl/><nl/>Viltu halda áfram að hlaða inn skránni?"
 
-#: part/part.cpp:1871 part/part.cpp:1881
+#: part/part.cpp:1882 part/part.cpp:1892
 #, kde-format
 msgid "File Changed"
 msgstr "Skrá breytt"
 
-#: part/part.cpp:1872
+#: part/part.cpp:1883
 #, kde-format
 msgid "Continue Reloading"
 msgstr "Halda áfram að endurhlaða"
 
-#: part/part.cpp:1873
+#: part/part.cpp:1884
 #, kde-format
 msgid "Abort Reloading"
 msgstr "Hætta við að endurhlaða"
 
-#: part/part.cpp:1877
+#: part/part.cpp:1888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4722,27 +4818,27 @@ msgstr ""
 "breytingum skipt út fyrir breytingar sem gerðar voru í hinu forritinu.<nl/"
 "><nl/>Viltu halda áfram að loka skránni?"
 
-#: part/part.cpp:1882
+#: part/part.cpp:1893
 #, kde-format
 msgid "Continue Closing"
 msgstr "Halda áfram að loka"
 
-#: part/part.cpp:1883
+#: part/part.cpp:1894
 #, kde-format
 msgid "Abort Closing"
 msgstr "Hætta við að loka"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Do you want to save your changes to \"%1\" or discard them?"
 msgstr "Viltu vista breytingar þínar á \"%1\" eða henda þeim?"
 
-#: part/part.cpp:1890
+#: part/part.cpp:1901
 #, kde-format
 msgid "Close Document"
 msgstr "Loka skjali"
 
-#: part/part.cpp:2022
+#: part/part.cpp:2036
 #, kde-format
 msgid ""
 "This link points to a close document action that does not work when using "
@@ -4751,7 +4847,7 @@ msgstr ""
 "Þessi tengill vísar á aðgerð sem lokar skjali og virkar ekki þegar "
 "innfelldur skoðari er notaður."
 
-#: part/part.cpp:2028
+#: part/part.cpp:2042
 #, kde-format
 msgid ""
 "This link points to a quit application action that does not work when using "
@@ -4760,59 +4856,59 @@ msgstr ""
 "Þessi tengill vísar á aðgerð sem lokar forritum og virkar ekki þegar "
 "innfelldur skoðari er notaður."
 
-#: part/part.cpp:2120 part/part.cpp:2142
+#: part/part.cpp:2134 part/part.cpp:2154
 #, kde-format
 msgid "Reloading the document…"
 msgstr "Endurhleð skjalinu…"
 
-#: part/part.cpp:2311 part/toc.cpp:36
+#: part/part.cpp:2323 part/toc.cpp:36
 #, kde-format
 msgid "Contents"
 msgstr "Efni"
 
-#: part/part.cpp:2340 part/signaturepanel.cpp:45
+#: part/part.cpp:2352 part/signaturepanel.cpp:45
 #, kde-format
 msgid "Signatures"
 msgstr "Undirritanir"
 
-#: part/part.cpp:2367
+#: part/part.cpp:2379
 #, kde-format
 msgid "Go to Page"
 msgstr "Fara á síðu"
 
-#: part/part.cpp:2390
+#: part/part.cpp:2402
 #, kde-format
 msgid "&Page:"
 msgstr "&Síða:"
 
-#: part/part.cpp:2483
+#: part/part.cpp:2495
 #, kde-format
 msgid "Enter the new name of the bookmark:"
 msgstr "Sláðu inn nýja nafnið á bókamerkinu:"
 
-#: part/part.cpp:2529
+#: part/part.cpp:2541
 #, kde-format
 msgid "Rename this Bookmark"
 msgstr "Endurnefna þetta bókamerki"
 
-#: part/part.cpp:2532
+#: part/part.cpp:2544
 #, kde-format
 msgid "Remove this Bookmark"
 msgstr "Fjarlægja þetta bókamerki"
 
-#: part/part.cpp:2618 part/part.cpp:2619 part/part.cpp:3535
-#: part/signaturepartutils.cpp:273
+#: part/part.cpp:2630 part/part.cpp:2631 part/part.cpp:3585
+#: part/signaturepartutils.cpp:321
 #, kde-format
 msgctxt "File type name and pattern"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: part/part.cpp:2626 part/revisionviewer.cpp:44
+#: part/part.cpp:2638 part/revisionviewer.cpp:44
 #, kde-format
 msgid "Save As"
 msgstr "Vista sem"
 
-#: part/part.cpp:2643
+#: part/part.cpp:2655
 #, kde-format
 msgid ""
 "You have chosen to save an Okular Archive without the file name ending with "
@@ -4821,18 +4917,18 @@ msgstr ""
 "Þú hefur valið að vista Okular-safnskrá án þess að skráarheitið endi á '%1'. "
 "Það er ekki heimilt. Viltu velja nýtt heiti?"
 
-#: part/part.cpp:2644
+#: part/part.cpp:2656
 #, kde-format
 msgid "Unsupported extension"
 msgstr "Óstudd skráarending"
 
-#: part/part.cpp:2645
+#: part/part.cpp:2657
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose New Name"
 msgstr "Velja nýtt heiti"
 
-#: part/part.cpp:2688
+#: part/part.cpp:2700
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4844,17 +4940,17 @@ msgstr ""
 "vistar núna glatast allar breytingar sem voru gerðar í hinu forritinu. Ertu "
 "viss um að þú viljir halda áfram?"
 
-#: part/part.cpp:2691 part/part.cpp:2710 part/part.cpp:2762
+#: part/part.cpp:2703 part/part.cpp:2722 part/part.cpp:2774
 #, kde-format
 msgid "Save - Warning"
 msgstr "Vistun - viðvörun"
 
-#: part/part.cpp:2693
+#: part/part.cpp:2705
 #, kde-format
 msgid "Save a Copy Elsewhere"
 msgstr "Vista afrit annars staðar"
 
-#: part/part.cpp:2709
+#: part/part.cpp:2721
 #, kde-format
 msgid ""
 "The current document is protected with a password.<br />In order to save, "
@@ -4865,12 +4961,12 @@ msgstr ""
 "þarf að endurhlaða skjalinu. Þú þarft að slá lykilorðið aftur inn og "
 "breytingaferill þinn glatast.<br />Viltu halda áfram?"
 
-#: part/part.cpp:2736
+#: part/part.cpp:2748
 #, kde-format
 msgid "Could not open the temporary file for saving."
 msgstr "Get ekki opnað bráðabirgðaskrá fyrir vistun."
 
-#: part/part.cpp:2749
+#: part/part.cpp:2761
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4880,7 +4976,7 @@ msgstr ""
 "Gat ekki skrifað yfir <filename>%1</filename> þar sem skráin er skrifvarin. "
 "Prófaðu að vista á öðrum stað eða breyttu heimildum skrárinnar."
 
-#: part/part.cpp:2761
+#: part/part.cpp:2773
 #, kde-format
 msgid ""
 "After saving, the current document format requires the file to be reloaded. "
@@ -4889,22 +4985,22 @@ msgstr ""
 "Eftir vistun krefst snið núverandi skjals þess að skráin sé endurhlaðin. "
 "Breytingaferill þinn glatast.<br />Viltu halda áfram?"
 
-#: part/part.cpp:2776 part/part.cpp:2845 part/part.cpp:2866 part/part.cpp:3550
+#: part/part.cpp:2788 part/part.cpp:2857 part/part.cpp:2878 part/part.cpp:3633
 #, kde-format
 msgid "File could not be saved in '%1'. Try to save it to another location."
 msgstr "Ekki tókst að vista skrána í '%1'. Reyndu að vista hana á öðrum stað."
 
-#: part/part.cpp:2789
+#: part/part.cpp:2801
 #, kde-format
 msgid "Filled form contents"
 msgstr "Innihald útfyllts forms"
 
-#: part/part.cpp:2792
+#: part/part.cpp:2804
 #, kde-format
 msgid "User annotations"
 msgstr "Glósur notandans"
 
-#: part/part.cpp:2797
+#: part/part.cpp:2809
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4915,17 +5011,17 @@ msgstr ""
 "ekki vistun á eftirfarandi einingum. Notaðu <i>Okular-skjalasafnssniðið</i> "
 "til að varðveita þær."
 
-#: part/part.cpp:2801 part/part.cpp:2823
+#: part/part.cpp:2813 part/part.cpp:2835
 #, kde-format
 msgid "Warning"
 msgstr "Viðvörun"
 
-#: part/part.cpp:2802 part/part.cpp:2824
+#: part/part.cpp:2814 part/part.cpp:2836
 #, kde-format
 msgid "Save as Okular document archive…"
 msgstr "Vista sem Okular-skjalasafn…"
 
-#: part/part.cpp:2814
+#: part/part.cpp:2826
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4938,7 +5034,7 @@ msgstr ""
 "til að varðveita þær. Smelltu á <i>Halda áfram</i> til að vista skjalið og "
 "fleygja þessum einingum."
 
-#: part/part.cpp:2817
+#: part/part.cpp:2829
 #, kde-format
 msgid ""
 "You are about to save changes, but the current file format does not support "
@@ -4951,22 +5047,22 @@ msgstr ""
 "til að varðveita þær. Smelltu á <i>Halda áfram</i> til að vista, en þá "
 "glatarðu þessum einingum og breytingaferlinum að auki."
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue"
 msgstr "Halda áfram"
 
-#: part/part.cpp:2819
+#: part/part.cpp:2831
 #, kde-format
 msgid "Continue losing changes"
 msgstr "Halda áfram og tapa breytingum"
 
-#: part/part.cpp:2847
+#: part/part.cpp:2859
 #, kde-format
 msgid "File could not be saved in '%1'. %2"
 msgstr "Ekki tókst að vista skrána í ''%1'. %2"
 
-#: part/part.cpp:2886
+#: part/part.cpp:2898
 #, kde-format
 msgid ""
 "Okular cannot copy %1 to the specified location.\n"
@@ -4977,7 +5073,7 @@ msgstr ""
 "\n"
 "Skjalið virðist ekki vera til lengur."
 
-#: part/part.cpp:2922
+#: part/part.cpp:2934
 #, kde-format
 msgid ""
 "File could not be saved in '%1'. Error: '%2'. Try to save it to another "
@@ -4986,51 +5082,56 @@ msgstr ""
 "Ekki tókst að vista skrána í '%1'. Villa: '%2'. Reyndu að vista hana á "
 "annarri staðsetningu."
 
-#: part/part.cpp:3193
+#: part/part.cpp:3205
 #, kde-format
 msgid "Expand Whole Section"
 msgstr "Fella út allan hlutann"
 
-#: part/part.cpp:3194
+#: part/part.cpp:3206
 #, kde-format
 msgid "Collapse Whole Section"
 msgstr "Fella saman allan hlutann"
 
-#: part/part.cpp:3210
+#: part/part.cpp:3222
 #, kde-format
 msgid "Sync Thumbnail with Page"
 msgstr "Samstilla smámynd við síðu"
 
-#: part/part.cpp:3242
+#: part/part.cpp:3254
 #, kde-format
 msgid "Tools"
 msgstr "Verkfæri"
 
-#: part/part.cpp:3430
+#: part/part.cpp:3442
 #, kde-format
 msgctxt "@action:inmenu menu that contains actions to control text to speach"
 msgid "Speak"
 msgstr "Upplestur"
 
-#: part/part.cpp:3588
+#: part/part.cpp:3597
+#, kde-format
+msgid "Invalid options have been received."
+msgstr ""
+
+#: part/part.cpp:3671
 #, kde-format
 msgctxt "@title:window"
 msgid "Print"
 msgstr "Prenta"
 
-#: part/part.cpp:3651
+#: part/part.cpp:3728
 #, kde-format
 msgid "Printing this document is not allowed."
 msgstr "Prentun á skjalinu er ekki leyfð."
 
-#: part/part.cpp:3664
+#: part/part.cpp:3741
 #, kde-format
 msgid ""
 "Could not print the document. Unknown error. Please report to bugs.kde.org"
 msgstr ""
 "Gat ekki prentað skjalið. Óþekkt villa. Sendu villuskýrslu til bugs.kde.org"
 
-#: part/part.cpp:3666
+#: part/part.cpp:3743
 #, kde-format
 msgid ""
 "Could not print the document. Detailed error is \"%1\". Please report to "
@@ -5039,17 +5140,17 @@ msgstr ""
 "Gat ekki prentað skjalið. Útlistuð villa er \"%1\". Sendu villuskýrslu til "
 "bugs.kde.org"
 
-#: part/part.cpp:3758
+#: part/part.cpp:3833
 #, kde-format
 msgid "Go to the place you were before"
 msgstr "Fara þangað sem þú varst síðast"
 
-#: part/part.cpp:3762
+#: part/part.cpp:3837
 #, kde-format
 msgid "Go to the place you were after"
 msgstr "Fara þangað sem þú varst eftir"
 
-#: part/part.cpp:3787
+#: part/part.cpp:3862
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not create temporary file "
@@ -5058,7 +5159,7 @@ msgstr ""
 "<qt><strong>Skráarvilla!</strong> Gat ekki búið til bráðabirgðaskrá "
 "<nobr><strong>%1</strong></nobr>.</qt>"
 
-#: part/part.cpp:3799
+#: part/part.cpp:3874
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not open the file <nobr><strong>%1</"
@@ -5067,7 +5168,7 @@ msgstr ""
 "<qt><strong>Skráarvilla!</strong> Gat ekki opnað skrána <nobr><strong>%1</"
 "strong></nobr> til að afþjappa hana. Skránni verður ekki hlaðið inn.</qt>"
 
-#: part/part.cpp:3803
+#: part/part.cpp:3878
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if you do not have enough permissions to "
@@ -5079,7 +5180,7 @@ msgstr ""
 "að lesa skrána. Þú getur athugað eiganda og heimildir með því að hægrismella "
 "á skrána í Dolphin-skráastjóranum og velja síðan flipann 'Heimildir'.</qt>"
 
-#: part/part.cpp:3825
+#: part/part.cpp:3900
 #, kde-format
 msgid ""
 "<qt><strong>File Error!</strong> Could not uncompress the file <nobr><strong>"
@@ -5088,7 +5189,7 @@ msgstr ""
 "<qt><strong>Skráarvilla!</strong> Gat ekki afþjappað skrána <nobr><strong>"
 "%1</strong></nobr>. Skránni verður ekki hlaðið inn.</qt>"
 
-#: part/part.cpp:3829
+#: part/part.cpp:3904
 #, kde-format
 msgid ""
 "<qt>This error typically occurs if the file is corrupt. If you want to be "
@@ -5098,27 +5199,27 @@ msgstr ""
 "fullvissa þig um það skaltu reyna að afþjappa hana handvirkt með því að nota "
 "skipanalínuforrit.</qt>"
 
-#: part/part.cpp:3855
+#: part/part.cpp:3930
 #, kde-format
 msgid "No Bookmarks"
 msgstr "Engin bókamerki"
 
-#: part/part.cpp:3926
+#: part/part.cpp:4001
 #, kde-format
 msgid "There was a problem sharing the document: %1"
 msgstr "Vandamál kom upp við að deila skjalinu: %1"
 
-#: part/part.cpp:3926 part/part.cpp:3932
+#: part/part.cpp:4001 part/part.cpp:4007
 #, kde-format
 msgid "Share"
 msgstr "Deila"
 
-#: part/part.cpp:3930
+#: part/part.cpp:4005
 #, kde-format
 msgid "Document shared successfully"
 msgstr "Tókst að deila skjali"
 
-#: part/part.cpp:3932
+#: part/part.cpp:4007
 #, kde-format
 msgid "You can find the shared document at: <a href=\"%1\">%1</a>"
 msgstr "Þú getur fundið skjalið sem var deilt á: <a href=\"%1\">%1</a>"
@@ -5261,34 +5362,34 @@ msgstr "Skjár %1"
 msgid "Exit Presentation Mode"
 msgstr "Hætta í kynningarsniði"
 
-#: part/presentationwidget.cpp:373
+#: part/presentationwidget.cpp:407
 #, kde-format
 msgid "Title: %1"
 msgstr "Titill: %1"
 
-#: part/presentationwidget.cpp:378
+#: part/presentationwidget.cpp:412
 #, kde-format
 msgid "Pages: %1"
 msgstr "Síður: %1"
 
-#: part/presentationwidget.cpp:379
+#: part/presentationwidget.cpp:413
 #, kde-format
 msgid "Click to begin"
 msgstr "Smelltu til að byrja"
 
-#: part/presentationwidget.cpp:521
+#: part/presentationwidget.cpp:555
 #, kde-format
 msgctxt "For Presentation"
 msgid "Pause"
 msgstr "Gera hlé"
 
-#: part/presentationwidget.cpp:524
+#: part/presentationwidget.cpp:558
 #, kde-format
 msgctxt "For Presentation"
 msgid "Play"
 msgstr "Spila"
 
-#: part/presentationwidget.cpp:1622
+#: part/presentationwidget.cpp:1675
 #, kde-format
 msgid ""
 "There are two ways of exiting presentation mode, you can press either ESC "
@@ -5300,7 +5401,7 @@ msgstr ""
 "efstí hægra hornið. Þú getur auðvitað líka flett á milli glugga (Alt+TAB er "
 "sjálfgefin skipun)"
 
-#: part/presentationwidget.cpp:1718
+#: part/presentationwidget.cpp:1771
 #, kde-format
 msgctxt ""
 "Reason for inhibiting the screensaver activation, when the presentation mode "
@@ -5617,10 +5718,17 @@ msgid "Choose..."
 msgstr "Velja..."
 
 #. i18n: ectx: property (text), widget (QLabel, recentLabel)
-#: part/selectcertificatedialog.ui:135
+#: part/selectcertificatedialog.ui:136
 #, kde-format
 msgid "Recent backgrounds:"
 msgstr "Nýlegir bakgrunnar:"
+
+#. i18n: ectx: property (text), widget (QLabel, signatureTypeLabel)
+#: part/selectcertificatedialog.ui:152
+#, fuzzy, kde-format
+#| msgid "Signature Type: %1"
+msgid "Signature Type"
+msgstr "Gerð undirskriftar: %1"
 
 #: part/side_reviews.cpp:64
 #, kde-format
@@ -5661,51 +5769,95 @@ msgstr "Fella saman allar einingar"
 msgid "Properties"
 msgstr "Eiginleikar"
 
-#: part/signaturepartutils.cpp:181
+#: part/signaturepartutils.cpp:57
+#, kde-format
+msgctxt ""
+"This string is describing a default entry that generally shouldn't be shown "
+"to the user. To a point where it would be a coding bug somewhere to have it"
+msgid "NONE"
+msgstr ""
+
+#: part/signaturepartutils.cpp:59
+#, fuzzy, kde-format
+#| msgctxt "Digital signature type"
+#| msgid "Adobe PKCS7 Sha1"
+msgctxt "Signature type"
+msgid "Adobe PKCS7 signature"
+msgstr "Adobe PKCS7 Sha1"
+
+#: part/signaturepartutils.cpp:61
+#, fuzzy, kde-format
+#| msgctxt "Signature type"
+#| msgid "Unsigned signature"
+msgctxt "Signature type"
+msgid "Basic eIDAS signature"
+msgstr "Óútfyllt undirskrift"
+
+#: part/signaturepartutils.cpp:63
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp"
+msgstr ""
+
+#: part/signaturepartutils.cpp:65
+#, kde-format
+msgctxt "Signature type"
+msgid "eIDAS signature with timestamp for long term validation"
+msgstr ""
+
+#: part/signaturepartutils.cpp:67
+#, kde-format
+msgctxt "Signature type"
+msgid ""
+"eIDAS signature with timestamp for long term validation and support for re-"
+"validation"
+msgstr ""
+
+#: part/signaturepartutils.cpp:222
 #, kde-format
 msgctxt "file types in a file open dialog"
 msgid "Images (%1)"
 msgstr "Myndir (%1)"
 
-#: part/signaturepartutils.cpp:182
+#: part/signaturepartutils.cpp:223
 #, kde-format
 msgid "Select background image"
 msgstr "Velja bakgrunnsmynd"
 
-#: part/signaturepartutils.cpp:187
+#: part/signaturepartutils.cpp:228
 #, kde-format
 msgid "Forget image"
 msgstr "Gleyma mynd"
 
-#: part/signaturepartutils.cpp:188
+#: part/signaturepartutils.cpp:229
 #, kde-format
 msgid "Forget all images"
 msgstr "Gleyma öllum myndum"
 
-#: part/signaturepartutils.cpp:231
+#: part/signaturepartutils.cpp:272
 #, fuzzy, kde-format
 #| msgid "Enter password (if any) to unlock certificate: %1"
 msgid "Enter password/pin (if any) to unlock certificate: %1"
 msgstr "Settu inn lykilorð (ef eitthvað er) til að aflæsa skilríki: %1"
 
-#: part/signaturepartutils.cpp:256
+#: part/signaturepartutils.cpp:297
 #, kde-format
 msgid "Enter document password"
 msgstr "Sláðu inn lykilorð skjals"
 
-#: part/signaturepartutils.cpp:283
+#: part/signaturepartutils.cpp:331
 #, kde-format
 msgid "Save Signed File As"
 msgstr "Vista undirritaða skrá sem"
 
-#: part/signaturepartutils.cpp:285
+#: part/signaturepartutils.cpp:333
 #, kde-format
 msgctxt "Error message"
 msgid ""
 "The original file cannot be overwritten. Please choose a different filename."
 msgstr ""
 
-#: part/signaturepartutils.h:62
+#: part/signaturepartutils.h:63
 #, kde-format
 msgctxt ""
 "Used when suggesting a new name for a digitally signed file. %1 is the old "
@@ -5790,30 +5942,30 @@ msgstr "PGP"
 msgid "Show bookmarked pages only"
 msgstr "Aðeins sýna bókamerktar síður"
 
-#: part/videowidget.cpp:143
+#: part/videowidget.cpp:187
 #, kde-format
 msgctxt "start the movie playback"
 msgid "Play"
 msgstr "Spila"
 
-#: part/videowidget.cpp:146
+#: part/videowidget.cpp:190
 #, kde-format
 msgctxt "pause the movie playback"
 msgid "Pause"
 msgstr "Gera hlé"
 
-#: part/videowidget.cpp:252
+#: part/videowidget.cpp:324
 #, kde-format
 msgctxt "stop the movie playback"
 msgid "Stop"
 msgstr "Stöðva"
 
-#: part/videowidget.cpp:501
+#: part/videowidget.cpp:587
 #, kde-format
 msgid "Videos not supported in this okular"
 msgstr "Myndskeið eru ekki studd í þessari útgáfu af okular"
 
-#: part/videowidget.cpp:505
+#: part/videowidget.cpp:591
 #, kde-format
 msgid "Videos not supported in this Okular"
 msgstr "Myndskeið eru ekki studd í þessari útgáfu af okular"
@@ -5964,7 +6116,7 @@ msgstr ""
 msgid "Unable to find the Okular component."
 msgstr "Get ekki fundið Okular-einingu."
 
-#: shell/shell.cpp:567
+#: shell/shell.cpp:569
 #, kde-format
 msgid ""
 "Click to open a file\n"
@@ -5973,7 +6125,7 @@ msgstr ""
 "Smelltu til að opna skrá\n"
 "Smelltu og haltu niðri til að opna nýlega skrá"
 
-#: shell/shell.cpp:568
+#: shell/shell.cpp:570
 #, kde-format
 msgid ""
 "<b>Click</b> to open a file or <b>Click and hold</b> to select a recent file"
@@ -5981,63 +6133,63 @@ msgstr ""
 "<b>Smelltu</b> til að opna skrá eða <b>smelltu og haltu niðri</b> til að "
 "velja nýlega skrá"
 
-#: shell/shell.cpp:583
+#: shell/shell.cpp:585
 #, kde-format
 msgid "Next Tab"
 msgstr "Næsti flipi"
 
-#: shell/shell.cpp:589
+#: shell/shell.cpp:591
 #, kde-format
 msgid "Previous Tab"
 msgstr "Fyrri flipi"
 
-#: shell/shell.cpp:597
+#: shell/shell.cpp:599
 #, kde-format
 msgid "Switch to Tab %1"
 msgstr "Skipta yfir á flipa %1"
 
-#: shell/shell.cpp:613
+#: shell/shell.cpp:615
 #, kde-format
 msgid "Undo close tab"
 msgstr "Afturkalla lokun á flipa"
 
-#: shell/shell.cpp:622
+#: shell/shell.cpp:624
 #, kde-format
 msgid "Lock Sidebar"
 msgstr "Læsa hliðarstiku"
 
-#: shell/shell.cpp:722
+#: shell/shell.cpp:724
 #, kde-format
 msgid "All files (*)"
 msgstr "Allar skrár (*)"
 
-#: shell/shell.cpp:723
+#: shell/shell.cpp:725
 #, kde-format
 msgid "All supported files (%1)"
 msgstr "Allar studdar skrár (%1)"
 
-#: shell/shell.cpp:727
+#: shell/shell.cpp:729
 #, kde-format
 msgid "Open Document"
 msgstr "Opna skjal"
 
-#: shell/shell.cpp:841
+#: shell/shell.cpp:843
 #, kde-format
 msgid "Confirm Close"
 msgstr "Staðfesta lokun"
 
-#: shell/shell.cpp:845
+#: shell/shell.cpp:847
 #, kde-format
 msgid "Close Tabs"
 msgstr "Loka flipum"
 
-#: shell/shell.cpp:852
+#: shell/shell.cpp:854
 #, kde-format
 msgid "You are about to close %1 tabs. Are you sure you want to continue?"
 msgstr ""
 "Þú ert að fara að loka %1 flipum. Ertu viss um að þú viljir halda áfram?"
 
-#: shell/shell.cpp:854
+#: shell/shell.cpp:856
 #, kde-format
 msgid "Warn me when I attempt to close multiple tabs"
 msgstr "Vara við þegar ég reyni að loka mörgum flipum"
@@ -6097,6 +6249,24 @@ msgstr "Gleyma öllu"
 msgid "Hide welcome screen"
 msgstr "Fela upphafsskjá"
 
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "A signature of this size may be too small to read. If you would like to "
+#~ "create a potentially more readable signature, press <interface>Start "
+#~ "over</interface> and draw a bigger rectangle."
+#~ msgstr ""
+#~ "Undirskrift af þessari stærð er e.t.v. of lítil til að vera læsileg. Ef "
+#~ "þú vilt útbúa læsilegri undirskrift skaltu ýta á <interface>Byrja aftur</"
+#~ "interface> og draga stærri ferhyrning."
+
+#~ msgctxt "@action:button"
+#~ msgid "Start Over"
+#~ msgstr "Byrja aftur"
+
+#~ msgctxt "@action:button"
+#~ msgid "Sign"
+#~ msgstr "Undirrita"
+
 #~ msgid "Enter certificate password"
 #~ msgstr "Settu inn lykilorðið að skilríkinu"
 
@@ -6124,9 +6294,6 @@ msgstr "Fela upphafsskjá"
 
 #~ msgid "Modified: %1"
 #~ msgstr "Breytt: %1"
-
-#~ msgid "Find..."
-#~ msgstr "Finna..."
 
 #~ msgid "Go To Page..."
 #~ msgstr "Fara á síðu..."
@@ -6185,10 +6352,6 @@ msgstr "Fela upphafsskjá"
 #~ msgctxt "Signature type"
 #~ msgid "Unknown"
 #~ msgstr "Óþekkt"
-
-#~ msgctxt "Signature type"
-#~ msgid "Unsigned signature"
-#~ msgstr "Óútfyllt undirskrift"
 
 #~ msgctxt "Suffix for the opacity level, eg '80%'"
 #~ msgid "%"

@@ -61,10 +61,6 @@ PDFSettingsWidget::PDFSettingsWidget(QWidget *parent)
 {
     m_pdfsw.setupUi(this);
 
-#if POPPLER_VERSION_MACRO < QT_VERSION_CHECK(25, 02, 90)
-    m_pdfsw.kcfg_EnablePgp->hide();
-#endif
-
     auto backends = Poppler::availableCryptoSignBackends();
     auto currentBackend = settingStringToPopplerEnum(PDFSettings::self()->signatureBackend());
     if (!backends.empty()) {
@@ -100,15 +96,12 @@ PDFSettingsWidget::PDFSettingsWidget(QWidget *parent)
             }
             Poppler::setActiveCryptoSignBackend(backendEnum.value());
             m_pdfsw.certDBGroupBox->setVisible(backendEnum == Poppler::CryptoSignBackend::NSS);
-#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(25, 02, 90)
             m_pdfsw.kcfg_EnablePgp->setVisible(backendEnum == Poppler::CryptoSignBackend::GPG);
-#endif
             m_certificatesAsked = false;
             m_listCertsButton->setVisible(backendEnum == Poppler::CryptoSignBackend::NSS);
             m_tree->setVisible(backendEnum != Poppler::CryptoSignBackend::NSS);
             update();
         });
-#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(25, 02, 90)
         connect(m_pdfsw.kcfg_EnablePgp, &QAbstractButton::toggled, this, [this](bool checked) {
             bool wasAllowed = Poppler::arePgpSignaturesAllowed();
             if (!wasAllowed && checked) {
@@ -121,11 +114,8 @@ PDFSettingsWidget::PDFSettingsWidget(QWidget *parent)
             m_certificatesAsked = false;
             update();
         });
-#endif
 
-#if POPPLER_VERSION_MACRO >= QT_VERSION_CHECK(25, 02, 90)
         m_pdfsw.kcfg_EnablePgp->setVisible(currentBackend == Poppler::CryptoSignBackend::GPG);
-#endif
         m_pdfsw.certDBGroupBox->setVisible(currentBackend == Poppler::CryptoSignBackend::NSS);
 
         m_pdfsw.loadSignaturesButton->hide();
@@ -183,13 +173,13 @@ bool PDFSettingsWidget::event(QEvent *e)
         m_certificatesAsked = true;
         m_tree->clear();
 
-        // Calling st.signingCertificates(&userCancelled) from the paint event handler results
+        // Calling st.signingCertificates(this, &userCancelled) from the paint event handler results
         // in "QWidget::repaint: Recursive repaint detected" warning and a crash when the
         // certificate password dialog is closed. Delay the calling to avoid it.
         auto loadCertificatesDelayed = [this]() {
             PopplerCertificateStore st;
             bool userCancelled;
-            const QList<Okular::CertificateInfo> certs = st.signingCertificates(&userCancelled);
+            const QList<Okular::CertificateInfo> certs = st.signingCertificates(this, &userCancelled);
 
             m_pdfsw.loadSignaturesButton->setVisible(userCancelled);
 
@@ -222,3 +212,5 @@ void PDFSettingsWidget::warnRestartNeeded()
         QMessageBox::information(this, i18n("Restart needed"), i18n("You need to restart Okular after changing the NSS directory settings"));
     }
 }
+
+#include "moc_pdfsettingswidget.cpp"

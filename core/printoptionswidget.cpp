@@ -14,7 +14,7 @@
 namespace Okular
 {
 DefaultPrintOptionsWidget::DefaultPrintOptionsWidget(QWidget *parent)
-    : PrintOptionsWidget(parent)
+    : QWidget(parent)
 {
     setWindowTitle(i18n("Print Options"));
     QFormLayout *layout = new QFormLayout(this);
@@ -25,9 +25,16 @@ DefaultPrintOptionsWidget::DefaultPrintOptionsWidget(QWidget *parent)
     layout->addRow(i18n("Scale mode:"), m_ignorePrintMargins);
 }
 
+QWidget *DefaultPrintOptionsWidget::widget()
+{
+    return this;
+}
+
 bool DefaultPrintOptionsWidget::ignorePrintMargins() const
 {
     return m_ignorePrintMargins->currentData().value<bool>();
 }
 
 }
+
+#include "moc_printoptionswidget.cpp"

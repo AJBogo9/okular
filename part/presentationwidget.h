@@ -10,6 +10,7 @@
 #include "core/area.h"
 #include "core/observer.h"
 #include "core/pagetransition.h"
+#include "okularpart_export.h"
 #include <QDomElement>
 #include <QList>
 #include <QPixmap>
@@ -42,7 +43,7 @@ class RenditionAction;
  *
  * This is a fullscreen widget that displays
  */
-class PresentationWidget : public QWidget, public Okular::DocumentObserver
+class OKULARPART_EXPORT PresentationWidget : public QWidget, public Okular::DocumentObserver
 {
     Q_OBJECT
 public:
@@ -63,6 +64,7 @@ protected:
     // widget events
     bool event(QEvent *e) override;
     void keyPressEvent(QKeyEvent *e) override;
+    void keyReleaseEvent(QKeyEvent *e) override;
     void wheelEvent(QWheelEvent *e) override;
     void mousePressEvent(QMouseEvent *e) override;
     void mouseReleaseEvent(QMouseEvent *e) override;
@@ -92,6 +94,7 @@ private:
     const Okular::PageTransition defaultTransition() const;
     const Okular::PageTransition defaultTransition(int) const;
     QRect routeMouseDrawingEvent(QMouseEvent *);
+    void setStandardCursor();
     void startAutoChangeTimer();
     /** @returns Configure -> Presentation -> Preferred screen */
     QScreen *defaultScreen() const;
@@ -150,6 +153,8 @@ private:
     bool m_advanceSlides;
     bool m_goToPreviousPageOnRelease;
     bool m_goToNextPageOnRelease;
+
+    QCursor m_laserCursor;
 
     /** TODO Qt6: Just use QWidget::screen() instead of this. */
     static inline QScreen *oldQt_screenOf(const QWidget *widget)

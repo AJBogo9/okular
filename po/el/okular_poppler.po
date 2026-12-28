@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okular_poppler\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
 "PO-Revision-Date: 2021-10-04 10:59+0300\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -21,55 +21,55 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 20.04.2\n"
 
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Σπύρος Γεωργαράς, Stelios"
+msgstr "Σπύρος Γεωργαράς, Stelios, Λευτέρης Τ."
 
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "sng@hellug.gr, sstavra@gmail.com"
+msgstr "sng@hellug.gr, sstavra@gmail.com, tripoleft@protonmail.com"
 
-#: annots.cpp:587 formfields.cpp:535 generator_pdf.cpp:2183
-#: generator_pdf.cpp:2211
-#, kde-format
+#: annots.cpp:588 formfields.cpp:533 generator_pdf.cpp:2256
+#: generator_pdf.cpp:2284
+#, fuzzy, kde-format
 msgid "Failed writing temporary file"
-msgstr ""
+msgstr "Αποτυχία εγγραφής προσωρινού αρχείου"
 
-#: annots.cpp:603 formfields.cpp:557 generator_pdf.cpp:2234
-#, kde-format
+#: annots.cpp:604 formfields.cpp:555 generator_pdf.cpp:2307
+#, fuzzy, kde-format
 msgid "Failed removing file"
-msgstr ""
+msgstr "Αποτυχία αφαίρεσης αρχείου"
 
-#: annots.cpp:607
-#, kde-format
+#: annots.cpp:608
+#, fuzzy, kde-format
 msgid "Failed renaming temporary file"
-msgstr ""
+msgstr "Αποτυχία μετονομασίας προσωρινού αρχείου"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: conf/pdfsettingswidget.ui:19
-#, kde-format
+#, fuzzy, kde-format
 msgid "Enable overprint preview:"
-msgstr ""
+msgstr "Ενεργοποίηση προεπισκόπησης overprint:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OverprintPreviewEnabled)
 #: conf/pdfsettingswidget.ui:27
-#, kde-format
+#, fuzzy, kde-format
 msgid "Never"
-msgstr ""
+msgstr "Ποτέ"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OverprintPreviewEnabled)
 #: conf/pdfsettingswidget.ui:32
-#, kde-format
+#, fuzzy, kde-format
 msgid "Always"
-msgstr ""
+msgstr "Πάντα"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OverprintPreviewEnabled)
 #: conf/pdfsettingswidget.ui:37
-#, kde-format
+#, fuzzy, kde-format
 msgid "Automatic"
-msgstr ""
+msgstr "Αυτόματα"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: conf/pdfsettingswidget.ui:62
@@ -78,7 +78,7 @@ msgid "Enhance thin lines:"
 msgstr "Εμπλουτισμός λεπτών γραμμών:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EnhanceThinLines)
-#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1024
+#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1063
 #, kde-format
 msgid "No"
 msgstr "Όχι"
@@ -100,22 +100,22 @@ msgstr "Σχήμα"
 #, fuzzy, kde-format
 #| msgid "Scaling mode for the printed pages"
 msgid "Default scaling mode when printing:"
-msgstr "Λειτουργία κλιμάκωσης για τις εκτυπωμένες σελίδες"
+msgstr "Προεπιλεγμένη λειτουργία κλιμάκωσης κατά την εκτύπωση"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:100
+#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:129
 #, kde-format
 msgid "Fit to printable area"
 msgstr "Εφαρμογή σε εκτυπώσιμη περιοχή"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:101
+#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:130
 #, kde-format
 msgid "Fit to full page"
 msgstr "Εφαρμογή σε πλήρη σελίδα"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:102
+#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:131
 #, kde-format
 msgid "None; print original size"
 msgstr "Καμία: εκτύπωση αρχικού μεγέθους"
@@ -143,25 +143,27 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_signature_backend)
 #: conf/pdfsettingswidget.ui:174
-#, kde-format
+#, fuzzy, kde-format
 msgid "Signature backend:"
-msgstr ""
+msgstr "Σύστημα υποστήριξης υπογραφής:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_EnablePgp)
 #: conf/pdfsettingswidget.ui:200
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "These signatures can only be validated by modern Okular users with GnuPG "
 "backend activated"
 msgstr ""
+"Αυτές οι υπογραφές μπορούν να επαληθευτούν μόνο από χρήστες του σύγχρονου "
+"Okular με το σύστημα υποστήριξης GnuPG ενεργό"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnablePgp)
 #: conf/pdfsettingswidget.ui:203
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Allow PGP keys for signatures (Okular extension)"
-msgstr ""
+msgstr "Να επιτρέπονται τα κλειδιά PGP για υπογραφές (επέκταση Okular)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, certDBGroupBox)
 #: conf/pdfsettingswidget.ui:210
@@ -193,28 +195,28 @@ msgstr "Διαθέσιμες πιστοποιήσεις"
 msgid "&Load Signatures"
 msgstr "&Φόρτωση υπογραφών"
 
-#: formfields.cpp:561 generator_pdf.cpp:2238
-#, kde-format
+#: formfields.cpp:559 generator_pdf.cpp:2311
+#, fuzzy, kde-format
 msgctxt "%1 is an error message"
 msgid "Failed renaming temporary file: %1"
-msgstr ""
+msgstr "Αποτυχία μετονομασίας προσωρινού αρχείου: %1"
 
-#: generator_pdf.cpp:85
+#: generator_pdf.cpp:114
 #, kde-format
 msgid "PDF Options"
 msgstr "Επιλογές PDF"
 
-#: generator_pdf.cpp:87
+#: generator_pdf.cpp:116
 #, kde-format
 msgid "Print annotations"
 msgstr "Εκτύπωση σημειώσεων"
 
-#: generator_pdf.cpp:88
+#: generator_pdf.cpp:117
 #, kde-format
 msgid "Include annotations in the printed document"
 msgstr "Να περιλαμβάνονται οι σημειώσεις στο εκτυπωμένο έγγραφο"
 
-#: generator_pdf.cpp:89
+#: generator_pdf.cpp:118
 #, kde-format
 msgid ""
 "Includes annotations in the printed document. You can disable this if you "
@@ -224,17 +226,17 @@ msgstr ""
 "απενεργοποιήσετε αυτό αν θέλετε να εκτυπώσετε το αρχικό χωρίς σχολιασμό "
 "έγγραφο."
 
-#: generator_pdf.cpp:91
+#: generator_pdf.cpp:120
 #, kde-format
 msgid "Force rasterization"
 msgstr "Εξαναγκασμός χρωματικής περίπλεξης"
 
-#: generator_pdf.cpp:92
+#: generator_pdf.cpp:121
 #, kde-format
 msgid "Rasterize into an image before printing"
 msgstr "Χρωματική περίπλεξη εικόνας πριν την εκτύπωση"
 
-#: generator_pdf.cpp:93
+#: generator_pdf.cpp:122
 #, kde-format
 msgid ""
 "Forces the rasterization of each page into an image before printing it. This "
@@ -245,53 +247,53 @@ msgstr ""
 "εκτύπωσή της. Αυτό συνήθως αποδίδει χειρότερο αποτέλεσμα, αλλά είναι χρήσιμο "
 "όταν κατά την εκτύπωση τα έγγραφα εμφανίζονται εσφαλμένα."
 
-#: generator_pdf.cpp:103
+#: generator_pdf.cpp:132
 #, kde-format
 msgid "Scaling mode for the printed pages"
 msgstr "Λειτουργία κλιμάκωσης για τις εκτυπωμένες σελίδες"
 
-#: generator_pdf.cpp:104
+#: generator_pdf.cpp:133
 #, kde-format
 msgid "Scale mode:"
 msgstr "Λειτουργία κλιμάκωσης:"
 
-#: generator_pdf.cpp:1022
+#: generator_pdf.cpp:1061
 #, kde-format
 msgctxt "PDF v. <version>"
 msgid "PDF v. %1.%2"
 msgstr "PDF εκδ. %1.%2"
 
-#: generator_pdf.cpp:1022
+#: generator_pdf.cpp:1061
 #, kde-format
 msgid "Format"
 msgstr "Τύπος αρχειοθέτησης"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Encrypted"
 msgstr "Κρυπτογραφημένο"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Unencrypted"
 msgstr "Μη κρυπτογραφημένο"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Security"
 msgstr "Ασφάλεια"
 
-#: generator_pdf.cpp:1024
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Yes"
 msgstr "Ναι"
 
-#: generator_pdf.cpp:1024
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Optimized"
 msgstr "Βελτιστοποιημένο"
 
-#: generator_pdf.cpp:1488
+#: generator_pdf.cpp:1552
 #, kde-format
 msgid ""
 "Signed by: %1\n"
@@ -302,12 +304,12 @@ msgstr ""
 "\n"
 "Ημερομηνία: %2"
 
-#: generator_pdf.cpp:1707
+#: generator_pdf.cpp:1775
 #, kde-format
 msgid "Using Poppler %1"
 msgstr "Χρήση Poppler %1"
 
-#: generator_pdf.cpp:1709
+#: generator_pdf.cpp:1777
 #, kde-format
 msgid ""
 "Using Poppler %1\n"
@@ -318,17 +320,17 @@ msgstr ""
 "\n"
 "Κατασκευή κατά Poppler %2"
 
-#: generator_pdf.cpp:1744
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: generator_pdf.cpp:1744
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF Backend Configuration"
 msgstr "Διαμόρφωση συστήματος υποστήριξης PDF"
 
-#: generator_pdf.cpp:2258
+#: generator_pdf.cpp:2331
 #, kde-format
 msgid ""
 "Some errors were found in the document, Okular might not be able to show the "
@@ -337,46 +339,48 @@ msgstr ""
 "Κάποια σφάλματα βρέθηκαν στο έγγραφο. Το Okular ίσως να μην εμφανίζει το "
 "περιεχόμενο σωστά"
 
-#: pdfsettingswidget.cpp:116
-#, kde-format
+#: pdfsettingswidget.cpp:109
+#, fuzzy, kde-format
 msgctxt "@info Kind of a notice/warning"
 msgid ""
 "These signatures only work between modern versions of Okular with the GnuPG "
 "based backend activated"
 msgstr ""
+"Αυτές οι υπογραφές δουλεύουν μόνο μεταξύ εκδόσεων του σύγχρονου Okular με το "
+"σύστημα υποστήριξης GnuPG ενεργό"
 
-#: pdfsettingswidget.cpp:117
+#: pdfsettingswidget.cpp:110
 #, fuzzy, kde-format
 #| msgid "&Load Signatures"
 msgctxt "@title:dialog"
 msgid "Enable PGP Signatures"
-msgstr "&Φόρτωση υπογραφών"
+msgstr "Ενεργοποίηση υπογραφών PGP"
 
-#: pdfsettingswidget.cpp:147
-#, kde-format
+#: pdfsettingswidget.cpp:137
+#, fuzzy, kde-format
 msgctxt "Name of the person to whom the cerficate was issued"
 msgid "Issued to"
-msgstr "Εκδόθηκε στο όνομα"
+msgstr "Εκδόθηκε σε"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgid "E-mail"
 msgstr "E-mail"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgctxt "Certificate expiration date"
 msgid "Expiration date"
 msgstr "Ημερομηνία λήξης"
 
-#: pdfsettingswidget.cpp:152
+#: pdfsettingswidget.cpp:142
 #, fuzzy, kde-format
 #| msgid "Available Certificates"
 msgctxt "@button"
 msgid "List certificates"
-msgstr "Διαθέσιμες πιστοποιήσεις"
+msgstr "Διαθέσιμα πιστοποιητικά"
 
-#: pdfsettingswidget.cpp:174
+#: pdfsettingswidget.cpp:164
 #, kde-format
 msgid ""
 "You are using a Poppler library built without NSS support.\n"
@@ -386,31 +390,31 @@ msgstr ""
 "υποστήριξη NSS.\n"
 "Γι' αυτόν το λόγο η προσθήκη ψηφιακών υπογραφών δεν είναι διαθέσιμη"
 
-#: pdfsettingswidget.cpp:198
-#, kde-format
+#: pdfsettingswidget.cpp:188
+#, fuzzy, kde-format
 msgctxt "certificate end validity"
 msgid "forever"
-msgstr ""
+msgstr "για πάντα"
 
-#: pdfsettingswidget.cpp:222
+#: pdfsettingswidget.cpp:212
 #, kde-format
 msgid "Restart needed"
 msgstr "Απαιτείται επανεκκίνηση"
 
-#: pdfsettingswidget.cpp:222
+#: pdfsettingswidget.cpp:212
 #, kde-format
 msgid "You need to restart Okular after changing the NSS directory settings"
 msgstr ""
 "Χρειάζεται να επανεκκινήσετε το Okular μετά τη μεταβολή των ρυθμίσεων του "
 "NSS καταλόγου"
 
-#: pdfsignatureutils.cpp:236
+#: pdfsignatureutils.cpp:268 pdfsignatureutils.cpp:308
 #, fuzzy, kde-format
 #| msgid "Enter password to open %1:"
 msgctxt ""
 "%1 is the thing to open (hardware or software token, certificate DB,...)"
 msgid "Enter password to open: %1"
-msgstr "Εισαγωγή κωδικού για άνοιγμα του %1:"
+msgstr "Εισαγωγή κωδικού για άνοιγμα: %1"
 
 #~ msgid "Enter Password"
 #~ msgstr "Εισαγωγή κωδικού πρόσβασης"

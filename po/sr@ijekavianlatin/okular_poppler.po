@@ -3,13 +3,14 @@
 # Zoran Olujic <olujicz@ns-linux.org>, 2010.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2010, 2012, 2013.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2010.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: okular_poppler\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 12:51+0000\n"
-"PO-Revision-Date: 2013-03-03 22:14+0100\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"PO-Revision-Date: 2026-11-15 17:30+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
 "MIME-Version: 1.0\n"
@@ -25,52 +26,52 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Zoran Olujić"
+msgstr "Zoran Olujić,Nemanja Hiršl"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "olujicz@gmail.com"
+msgstr "olujicz@gmail.com,nemhirsl@gmail.com"
 
-#: annots.cpp:587 formfields.cpp:535 generator_pdf.cpp:2183
-#: generator_pdf.cpp:2211
+#: annots.cpp:588 formfields.cpp:533 generator_pdf.cpp:2256
+#: generator_pdf.cpp:2284
 #, kde-format
 msgid "Failed writing temporary file"
-msgstr ""
+msgstr "Ne mogu da upišem privremeni fajl"
 
-#: annots.cpp:603 formfields.cpp:557 generator_pdf.cpp:2234
+#: annots.cpp:604 formfields.cpp:555 generator_pdf.cpp:2307
 #, kde-format
 msgid "Failed removing file"
-msgstr ""
+msgstr "Ne mogu da uklonim fajl"
 
-#: annots.cpp:607
+#: annots.cpp:608
 #, kde-format
 msgid "Failed renaming temporary file"
-msgstr ""
+msgstr "Ne mogu da preimenujem privremeni fajl"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: conf/pdfsettingswidget.ui:19
 #, kde-format
 msgid "Enable overprint preview:"
-msgstr ""
+msgstr "Uključi pregled pretiska:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OverprintPreviewEnabled)
 #: conf/pdfsettingswidget.ui:27
 #, kde-format
 msgid "Never"
-msgstr ""
+msgstr "nikad"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OverprintPreviewEnabled)
 #: conf/pdfsettingswidget.ui:32
 #, kde-format
 msgid "Always"
-msgstr ""
+msgstr "uvijek"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OverprintPreviewEnabled)
 #: conf/pdfsettingswidget.ui:37
 #, kde-format
 msgid "Automatic"
-msgstr ""
+msgstr "automatski"
 
 # skip-rule: t-line
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -80,7 +81,7 @@ msgid "Enhance thin lines:"
 msgstr "Pojačaj tanke linije:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EnhanceThinLines)
-#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1024
+#: conf/pdfsettingswidget.ui:73 generator_pdf.cpp:1063
 #, kde-format
 msgid "No"
 msgstr "ne"
@@ -103,25 +104,25 @@ msgstr "uobličene"
 #: conf/pdfsettingswidget.ui:108
 #, kde-format
 msgid "Default scaling mode when printing:"
-msgstr ""
+msgstr "Podrazumijevani režim skaliranja pri štampanju:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:100
+#: conf/pdfsettingswidget.ui:116 generator_pdf.cpp:129
 #, kde-format
 msgid "Fit to printable area"
-msgstr ""
+msgstr "uklapanje u oblast za štampu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:101
+#: conf/pdfsettingswidget.ui:121 generator_pdf.cpp:130
 #, kde-format
 msgid "Fit to full page"
-msgstr ""
+msgstr "uklapanje u cijelu stranicu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_PrintScaleMode)
-#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:102
+#: conf/pdfsettingswidget.ui:126 generator_pdf.cpp:131
 #, kde-format
 msgid "None; print original size"
-msgstr ""
+msgstr "bez skaliranja; štampanje u izvornoj veličini"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_CheckOCSPServers)
 #: conf/pdfsettingswidget.ui:149
@@ -131,6 +132,9 @@ msgid ""
 "check if the certificates used for digital signing have been revoked since "
 "their creation."
 msgstr ""
+"Ako je ovo uključeno, Okular će se obraćati OCSP serverima trećih strana "
+"radi provjere da li su sertifikati upotrijebljeni za digitalno potpisivanje "
+"povučeni od kada su napravljeni."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_CheckOCSPServers)
 #: conf/pdfsettingswidget.ui:152
@@ -138,12 +142,14 @@ msgstr ""
 msgid ""
 "Check revocation of digital signatures' certificates using 3rd-party servers"
 msgstr ""
+"Provjeravaj povlačenje sertifikata digitalnih potpisa preko servera trećih "
+"strana"
 
 #. i18n: ectx: property (text), widget (QLabel, label_signature_backend)
 #: conf/pdfsettingswidget.ui:174
 #, kde-format
 msgid "Signature backend:"
-msgstr ""
+msgstr "Pozadina za potpise:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_EnablePgp)
 #: conf/pdfsettingswidget.ui:200
@@ -153,66 +159,68 @@ msgid ""
 "These signatures can only be validated by modern Okular users with GnuPG "
 "backend activated"
 msgstr ""
+"Ove potpise mogu da ovjere samo korisnici novijih izdanja Okulara sa "
+"uključenom pozadinom za GnuPG"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnablePgp)
 #: conf/pdfsettingswidget.ui:203
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow PGP keys for signatures (Okular extension)"
-msgstr ""
+msgstr "Dozvoli PGP ključeve za potpise (proširenje Okulara)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, certDBGroupBox)
 #: conf/pdfsettingswidget.ui:210
 #, kde-format
 msgid "Certificate Database"
-msgstr ""
+msgstr "Baza sertifikata"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_UseDefaultCertDB)
 #: conf/pdfsettingswidget.ui:219
 #, kde-format
 msgid "Default:"
-msgstr ""
+msgstr "Podrazumijevana:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, customRadioButton)
 #: conf/pdfsettingswidget.ui:226
 #, kde-format
 msgid "Custom:"
-msgstr ""
+msgstr "Posebna:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, certificatesGroup)
 #: conf/pdfsettingswidget.ui:243
 #, kde-format
 msgid "Available Certificates"
-msgstr ""
+msgstr "Dostupni sertifikati"
 
 #. i18n: ectx: property (text), widget (QPushButton, loadSignaturesButton)
 #: conf/pdfsettingswidget.ui:251
 #, kde-format
 msgid "&Load Signatures"
-msgstr ""
+msgstr "&Učitaj potpise"
 
-#: formfields.cpp:561 generator_pdf.cpp:2238
+#: formfields.cpp:559 generator_pdf.cpp:2311
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "Failed renaming temporary file: %1"
-msgstr ""
+msgstr "Ne mogu da preimenujem privremeni fajl: %1"
 
-#: generator_pdf.cpp:85
+#: generator_pdf.cpp:114
 #, kde-format
 msgid "PDF Options"
 msgstr "Opcije PDF‑a"
 
-#: generator_pdf.cpp:87
+#: generator_pdf.cpp:116
 #, kde-format
 msgid "Print annotations"
 msgstr "Štampaj tumačenja"
 
-#: generator_pdf.cpp:88
+#: generator_pdf.cpp:117
 #, kde-format
 msgid "Include annotations in the printed document"
 msgstr "Uključi tumačenja u odštampani dokument"
 
-#: generator_pdf.cpp:89
+#: generator_pdf.cpp:118
 #, kde-format
 msgid ""
 "Includes annotations in the printed document. You can disable this if you "
@@ -221,17 +229,17 @@ msgstr ""
 "Uključuje tumačenja u odštampani dokument. Ovo možete isključiti ako želite "
 "da odštampate izvorni dokument bez tumačenja."
 
-#: generator_pdf.cpp:91
+#: generator_pdf.cpp:120
 #, kde-format
 msgid "Force rasterization"
 msgstr "Nametni rasterizaciju"
 
-#: generator_pdf.cpp:92
+#: generator_pdf.cpp:121
 #, kde-format
 msgid "Rasterize into an image before printing"
 msgstr "Rasterizuje u sliku prije štampanja"
 
-#: generator_pdf.cpp:93
+#: generator_pdf.cpp:122
 #, kde-format
 msgid ""
 "Forces the rasterization of each page into an image before printing it. This "
@@ -242,153 +250,166 @@ msgstr ""
 "obično daje nešto lošije rezultate, ali je korisno za štampanje dokumenata "
 "koji inače izgledaju neispravno odštampani."
 
-#: generator_pdf.cpp:103
+#: generator_pdf.cpp:132
 #, kde-format
 msgid "Scaling mode for the printed pages"
-msgstr ""
+msgstr "Režim skaliranja odštampanih stranica"
 
-#: generator_pdf.cpp:104
+#: generator_pdf.cpp:133
 #, kde-format
 msgid "Scale mode:"
-msgstr ""
+msgstr "Režim skaliranja:"
 
-#: generator_pdf.cpp:1022
+#: generator_pdf.cpp:1061
 #, kde-format
 msgctxt "PDF v. <version>"
 msgid "PDF v. %1.%2"
 msgstr "PDF ver. %1.%2"
 
-#: generator_pdf.cpp:1022
+#: generator_pdf.cpp:1061
 #, kde-format
 msgid "Format"
 msgstr "Format"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Encrypted"
 msgstr "Šifrovan"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Unencrypted"
 msgstr "Nešifrovan"
 
-#: generator_pdf.cpp:1023
+#: generator_pdf.cpp:1062
 #, kde-format
 msgid "Security"
 msgstr "Bezbjednost"
 
-#: generator_pdf.cpp:1024
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Yes"
 msgstr "da"
 
-#: generator_pdf.cpp:1024
+#: generator_pdf.cpp:1063
 #, kde-format
 msgid "Optimized"
 msgstr "Optimizacija"
 
-#: generator_pdf.cpp:1488
+#: generator_pdf.cpp:1552
 #, kde-format
 msgid ""
 "Signed by: %1\n"
 "\n"
 "Date: %2"
 msgstr ""
+"Potpisnik: %1\n"
+"\n"
+"Datum: %2"
 
-#: generator_pdf.cpp:1707
+#: generator_pdf.cpp:1775
 #, kde-format
 msgid "Using Poppler %1"
-msgstr ""
+msgstr "Koristi se Poppler %1"
 
-#: generator_pdf.cpp:1709
+#: generator_pdf.cpp:1777
 #, kde-format
 msgid ""
 "Using Poppler %1\n"
 "\n"
 "Built against Poppler %2"
 msgstr ""
+"Koristi se Poppler %1\n"
+"\n"
+"Izgrađeno prema Poppleru %2"
 
-#: generator_pdf.cpp:1744
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF"
 msgstr "PDF"
 
-#: generator_pdf.cpp:1744
+#: generator_pdf.cpp:1812
 #, kde-format
 msgid "PDF Backend Configuration"
 msgstr "Podešavanje pozadine za PDF"
 
-#: generator_pdf.cpp:2258
+#: generator_pdf.cpp:2331
 #, kde-format
 msgid ""
 "Some errors were found in the document, Okular might not be able to show the "
 "content correctly"
 msgstr ""
+"U dokumentu su nađene neke greške, Okular možda neće moći ispravno da "
+"prikaže sadržaj"
 
-#: pdfsettingswidget.cpp:116
+#: pdfsettingswidget.cpp:109
 #, kde-format
 msgctxt "@info Kind of a notice/warning"
 msgid ""
 "These signatures only work between modern versions of Okular with the GnuPG "
 "based backend activated"
 msgstr ""
+"Ovi potpisi rade samo između novijih izdanja Okulara sa uključenom pozadinom "
+"zasnovanom na GnuPG‑u"
 
-#: pdfsettingswidget.cpp:117
+#: pdfsettingswidget.cpp:110
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Enable PGP Signatures"
-msgstr ""
+msgstr "Uključivanje PGP potpisa"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgctxt "Name of the person to whom the cerficate was issued"
 msgid "Issued to"
-msgstr ""
+msgstr "izdat za"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgid "E-mail"
-msgstr ""
+msgstr "e‑pošta"
 
-#: pdfsettingswidget.cpp:147
+#: pdfsettingswidget.cpp:137
 #, kde-format
 msgctxt "Certificate expiration date"
 msgid "Expiration date"
-msgstr ""
+msgstr "datum isteka"
 
-#: pdfsettingswidget.cpp:152
+#: pdfsettingswidget.cpp:142
 #, kde-format
 msgctxt "@button"
 msgid "List certificates"
-msgstr ""
+msgstr "Prikaži sertifikate"
 
-#: pdfsettingswidget.cpp:174
+#: pdfsettingswidget.cpp:164
 #, kde-format
 msgid ""
 "You are using a Poppler library built without NSS support.\n"
 "Adding Digital Signatures isn't available for that reason"
 msgstr ""
+"Koristite biblioteku Popplera izgrađenu bez podrške za NSS.\n"
+"Zbog toga dodavanje digitalnih potpisa nije dostupno"
 
-#: pdfsettingswidget.cpp:198
+#: pdfsettingswidget.cpp:188
 #, kde-format
 msgctxt "certificate end validity"
 msgid "forever"
-msgstr ""
+msgstr "zauvijek"
 
-#: pdfsettingswidget.cpp:222
+#: pdfsettingswidget.cpp:212
 #, kde-format
 msgid "Restart needed"
-msgstr ""
+msgstr "Potrebno ponovno pokretanje"
 
-#: pdfsettingswidget.cpp:222
+#: pdfsettingswidget.cpp:212
 #, kde-format
 msgid "You need to restart Okular after changing the NSS directory settings"
 msgstr ""
+"Morate ponovo da pokrenete Okular poslije izmjene postavki fascikle za NSS"
 
-#: pdfsignatureutils.cpp:236
+#: pdfsignatureutils.cpp:268 pdfsignatureutils.cpp:308
 #, kde-format
 msgctxt ""
 "%1 is the thing to open (hardware or software token, certificate DB,...)"
 msgid "Enter password to open: %1"
-msgstr ""
+msgstr "Unesite lozinku za otvaranje: %1"

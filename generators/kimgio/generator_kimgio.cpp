@@ -12,6 +12,7 @@
 #include "generator_kimgio.h"
 
 #include <QBuffer>
+#include <QColorSpace>
 #include <QFile>
 #include <QImageReader>
 #include <QMimeDatabase>
@@ -95,6 +96,9 @@ bool KIMGIOGenerator::loadDocumentInternal(const QByteArray &fileData, const QSt
     }
 #endif
 
+    // convert color space to sRGB
+    m_img.convertToColorSpace(QColorSpace::SRgb);
+
     pagesVector.resize(1);
 
     Okular::Page *page = new Okular::Page(0, m_img.width(), m_img.height(), Okular::Rotation0);
@@ -166,3 +170,4 @@ Okular::DocumentInfo KIMGIOGenerator::generateDocumentInfo(const QSet<Okular::Do
 }
 
 #include "generator_kimgio.moc"
+#include "moc_generator_kimgio.cpp"

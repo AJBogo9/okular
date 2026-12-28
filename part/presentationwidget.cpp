@@ -266,13 +266,30 @@ PresentationWidget::PresentationWidget(QWidget *parent, Okular::Document *doc, D
     connect(m_document, &Okular::Document::processMovieAction, this, &PresentationWidget::slotProcessMovieAction);
     connect(m_document, &Okular::Document::processRenditionAction, this, &PresentationWidget::slotProcessRenditionAction);
 
-    // handle cursor appearance as specified in configuration
-    if (Okular::Settings::slidesCursor() == Okular::Settings::EnumSlidesCursor::HiddenDelay) {
-        KCursor::setAutoHideCursor(this, true);
-        KCursor::setHideCursorDelay(3000);
-    } else if (Okular::Settings::slidesCursor() == Okular::Settings::EnumSlidesCursor::Hidden) {
-        setCursor(QCursor(Qt::BlankCursor));
+    {
+        QPixmap laserPixmap(32, 32);
+        laserPixmap.fill(Qt::transparent);
+
+        QPainter p(&laserPixmap);
+        p.setRenderHint(QPainter::Antialiasing, true);
+
+        // red dot
+        p.setBrush(QColor(255, 0, 0));
+        p.setPen(Qt::NoPen);
+        p.drawEllipse(QPoint(16, 16), 4, 4);
+
+        // glow
+        QColor glow(255, 0, 0, 120);
+        p.setBrush(glow);
+        p.drawEllipse(QPoint(16, 16), 7, 7);
+
+        p.end();
+
+        m_laserCursor = QCursor(laserPixmap, 16, 16);
     }
+
+    // handle cursor appearance as specified in configuration
+    setStandardCursor();
 
     setupActions();
 
@@ -316,6 +333,23 @@ PresentationWidget::~PresentationWidget()
     qDeleteAll(m_frames);
 
     qApp->removeEventFilter(this);
+}
+
+void PresentationWidget::setStandardCursor()
+{
+    switch (Okular::Settings::slidesCursor()) {
+    case Okular::Settings::EnumSlidesCursor::Hidden:
+        setCursor(QCursor(Qt::BlankCursor));
+        break;
+    case Okular::Settings::EnumSlidesCursor::Visible:
+        setCursor(QCursor(Qt::ArrowCursor));
+        break;
+    case Okular::Settings::EnumSlidesCursor::HiddenDelay:
+        setCursor(QCursor(Qt::ArrowCursor));
+        KCursor::setAutoHideCursor(this, true);
+        KCursor::setHideCursorDelay(3000);
+        break;
+    }
 }
 
 void PresentationWidget::notifySetup(const QList<Okular::Page *> &pageSet, int setupFlags)
@@ -531,7 +565,7 @@ bool PresentationWidget::eventFilter(QObject *o, QEvent *e)
         if (e->type() == QTabletEvent::TabletEnterProximity) {
             setCursor(QCursor(Qt::CrossCursor));
         } else if (e->type() == QTabletEvent::TabletLeaveProximity) {
-            setCursor(QCursor(Okular::Settings::slidesCursor() == Okular::Settings::EnumSlidesCursor::Hidden ? Qt::BlankCursor : Qt::ArrowCursor));
+            setStandardCursor();
             if (Okular::Settings::slidesCursor() == Okular::Settings::EnumSlidesCursor::HiddenDelay) {
                 // Trick KCursor to hide the cursor if needed by sending an "unknown" key press event
                 // Send also the key release to make the world happy even it's probably not needed
@@ -600,6 +634,18 @@ bool PresentationWidget::gestureEvent(QGestureEvent *event)
 
     return false;
 }
+
+void PresentationWidget::keyReleaseEvent(QKeyEvent *e)
+{
+    switch (e->key()) {
+    case Qt::Key_Control:
+        setStandardCursor();
+        break;
+    }
+
+    QWidget::keyReleaseEvent(e);
+}
+
 void PresentationWidget::keyPressEvent(QKeyEvent *e)
 {
     if (!m_isSetup) {
@@ -607,6 +653,9 @@ void PresentationWidget::keyPressEvent(QKeyEvent *e)
     }
 
     switch (e->key()) {
+    case Qt::Key_Control:
+        setCursor(m_laserCursor);
+        break;
     case Qt::Key_Left:
     case Qt::Key_Backspace:
     case Qt::Key_PageUp:
@@ -1047,10 +1096,14 @@ void PresentationWidget::testCursorOnLink(QPointF point)
                                   ((annotation != nullptr) && (annotation->subType() == Okular::Annotation::AScreen) && (GuiUtils::renditionMovieFromScreenAnnotation(static_cast<const Okular::ScreenAnnotation *>(annotation)) != nullptr)));
 
     // only react on changes (in/out from a link)
-    if ((needsHandCursor && !m_handCursor) || (!needsHandCursor && m_handCursor)) {
+    if (needsHandCursor != m_handCursor) {
         // change cursor shape
         m_handCursor = needsHandCursor;
-        setCursor(QCursor(m_handCursor ? Qt::PointingHandCursor : Qt::ArrowCursor));
+        if (m_handCursor) {
+            setCursor(QCursor(Qt::PointingHandCursor));
+        } else {
+            setStandardCursor();
+        }
     }
 }
 
@@ -1641,7 +1694,7 @@ void PresentationWidget::slotChangeDrawingToolEngine(const QDomElement &element)
         delete m_drawingEngine;
         m_drawingEngine = nullptr;
         m_drawingRect = QRect();
-        setCursor(Qt::ArrowCursor);
+        setStandardCursor();
     } else {
         m_drawingEngine = new SmoothPathEngine(element);
         setCursor(QCursor(QPixmap(QStringLiteral("pencil")), Qt::ArrowCursor));
@@ -1795,12 +1848,8 @@ void PresentationWidget::showTopBar(bool show)
             KCursor::setAutoHideCursor(this, true);
         }
 
-        // Or hide the cursor again if hidden cursor is enabled
-        else if (Okular::Settings::slidesCursor() == Okular::Settings::EnumSlidesCursor::Hidden) {
-            // Don't hide the cursor if drawing mode is on
-            if (!m_drawingEngine) {
-                setCursor(QCursor(Qt::BlankCursor));
-            }
+        if (!m_drawingEngine) {
+            setStandardCursor();
         }
     }
 
@@ -2342,4 +2391,5 @@ void PresentationWidget::slotTogglePlayPause()
     }
 }
 
+#include "moc_presentationwidget.cpp"
 #include "presentationwidget.moc"

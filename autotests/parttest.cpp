@@ -11,6 +11,7 @@
 
 #include <QSignalSpy>
 #include <QTest>
+#include <config-okular.h>
 
 #include "../core/annotations.h"
 #include "../core/document_p.h"
@@ -34,11 +35,17 @@
 #include <QApplication>
 #include <QClipboard>
 #include <QDesktopServices>
+#include <QFrame>
+#include <QGraphicsView>
+#include <QImage>
 #include <QLineEdit>
 #include <QMenu>
 #include <QMessageBox>
+#include <QMimeDatabase>
 #include <QPushButton>
+#include <QScopeGuard>
 #include <QScrollBar>
+#include <QStyleHints>
 #include <QTabletEvent>
 #include <QTemporaryDir>
 #include <QTemporaryFile>
@@ -64,6 +71,7 @@ private Q_SLOTS:
 
     void testZoomWithCrop();
     void testReload();
+    void testExportMenuReload();
     void testCanceledReload();
     void testTOCReload();
     void testForwardPDF();
@@ -76,6 +84,9 @@ private Q_SLOTS:
     void testRemoveLineBreaks_data();
     void testRemoveLineBreaks();
     void testClickInternalLink();
+    void testClickOnStoppedVideo();
+    void testHoverInternalLinkShowsPreview();
+    void testExternalLinkDoesNotShowPreview();
     void testScrollBarAndMouseWheel();
     void testOpenUrlArguments();
     void test388288();
@@ -184,6 +195,28 @@ void PartTest::testReload()
     QVERIFY(openDocument(&part, QStringLiteral(KDESRCDIR "data/file1.pdf")));
     part.reload();
     qApp->processEvents();
+}
+
+void PartTest::testExportMenuReload()
+{
+    QVariantList dummyArgs;
+    Okular::Part part(nullptr, dummyArgs);
+    QVERIFY(openDocument(&part, QStringLiteral(KDESRCDIR "data/file1.pdf")));
+    QMenu *menu = part.m_exportAs->menu();
+    const Okular::ExportFormat format(QStringLiteral("Test export format"), QMimeDatabase().mimeTypeForName(QStringLiteral("application/pdf")));
+    part.m_document->d->m_exportFormats.append(format);
+
+    QVERIFY(part.openUrl(part.url(), true));
+    QCOMPARE(menu->actions().count(), 3);
+    QCOMPARE(menu->actions().at(0), part.m_exportAsText);
+    QCOMPARE(menu->actions().at(1), part.m_exportAsImage);
+    QCOMPARE(menu->actions().at(2)->text(), format.description());
+
+    QVERIFY(part.openUrl(part.url(), true));
+    QCOMPARE(menu->actions().count(), 3);
+    QCOMPARE(menu->actions().at(0), part.m_exportAsText);
+    QCOMPARE(menu->actions().at(1), part.m_exportAsImage);
+    QCOMPARE(menu->actions().at(2)->text(), format.description());
 }
 
 // Test that Okular doesn't crash after a canceled reload
@@ -535,6 +568,173 @@ void PartTest::testClickInternalLink()
 
     // make sure cursor goes back to being an open hand again.  Bug 421437
     QTRY_COMPARE_WITH_TIMEOUT(part.m_pageView->cursor().shape(), Qt::OpenHandCursor, 1000);
+}
+
+// A video stopped from its control bar must start again when clicked.
+// The movie file of the fixture does not exist: only the mouse handling is tested,
+// which must not depend on a multimedia backend or codec.
+void PartTest::testClickOnStoppedVideo()
+{
+#if !HAVE_MULTIMEDIA
+    QSKIP("Okular was built without Qt Multimedia, it has no video player");
+#endif
+    QVariantList dummyArgs;
+    Okular::Part part(nullptr, dummyArgs);
+    QVERIFY(openDocument(&part, QStringLiteral(KDESRCDIR "data/movie_controls.pdf")));
+    part.widget()->show();
+    if (qgetenv("KDECI_CANNOT_CREATE_WINDOWS") == "1") {
+        QSKIP("KDE CI can't create a window on this platform, skipping some gui tests");
+    }
+
+    QVERIFY(QTest::qWaitForWindowExposed(part.widget()));
+
+    part.m_document->setViewportPage(0);
+
+    // wait for pixmap
+    QTRY_VERIFY(part.m_document->page(0)->hasPixmap(part.m_pageView));
+
+    QVERIFY(QMetaObject::invokeMethod(part.m_pageView, "slotSetMouseNormal"));
+
+    QWidget *videoWidget = nullptr;
+    const QList<QWidget *> children = part.m_pageView->viewport()->findChildren<QWidget *>();
+    for (QWidget *child : children) {
+        if (child->inherits("VideoWidget")) {
+            videoWidget = child;
+        }
+    }
+    QVERIFY(videoWidget);
+    QVERIFY(!videoWidget->isVisible());
+
+    // The annotation covers the whole page
+    QTest::mouseClick(part.m_pageView->viewport(), Qt::LeftButton, Qt::NoModifier, part.m_pageView->viewport()->rect().center());
+    QTRY_VERIFY(videoWidget->isVisible());
+
+    QToolBar *controlBar = videoWidget->findChild<QToolBar *>();
+    QVERIFY(controlBar);
+    QVERIFY(controlBar->isVisible());
+    // Index 0 is play/pause, 1 is stop
+    QAction *stopAction = controlBar->actions().at(1);
+    QVERIFY(stopAction->isEnabled());
+
+    stopAction->trigger();
+    QVERIFY(!stopAction->isEnabled());
+
+    QGraphicsView *videoView = videoWidget->findChild<QGraphicsView *>();
+    QVERIFY(videoView);
+    part.m_pageView->setFocus();
+    QTRY_VERIFY(part.m_pageView->hasFocus());
+    QTest::mouseClick(videoView->viewport(), Qt::LeftButton, Qt::NoModifier, videoView->viewport()->rect().center());
+    QVERIFY(stopAction->isEnabled());
+
+    // The keys still scroll the document
+    QVERIFY(part.m_pageView->hasFocus());
+
+    // Qt sends a double click to the widget under the cursor wherever its first press went
+    const QPoint pageCenter = part.m_pageView->viewport()->rect().center();
+    const QPoint center = videoView->viewport()->rect().center();
+    const QPointF globalCenter = videoView->viewport()->mapToGlobal(QPointF(center));
+    QStyleHints *hints = QGuiApplication::styleHints();
+    const auto restoreInterval = qScopeGuard([hints, interval = hints->mouseDoubleClickInterval()] { hints->setMouseDoubleClickInterval(interval); });
+    // Long enough for a slow machine not to run out of it between two lines
+    hints->setMouseDoubleClickInterval(60000);
+
+    // Right after the video was started from outside it, here by the page, it must not pause it
+    stopAction->trigger();
+    QTest::mouseClick(part.m_pageView->viewport(), Qt::LeftButton, Qt::NoModifier, pageCenter);
+    QVERIFY(stopAction->isEnabled());
+    stopAction->trigger();
+    QMouseEvent doubleClick(QEvent::MouseButtonDblClick, QPointF(center), globalCenter, Qt::LeftButton, Qt::LeftButton, Qt::NoModifier);
+    QCoreApplication::sendEvent(videoView->viewport(), &doubleClick);
+    QVERIFY(!stopAction->isEnabled());
+
+    // After a click on the video, it is a second click on the video
+    QTest::mouseClick(videoView->viewport(), Qt::LeftButton, Qt::NoModifier, center);
+    QVERIFY(stopAction->isEnabled());
+    stopAction->trigger();
+    QMouseEvent secondDoubleClick(QEvent::MouseButtonDblClick, QPointF(center), globalCenter, Qt::LeftButton, Qt::LeftButton, Qt::NoModifier);
+    QCoreApplication::sendEvent(videoView->viewport(), &secondDoubleClick);
+    QVERIFY(stopAction->isEnabled());
+
+    // Once the interval has run out, the video takes it as a click even after a start from the page
+    hints->setMouseDoubleClickInterval(1);
+    stopAction->trigger();
+    QTest::mouseClick(part.m_pageView->viewport(), Qt::LeftButton, Qt::NoModifier, pageCenter);
+    QVERIFY(stopAction->isEnabled());
+    stopAction->trigger();
+    QTest::qWait(20);
+    QMouseEvent lateDoubleClick(QEvent::MouseButtonDblClick, QPointF(center), globalCenter, Qt::LeftButton, Qt::LeftButton, Qt::NoModifier);
+    QCoreApplication::sendEvent(videoView->viewport(), &lateDoubleClick);
+    QVERIFY(stopAction->isEnabled());
+}
+
+void PartTest::testHoverInternalLinkShowsPreview()
+{
+    QVariantList dummyArgs;
+    Okular::Part part(nullptr, dummyArgs);
+    QVERIFY(openDocument(&part, QStringLiteral(KDESRCDIR "data/file2.pdf")));
+    part.widget()->resize(600, 400);
+    part.widget()->show();
+    if (qgetenv("KDECI_CANNOT_CREATE_WINDOWS") == "1") {
+        QSKIP("KDE CI can't create a window on this platform, skipping some gui tests");
+    }
+
+    QVERIFY(QTest::qWaitForWindowExposed(part.widget()));
+    part.m_document->setViewportPage(0);
+    QTRY_VERIFY(part.m_document->page(0)->hasPixmap(part.m_pageView));
+
+    QVERIFY(QMetaObject::invokeMethod(part.m_pageView, "slotSetMouseNormal"));
+
+    const int width = part.m_pageView->horizontalScrollBar()->maximum() + part.m_pageView->viewport()->width();
+    const int height = part.m_pageView->verticalScrollBar()->maximum() + part.m_pageView->viewport()->height();
+    const QPoint linkPoint(width * 0.17, height * 0.05);
+
+    QCOMPARE(part.m_document->currentPage(), 0u);
+    QTest::mouseMove(part.m_pageView->viewport(), linkPoint);
+    QTRY_COMPARE(part.m_pageView->cursor().shape(), Qt::PointingHandCursor);
+
+    QWidget *preview = part.m_pageView->findChild<QWidget *>(QStringLiteral("OkularInternalLinkPreview"));
+    QVERIFY(preview);
+    QTRY_VERIFY_WITH_TIMEOUT(preview->isVisible(), 2000);
+    QCOMPARE(part.m_document->currentPage(), 0u);
+    const QImage previewImage = preview->grab().toImage();
+    QVERIFY(!previewImage.isNull());
+    QVERIFY(previewImage.pixelColor(previewImage.width() / 2, 1).lightness() < 80);
+
+    QTest::mouseMove(part.m_pageView->viewport(), QPoint(width * 0.1, height * 0.1));
+    QTRY_VERIFY(!preview->isVisible());
+
+    QTest::mouseMove(part.m_pageView->viewport(), linkPoint);
+    QTRY_VERIFY_WITH_TIMEOUT(preview->isVisible(), 2000);
+    QTest::mouseClick(part.m_pageView->viewport(), Qt::LeftButton, Qt::NoModifier, linkPoint);
+    QTRY_VERIFY(!preview->isVisible());
+}
+
+void PartTest::testExternalLinkDoesNotShowPreview()
+{
+    QVariantList dummyArgs;
+    Okular::Part part(nullptr, dummyArgs);
+    QVERIFY(openDocument(&part, QStringLiteral(KDESRCDIR "data/pdf_with_links.pdf")));
+    part.widget()->resize(800, 600);
+    part.widget()->show();
+    if (qgetenv("KDECI_CANNOT_CREATE_WINDOWS") == "1") {
+        QSKIP("KDE CI can't create a window on this platform, skipping some gui tests");
+    }
+
+    QVERIFY(QTest::qWaitForWindowExposed(part.widget()));
+    part.m_document->setViewportPage(0);
+    QTRY_VERIFY(part.m_document->page(0)->hasPixmap(part.m_pageView));
+
+    QVERIFY(QMetaObject::invokeMethod(part.m_pageView, "slotSetMouseNormal"));
+
+    const int width = part.m_pageView->horizontalScrollBar()->maximum() + part.m_pageView->viewport()->width();
+    const int height = part.m_pageView->verticalScrollBar()->maximum() + part.m_pageView->viewport()->height();
+    QTest::mouseMove(part.m_pageView->viewport(), QPoint(width * 0.250, height * 0.127));
+    QTRY_COMPARE(part.m_pageView->cursor().shape(), Qt::PointingHandCursor);
+
+    QWidget *preview = part.m_pageView->findChild<QWidget *>(QStringLiteral("OkularInternalLinkPreview"));
+    QVERIFY(preview);
+    QTest::qWait(500);
+    QVERIFY(!preview->isVisible());
 }
 
 // Test for bug 421159, which is: When scrolling down with the scroll bar
@@ -2192,41 +2392,41 @@ void PartTest::testTabletProximityBehavior()
     qApp->notify(qApp, &enterProximityEvent);
 
     // The cursor should be a cross-hair
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::CrossCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::CrossCursor));
 
     // Send a leaveProximity event
     qApp->notify(qApp, &leaveProximityEvent);
 
     // After the leaveProximityEvent, the cursor should be an arrow again, because
     // we have set the slidesCursor mode to 'Visible'
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::ArrowCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::ArrowCursor));
 
     // Test with the Okular::Settings::EnumSlidesCursor::Hidden setting
     Okular::Settings::self()->setSlidesCursor(Okular::Settings::EnumSlidesCursor::Hidden);
 
     qApp->notify(qApp, &enterProximityEvent);
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::CrossCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::CrossCursor));
     qApp->notify(qApp, &leaveProximityEvent);
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::BlankCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::BlankCursor));
 
     // Moving the mouse should not bring the cursor back
     QTest::mouseMove(w, QPoint(100, 100));
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::BlankCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::BlankCursor));
 
     // First test with the Okular::Settings::EnumSlidesCursor::HiddenDelay setting
     Okular::Settings::self()->setSlidesCursor(Okular::Settings::EnumSlidesCursor::HiddenDelay);
 
     qApp->notify(qApp, &enterProximityEvent);
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::CrossCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::CrossCursor));
     qApp->notify(qApp, &leaveProximityEvent);
 
     // After the leaveProximityEvent, the cursor should be blank, because
     // we have set the slidesCursor mode to 'HiddenDelay'
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::BlankCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::BlankCursor));
 
     // Moving the mouse should bring the cursor back
     QTest::mouseMove(w, QPoint(150, 150));
-    QVERIFY(w->cursor().shape() == Qt::CursorShape(Qt::ArrowCursor));
+    QCOMPARE(w->cursor().shape(), Qt::CursorShape(Qt::ArrowCursor));
 }
 
 void PartTest::testOpenPrintPreview()

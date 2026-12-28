@@ -108,7 +108,6 @@ public:
         , m_docdataMigrationNeeded(false)
         , m_synctex_scanner(nullptr)
     {
-        QDomImplementation::setInvalidDataPolicy(QDomImplementation::AcceptInvalidChars);
         calculateMaxTextPages();
     }
 
@@ -361,5 +360,3 @@ public:
 }
 
 #endif
-
-/* kate: replace-tabs on; indent-width 4; */

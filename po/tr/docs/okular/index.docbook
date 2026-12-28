@@ -95,14 +95,14 @@ Context menu actions like Rename Bookmarks etc.)
 			<keyword
 >mobipocket</keyword>
 			<keyword
->bilgi notu</keyword>
+>ek açıklama</keyword>
 		</keywordset>
 	</bookinfo>
 	<chapter id="introduction">
 		<title
 >Giriş</title>
 		<para
->&okular;, &kpdf; uygulamasının kodu üzerine temellindirilmiş, çok amaçlı bir &kde; belge görüntüleyicisidir. &kpdf;’yi temel almış olmasına rağmen; genel görünüm kipi, iyileştirilmiş sunum ve bilgi notu desteği gibi kendine has özellikleri vardır. </para>
+>&okular;, &kpdf; uygulamasının kodu üzerine temellendirilmiş, çok amaçlı bir &kde; belge görüntüleyicisidir. &kpdf;’yi temel almış olmasına rağmen; genel görünüm kipi, iyileştirilmiş sunum ve ek açıklama desteği gibi kendine has özellikleri vardır. </para>
 		<para
 >&okular;; &PDF;, &PostScript;, Tiff, DjVU, Görseller (png, jpg, &etc;) XPS, Fiction Books, Comic Book, Plucker, EPub, Fax ve Markdown gibi birçok farklı biçimi destekler. Desteklenen tüm biçimleri ve özelliklerini görmek için <ulink url="https://okular.kde.org/formats.php"
 > &okular; Belge Biçimi İşleyicileri</ulink
@@ -170,7 +170,7 @@ Context menu actions like Rename Bookmarks etc.)
 ></menuchoice
 > menüsünden geri ulaşabilirsiniz. </para>
 			<para
->&okular;, &PDF; ve &PostScript; dosyaları için öntanımlı &kde; uygulamasıdır. Bu dosyaları açmak için dosya yöneticisinde üzerilerine &LMB; ile tıklamanız yeterlidir. &okular; tarafından desteklenen herhangi başka bir dosyayı açmak için dosya yöneticisinde dosyanın bağlam menüsünden <menuchoice
+>&okular;, &PDF; ve &PostScript; dosyaları için varsayılan &kde; uygulamasıdır. Bu dosyaları açmak için dosya yöneticisinde üzerilerine &LMB; ile tıklamanız yeterlidir. &okular; tarafından desteklenen herhangi başka bir dosyayı açmak için dosya yöneticisinde dosyanın bağlam menüsünden <menuchoice
 ><guimenu
 >Birlikte Aç…</guimenu
 ><guimenuitem
@@ -249,14 +249,14 @@ Context menu actions like Rename Bookmarks etc.)
 				<listitem>
 					<para
 >Belgede ek açıklamalar varsa <guilabel
->Bilgi Notları</guilabel
-> görünümünü etkinleştirip ve ek açıklamalara tıklayın veya bunları &Up; ve &Down; kullanarak seçin ve ilgili sayfaya gitmek için &Enter; düğmesine basın. </para>
+>Ek Açıklamalar</guilabel
+> görünümünü etkinleştirip ek açıklamalara tıklayın veya bunları &Up; ve &Down; kullanarak seçin; ilgili sayfaya gitmek içinse &Enter; düğmesine basın. </para>
 				</listitem>
 			</itemizedlist>
 			<para
->Bazı belgelerde bağlantılar bulunur. Bu durumda üzerlerine tıklayabilirsiniz; görünüm, bağlantı verdiği sayfaya dönüşür. Bağlantı bir web sayfasına veya başka bir belgeye ise, o biçim için öntanımlı olan &kde; işleyicisi çağrılacaktır. Örneğin, <quote
+>Bazı belgelerde bağlantılar bulunur. Bu durumda üzerlerine tıklayabilirsiniz; görünüm, bağlantı verdiği sayfaya dönüşür. Bağlantı bir web sayfasına veya başka bir belgeye ise, o biçim için varsayılan olan &kde; işleyicisi çağrılacaktır. Örneğin, <quote
 >https://www.kde.org</quote
-> adresine işaret eden bir bağlantıya tıklamak, web sayfasını öntanımlı &kde; web tarayıcısında açacaktır. </para>
+> adresine işaret eden bir bağlantıya tıklamak, web sayfasını varsayılan &kde; web tarayıcısında açacaktır. </para>
 			<important>
 			  <para
 >Belgede bulunan bağlantılar yalnızca <link linkend="menutools"
@@ -650,24 +650,24 @@ Context menu actions like Rename Bookmarks etc.)
 		</sect1>
 		<sect1 id="annotations">
 			<title
->Bilgi Notları</title>
+>Ek Açıklamalar</title>
 			<para
->&okular;, belgelerinizi gözden geçirmenize ve bilgi notları eklemenize olanak tanır. </para>
+>&okular;, belgelerinizi gözden geçirmenize ve ek açıklamalar eklemenize olanak tanır. </para>
 			<screenshot>
 			<screeninfo
->&okular;’ın Bilgi Notları</screeninfo>
+>&okular;’da Ek Açıklamalar</screeninfo>
 			<mediaobject>
 			<imageobject>
 			<imagedata fileref="annotations.png" format="PNG"/>
 			</imageobject>
 			<textobject>
 			<phrase
->&okular;’ın Bilgi Notları</phrase>
+>&okular;’da Ek Açıklamalar</phrase>
 			</textobject>
 			</mediaobject>
 			</screenshot>
 			<para
->&okular;’da iki tür bilgi notu vardır:</para>
+>&okular;’da iki tür ek açıklama vardır:</para>
 			<para
 >Metin içeren belgeler için <guilabel
 >Sarı Vurgulayıcı</guilabel
@@ -695,18 +695,18 @@ Context menu actions like Rename Bookmarks etc.)
 >Elips</guilabel
 > ve <guilabel
 >Daktilo</guilabel
-> gibi grafiksel bilgi notları.</para>
+> gibi grafiksel ek açıklamalar.</para>
 			  <para
->Grafiksel bilgi notları &PDF; dosyalarıyla sınırlı değildirler; &okular;’ın desteklediği herhangi bir dosyada kullanılabilirler.</para>
+>Grafiksel ek açıklamalar, &PDF; dosyalarıyla sınırlı değildirler; &okular;’ın desteklediği herhangi bir dosyada kullanılabilirler.</para>
 			<para
 ><guilabel
->Bilgi Notları</guilabel
+>Ek Açıklamalar</guilabel
 > menüsünü kullanarak, yorumlar eklemek veya düzenlemek için <guilabel
 >Açılır Not</guilabel
-> veya başka bir tür bilgi notu ekleyebilirsiniz.</para>
+> veya başka bir tür açıklama ekleyebilirsiniz.</para>
 
 			<para
->&okular;’da bu “belge arşivleme” özelliği vardır. Bu, belgeyi ve belgeyle ilişkili çeşitli üst veriyi taşımak için &okular;’a özel bir biçimdir (şu anda yalnızca bilgi notlarını destekler). <menuchoice
+>&okular;’da bu “belge arşivleme” özelliği vardır. Bu, belgeyi ve belgeyle ilişkili çeşitli üst veriyi taşımak için &okular;’a özel bir biçimdir (şu anda yalnızca ek açıklamaları destekler). <menuchoice
 ><guimenu
 >Dosya</guimenu
 ><guisubmenu
@@ -722,7 +722,7 @@ Context menu actions like Rename Bookmarks etc.)
 			<para
 ><emphasis
 >Ayrıca</emphasis
->, bilgi notlarını doğrudan &PDF; dosyalarının içine kaydedebilirsiniz. Geçerli dosyanın üzerine kaydetmek için <menuchoice
+>, ek açıklamaları doğrudan &PDF; dosyalarının içine kaydedebilirsiniz. Geçerli dosyanın üzerine kaydetmek için <menuchoice
 ><guimenu
 >Dosya</guimenu
 > <guimenuitem
@@ -737,12 +737,12 @@ Context menu actions like Rename Bookmarks etc.)
 > ögesini kullanın. </para>
 				<note>
 					<para
->DRM kullanan dosyalarda bilgi notu eklenmesi, onların düzenlenmesi veya kaldırılması geçerli olamaz. </para>
+>DRM kullanan dosyalara ek açıklamak eklemek, onları düzenlemek veya bu dosyalardan kaldırmak olanaklı değildir. </para>
 				</note>
 				<note>
 				  <para
->Bir bilgi notunu, <guimenu
->Edit</guimenu
+>Bir ek açıklamayı, <guimenu
+>Düzen</guimenu
 > menüsünden <link linkend="edit-undo"
 >Geri Al</link
 > veya <link linkend="edit-redo"
@@ -758,30 +758,30 @@ Context menu actions like Rename Bookmarks etc.)
 > yaparak yinelemek olanaklıdır. </para>
 				</note>
 			<para
->Her bir bilgi notu aracının öntanımlı özelliklerini ve görünüşünü yapılandırabilirsiniz. Lütfen belgelendirmenin <link linkend="configannotations"
+>Her bir ek açıklama aracının varsayılan özelliklerini ve görünüşünü yapılandırabilirsiniz. Lütfen belgelendirmenin <link linkend="configannotations"
 >ilgili bölümüne</link
 > bir göz atın. </para>
 			<sect2 id="annotations-add">
 				<title
->Bilgi notları eklemek</title>
+>Ek açıklamalar eklemek</title>
 				<para
->Belgeye bilgi notları eklemek için ana &okular; araç çubuğundaki <guilabel
->Tez Bilgi Notları</guilabel
-> düğmesini kullanabilir veya bilgi notu araç çubuğunu etkinleştirebilirsiniz. Bu, <menuchoice
+>Belgeye ek açıklamalar eklemek için ana &okular; araç çubuğundaki <guilabel
+>Tez Ek Açıklamalar</guilabel
+> düğmesini kullanabilir veya ek açıklama araç çubuğunu etkinleştirebilirsiniz. Bu, <menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
->Bilgi Notları</guimenuitem
+>Ek Açıklamalar</guimenuitem
 ></menuchoice
 > yolunu izleyerek veya <keycap
 >F6</keycap
-> düğmesine basılarak yapılır. Bilgi notları araç çubuğu gösterildiğinde herhangi bir notu kullanmak için düğmelerinden birine basın veya klavye kısayollarını kullanın (<keycap
+> düğmesine basılarak yapılır. Ek açıklamalar araç çubuğu gösterildiğinde herhangi bir açıklamayı kullanmak için düğmelerinden birine basın veya klavye kısayollarını kullanın (<keycap
 >1</keycap
 > ile <keycap
 >9</keycap
 > arası düğmeler). </para>
 				<para
->Bilgi notu araç çubuğu çizimler, şekiller ve metin iletileriyle ek açıklamalar oluşturmanıza yardımcı olur. Bir belgeyi işaretlemek için bilgi notu araç çubuğunu kullanabilirsiniz (örneğin; çizgiler, elipsler, çokgenler, damgalar, vurgular, alt çizgiler vb. eklemek için). Aşağıdaki tablo, öntanımlı bilgi notu araç çubuğu düğmeleri kümesinin tam olarak ne yaptığını açıklamaktadır. </para>
+>Ek açıklama araç çubuğu; çizimler, şekiller ve metin iletileriyle ek açıklamalar oluşturmanıza yardımcı olur. Bir belgeyi işaretlemek için ek açıklama araç çubuğunu kullanabilirsiniz (örneğin; çizgiler, elipsler, çokgenler, damgalar, vurgular, alt çizgiler vb. eklemek için). Aşağıdaki tablo, varsayılan ek açıklama araç çubuğu düğmeleri kümesinin tam olarak ne yaptığını açıklamaktadır. </para>
 				<informaltable>
 				  <tgroup cols="3">
 				    <thead>
@@ -978,10 +978,10 @@ Context menu actions like Rename Bookmarks etc.)
 >’e tıklayın. </para>
 					  <para
 >Metnin <guilabel
->Yazıtipi</guilabel
->’ni ve <guilabel
->Metin rengi</guilabel
->’ni tanımlamak olanaklıdır. Oluşturulan metnin üzerine sağ tıklayın ve <guimenuitem
+>yazı tipini</guilabel
+> ve <guilabel
+>metin rengini</guilabel
+> tanımlamak olanaklıdır. Oluşturulan metnin üzerine sağ tıklayın ve <guimenuitem
 >Özellikler</guimenuitem
 > menü ögesini seçin. </para>
 					</entry>
@@ -1013,16 +1013,16 @@ Context menu actions like Rename Bookmarks etc.)
 >’e tıklayın. </para>
 					  <para
 >Notun <guilabel
->Renk</guilabel
->’ini, <guilabel
->Matlık</guilabel
->’ını <guilabel
->Yazıtipi</guilabel
->’ni, <guilabel
->Hizalama</guilabel
->’sını ve <guilabel
->Kenarlık genişliği</guilabel
->’ni tanımlamak olanaklıdır. Oluşturulan notun üzerine sağ tıklayın ve <guimenuitem
+>rengini</guilabel
+>, <guilabel
+>matlığını</guilabel
+> <guilabel
+>yazı tipini</guilabel
+>, <guilabel
+>hizalamasını</guilabel
+> ve <guilabel
+>kenarlık genişliğini</guilabel
+> tanımlamak olanaklıdır. Oluşturulan notun üzerine sağ tıklayın ve <guimenuitem
 >Özellikler</guimenuitem
 > menü ögesini seçin. </para>
 					</entry>
@@ -1325,12 +1325,12 @@ Context menu actions like Rename Bookmarks etc.)
 				    </tgroup>
 				  </informaltable>
                                   <para
->Bunlar &okular; tarafından sağlanan öntanımlı bilgi notlarıdır. Yapılandırma iletişim kutusunun <link linkend="configannotations"
->Bilgi Notları</link
+>Bunlar &okular; tarafından sağlanan varsayılan ek açıklamaladır. Yapılandırma iletişim kutusunun <link linkend="configannotations"
+>Ek Açıklamalar</link
 > sayfasını kullanarak, bölgeleri vb. vurgulamak için özel damgalar, metin işaretlemesi veya iç renkli geometrik şekil gibi kendi açıklamalarınızı ekleyebilirsiniz. </para>
                                   <note>
                                       <para
->Bilgi notları metnine &latex; kodları eklemek olanaklıdır. Bunu yapmak için bilgi notu metnine <userinput
+>Ek açıklama metnine &latex; kodları eklemek olanaklıdır. Bunu yapmak için metne <userinput
 >$$<replaceable
 >kod</replaceable
 >$$</userinput
@@ -1339,7 +1339,7 @@ Context menu actions like Rename Bookmarks etc.)
 > yerine herhangi bir geçerli &latex; denklemini girebilirsiniz. Sisteminizde kurulu bir &latex; dağıtımını kullanarak oluşturmak için ekranda görünecek yönergeleri izleyin. </para>
                                   </note>
 				<para
->Bilgi Notları araç çubuğunun kendisini kullanarak seçilen aracı yapılandırmak olanaklıdır: </para>
+>Ek Açıklamalar araç çubuğunun kendisini kullanarak seçilen aracı yapılandırmak olanaklıdır: </para>
 				<informaltable>
 				  <tgroup cols="3">
 				    <thead>
@@ -1389,11 +1389,11 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->Bilgi notu rengi </para>
+>Ek açıklama rengi </para>
 					</entry>
 					<entry>
 					  <para
->Bilgi notu metninin veya kenarlığının rengini seçmek için bu düğmeye tıklayın. Önceden tanımlanmış renklerden birini seçebilir veya renk seçimi iletişim kutusunu açmak için <guimenuitem
+>Ek açıklama metninin veya kenarlığının rengini seçmek için bu düğmeye tıklayın. Önceden tanımlanmış renklerden birini seçebilir veya renk seçimi iletişim kutusunu açmak için <guimenuitem
 >Özel Renk…</guimenuitem
 > ögesine tıklayabilirsiniz. </para>
 					</entry>
@@ -1410,11 +1410,11 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->Bilgi notu dolgu rengi </para>
+>Ek açıklama dolgu rengi </para>
 					</entry>
 					<entry>
 					  <para
->Bilgi notu dolgu rengini seçmek için bu düğmeye tıklayın. Önceden tanımlanmış renklerden birini seçebilir veya renk seçimi iletişim kutusunu açmak için <guimenuitem
+>Ek açıklama dolgu rengini seçmek için bu düğmeye tıklayın. Önceden tanımlanmış renklerden birini seçebilir veya renk seçimi iletişim kutusunu açmak için <guimenuitem
 >Özel Renk…</guimenuitem
 > ögesine tıklayabilirsiniz. </para>
 					</entry>
@@ -1431,12 +1431,12 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->Bilgi notu matlığı </para>
+>Ek açıklama matlığı </para>
 					</entry>
 					<entry>
 					  <para
->Açılır listeden bilgi notu matlığını seçmek için bu düğmeye tıklayın (<guimenuitem
->%​100</guimenuitem
+>Açılır listeden ek açıklama matlığını seçmek için bu düğmeye tıklayın (<guimenuitem
+>%100</guimenuitem
 >, mat ek açıklamalar oluşturur). </para>
 					</entry>
 				      </row>
@@ -1452,11 +1452,11 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->Bilgi notu yazıtipi </para>
+>Ek açıklama yazı tipi </para>
 					</entry>
 					<entry>
 					  <para
->Yazıtipi seçimi iletişim kutusunu açmak için bu düğmeye tıklayın. </para>
+>Yazı tipi seçimi iletişim kutusunu açmak için bu düğmeye tıklayın. </para>
 					</entry>
 				      </row>
 				      <row>
@@ -1471,18 +1471,18 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->Geçerli bilgi notu aracı için gelişmiş ayarlar </para>
+>Geçerli ek açıklama aracı için gelişmiş ayarlar </para>
 					</entry>
 					<entry>
 					  <para
->Bilgi notu için genel yapılandırma iletişim kutusunu açmak için bu düğmeye tıklayın. </para>
+>Ek açıklama için genel yapılandırma iletişim kutusunu açmak için bu düğmeye tıklayın. </para>
 					</entry>
 				      </row>
 			            </tbody>
 				    </tgroup>
 				  </informaltable>
 				<para
->Bilgi notu araç çubuğunda üç adet ek izlence düğmesi vardır: </para>
+>Ek açıklama araç çubuğunda üç adet ek izlence düğmesi vardır: </para>
 				<informaltable>
 				  <tgroup cols="2">
 				    <thead>
@@ -1506,12 +1506,12 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->Geçerli bilgi notunu ana araç çubuğundaki <guilabel
->Tez Bilgi Notları</guilabel
+>Geçerli ek açıklamayı, ana araç çubuğundaki <guilabel
+>Tez Ek Açıklamalar</guilabel
 > menüsüne ekleyin. </para>
 					  <note>
 						  <para
->Bilgi notu araç çubuğu gizli olsa bile <keycombo action="simul"
+>Ek açıklama araç çubuğu gizli olsa bile <keycombo action="simul"
 >&Alt;<keycap
 >9</keycap
 ></keycombo
@@ -1519,7 +1519,7 @@ Context menu actions like Rename Bookmarks etc.)
 >&Alt;<keycap
 >0</keycap
 ></keycombo
-> arasındaki kısayollarla istediğiniz tez bilgi notu aracını seçebilirsiniz. </para>
+> arasındaki kısayollarla istediğiniz tez ek açıklama aracını seçebilirsiniz. </para>
 					  </note>
 					</entry>
 				      </row>
@@ -1535,7 +1535,7 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->İşaretlendiğinde, geçerli bilgi notu aracını kullanım sonrasında etkin tutarsınız. </para>
+>İşaretlendiğinde, geçerli ek açıklama aracını kullanım sonrasında etkin tutarsınız. </para>
 					</entry>
 				      </row>
 				      <row>
@@ -1550,46 +1550,46 @@ Context menu actions like Rename Bookmarks etc.)
 					</entry>
 					<entry>
 					  <para
->Bilgi notu araç çubuğunu gizleyin. </para>
+>Ek açıklama araç çubuğunu gizleyin. </para>
 					</entry>
 				      </row>
 			            </tbody>
 				    </tgroup>
 				  </informaltable>
 				  <para
->&Shift; düğmesini basılı tutarak, çizgi ve çokgen bilgi notu araçlarının açısını ve şekil bilgi notlarının (örneğin, Dörtgen, Elips) açısını 15° adımlara kısıtlayabilirsiniz. Ayrıca, <ulink url="help:/fundamentals/config.html#toolbars"
+>&Shift; düğmesini basılı tutarak, çizgi ve çokgen ek açıklama araçlarının açısını ve şekil ek açıklamalarının (örneğin, Dörtgen, Elips) açısını 15° adımlara kısıtlayabilirsiniz. Ayrıca, <ulink url="help:/fundamentals/config.html#toolbars"
 >Araç Çubuklarını Yapılandır…</ulink
 > ile araç çubuğu düğmeleri koyabilirsiniz. </para>
 				  <para
 ><guilabel
->Tez Bilgi Notları</guilabel
+>Tez Ek Açıklamalar</guilabel
 > menüsünün içeriği, <link linkend="configannotations"
->&okular; yapılandırma iletişim kutusunun bilgi notları sayfası</link
+>&okular; yapılandırma iletişim kutusunun ek açıklamalar sayfası</link
 > kullanılarak yapılandırılabilir. Bu sayfayı açmak için <guilabel
->Tez Bilgi Notları</guilabel
+>Tez Ek Açıklamalar</guilabel
 > düğmesine basın, sonrasında açılır menüden <guimenuitem
->Bilgi Notlarını Yapılandır…</guimenuitem
+>Ek Açıklamaları Yapılandır…</guimenuitem
 > ögesini seçin. </para>
 				<note>
 					<para
->Bilgi notu araç çubuğunu etkinleştirmek, kendiliğinden Göz At kipine geçilmesine neden olur. </para>
+>Ek açıklama araç çubuğunu etkinleştirmek, kendiliğinden Göz At kipine geçilmesine neden olur. </para>
 				</note>
 				<para
->Kullandığınız bilgi notu düğmesine yeniden veya &Esc; düğmesine basarak not eklemeyi istediğiniz zaman durdurabilirsiniz. </para>
+>Kullandığınız ek açıklama düğmesine yeniden veya &Esc; düğmesine basarak, açıklama eklemeyi istediğiniz zaman durdurabilirsiniz. </para>
 				<para
->Yeni oluşturulan bilgi notunun yazarı, &okular; yapılandırma iletişim kutusunun <link linkend="configannotations"
+>Yeni oluşturulan açıklamanın yazarı, &okular; yapılandırma iletişim kutusunun <link linkend="configannotations"
 ><guilabel
->Bilgi Notları</guilabel
+>Ek Açıklamalar</guilabel
 > sayfasında</link
 > ayarlanan kişiye (size) ayarlanır. <guilabel
->Bilgi Notları</guilabel
-> sayfası aynı zamanda, bilgi notları araç çubuğunun içeriğini ayarlamak için de kullanılabilir. </para>
+>Ek Açıklamalar</guilabel
+> sayfası aynı zamanda, ek açıklama araç çubuğunun içeriğini ayarlamak için de kullanılabilir. </para>
 			</sect2>
 			<sect2 id="annotations-remove">
 				<title
->Bilgi notlarını kaldırmak</title>
+>Ek açıklamaları kaldırmak</title>
 				<para
->Bir bilgi notunu kaldırmak için önce Göz At aracını seçin (<menuchoice
+>Bir ek açıklamayı kaldırmak için önce Göz At aracını seçin (<menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
@@ -1597,42 +1597,42 @@ Context menu actions like Rename Bookmarks etc.)
 ></menuchoice
 >), sonrasında &RMB; ile tıklayın ve <guimenuitem
 >Sil</guimenuitem
->’i seçin veya bir bilgi notunu &LMB; ile seçip klavyede &Del; düğmesine basın. </para>
+>’i seçin veya bir açıklamayı &LMB; ile seçip klavyede &Del; düğmesine basın. </para>
 				<para
->Bilgi notunu kaldırırken, penceresi açıksa kapatılır. </para>
+>Ek açıklamayı kaldırırken, penceresi açıksa kapatılır. </para>
 			</sect2>
 			<sect2 id="annotations-edit">
 				<title
->Bilgi notlarını düzenlemek</title>
+>Ek açıklamaları düzenlemek</title>
 				<para
->Bir bilgi notunu düzenlemek için önce Göz At aracını seçin (<menuchoice
+>Bir ek açıklamayı düzenlemek için önce Göz At aracını seçin (<menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
 >Göz At</guimenuitem
 ></menuchoice
->), sonrasında &RMB; ile bir bilgi notunun üzerine tıklayın ve <guimenuitem
+>), sonrasında &RMB; ile bir açıklamanın üzerine tıklayın ve <guimenuitem
 >Özellikler</guimenuitem
->’i seçin. Genel bilgi notu ayarlarını (renk, matlık, yazar vb.) ve o bilgi notu türüne özel ayarları içeren bir iletişim kutusu açılacaktır. </para>
+>’i seçin. Genel ek açıklama ayarlarını (renk, matlık, yazar vb.) ve o ek açıklama türüne özel ayarları içeren bir iletişim kutusu açılacaktır. </para>
 				<screenshot>
 				<screeninfo
->Bilgi Notu Özellikleri İletişim Kutusu</screeninfo>
+>Ek Açıklama Özellikleri İletişim Kutusu</screeninfo>
 				<mediaobject>
 				<imageobject>
 				<imagedata fileref="annotation-properties.png" format="PNG"/>
 				</imageobject>
 				<textobject>
 				<phrase
->Bilgi Notu Özellikleri İletişim Kutusu</phrase>
+>Ek Açıklama Özellikleri İletişim Kutusu</phrase>
 				</textobject>
 				</mediaobject>
 				</screenshot>
 				<para
->Bir bilgi notunu taşımak için &Ctrl; düğmesini basılı tutun, üzerinde fare işaretçisini hareket ettirin ve &LMB; ile sürüklemeye başlayın. </para>
+>Bir ek açıklamayı taşımak için &Ctrl; düğmesini basılı tutun, üzerinde fare işaretçisini hareket ettirin ve &LMB; ile sürüklemeye başlayın. </para>
 				<para
->Bir bilgi notuna &LMB; ile tıklarsanız seçilir. Seçim dikdörtgeninde yeniden boyutlandırma tutaçları görünür. İmleç köşelerdeki veya kenarlardaki 8 yeniden boyutlandırma tutacından birinin üzerine getirildiğinde, imlecin şekli yeniden boyutlandırma kipini gösterecek şekilde değişir. Notu taşımak için başka bir yere tıklayın. &Esc; düğmesine basmak veya bilgi notunun dışındaki bir alanı tıklatmak seçimi iptal eder. </para>
+>Bir ek açıklamaya &LMB; ile tıklarsanız seçilir. Seçim dikdörtgeninde yeniden boyutlandırma tutaçları görünür. İmleç köşelerdeki veya kenarlardaki 8 yeniden boyutlandırma tutacından birinin üzerine getirildiğinde, imlecin şekli yeniden boyutlandırma kipini gösterecek şekilde değişir. Açıklamayı taşımak için başka bir yere tıklayın. &Esc; düğmesine basmak veya ek açıklamanın dışındaki bir alana tıklamak, seçimi iptal eder. </para>
 				<para
->Yeniden boyutlandırma yalnızc İç Not, Daktilo, Damga ve Elips bilgi notu türleri için kullanılabilirdir.</para>
+>Yeniden boyutlandırma yalnızca İç Not, Daktilo, Damga ve Elips ek açıklama türleri için kullanılabilirdir.</para>
 
 				<note>
 					<para
@@ -1860,13 +1860,13 @@ Context menu actions like Rename Bookmarks etc.)
 >okular</command
 > <option
 >--find <replaceable
->dizi</replaceable
+>dizge</replaceable
 ></option
 ></userinput
 ></term>
 				<listitem
 ><para
->Verilen diziyi belgede bulmayı ve onu vurgulamayı dener. Yalnızca <userinput
+>Verilen dizgeyi belgede bulmayı ve onu vurgulamayı dener. Yalnızca <userinput
 ><command
 >okular</command
 ></userinput
@@ -1880,7 +1880,7 @@ Context menu actions like Rename Bookmarks etc.)
 >okular</command
 > <option
 >--editor-cmd <replaceable
->dizi</replaceable
+>dizge</replaceable
 ></option
 ></userinput
 ></term>
@@ -2032,7 +2032,7 @@ Context menu actions like Rename Bookmarks etc.)
 						<para
 >Geçerli belgeyi içeren klasörü yeğlediğiniz dosya yöneticisinde <action
 >açar</action
->. Bu, özellikle internetten indirdiğiniz ve &okular; ile açılan bir &PDF; dosyasını bulmak için yararlıdır. Dosyanın konumu açık olmayabilir veya bu özellik olmadan bulması zor olabilir. Ancak günümüzde çoğu web tarayıcısı indirmeler için sistem öntanımlısı İndirmeler klasörünü kullanır. </para>
+>. Bu, özellikle internetten indirdiğiniz ve &okular; ile açılan bir &PDF; dosyasını bulmak için yararlıdır. Dosyanın konumu açık olmayabilir veya bu özellik olmadan bulması zor olabilir. Ancak günümüzde çoğu web tarayıcısı indirmeler için sistem varsayılanı İndirmeler klasörünü kullanır. </para>
 					</listitem>
 				</varlistentry>
 
@@ -2053,7 +2053,7 @@ Context menu actions like Rename Bookmarks etc.)
 					</term>
 					<listitem>
 					  <para
->Belge arka ucu desteklediği sürece, belgedeki tüm değişiklikleri (bilgi notları, formlar vb.) <action
+>Belge arka ucu desteklediği sürece, belgedeki tüm değişiklikleri (ek açıklamalar, formlar vb.) <action
 >kaydeder</action
 >. Arka uç bu değişiklikleri desteklemiyorsa bu değişikliklerden vazgeçmek veya belgeyi bir &okular; belge arşivi olarak kaydetmek seçeneği sunulur.</para>
 					</listitem>
@@ -2076,7 +2076,7 @@ Context menu actions like Rename Bookmarks etc.)
 					</term>
 					<listitem>
 					  <para
->Belge arka ucu desteklediği sürece, belgedeki tüm değişiklikleri (bilgi notları, formlar vb.) yeni bir adla bir kopyaya <action
+>Belge arka ucu desteklediği sürece, belgedeki tüm değişiklikleri (ek açıklamalar, formlar vb.) yeni bir adla bir kopyaya <action
 >kaydeder</action
 >. Arka uç bu değişiklikleri desteklemiyorsa bu değişikliklerden vazgeçmek veya belgeyi bir &okular; belge arşivi olarak kaydetmek seçeneği sunulur.</para>
                                         <note>
@@ -2132,7 +2132,7 @@ Context menu actions like Rename Bookmarks etc.)
 ></guibutton
 > ve sonrasında <guilabel
 >&PDF; Seçenekleri</guilabel
-> ile ulaşabilirsiniz. Bazı sembollerin yazdırılmasında sorun yaşıyorsanız veya ölçek kipini değiştirmeniz gerekiyorsa bilgi notlarınızı yazdırmak veya rasterleştirme kipini yapılandırmak için bu seçenekleri kullanın. </para>
+> ile ulaşabilirsiniz. Bazı sembollerin yazdırılmasında sorun yaşıyorsanız veya ölçek kipini değiştirmeniz gerekiyorsa ek açıklamalarınızı yazdırmak veya rasterleştirme kipini yapılandırmak için bu seçenekleri kullanın. </para>
                                                 <note>
                                                     <para
 >Ölçek kipi seçenekleri yalnızca <guilabel
@@ -2148,13 +2148,13 @@ Context menu actions like Rename Bookmarks etc.)
 ><guimenu
 >Dosya</guimenu
 > <guimenuitem
->Yazdırma Önizlemesi…</guimenuitem
+>Baskı Ön İzleme…</guimenuitem
 > </menuchoice>
 					</term>
 					<listitem>
 						<para
->Şu anda görüntülenen belgenin öntanımlı seçeneklerle yazdırılması durumunda nasıl görüneceğinin <action
->bir önizlemesini gösterin</action
+>Şu anda görüntülenen belgenin varsayılan seçeneklerle yazdırılması durumunda nasıl görüneceğinin <action
+>bir ön izlemesini gösterin</action
 >. </para>
 					</listitem>
 				</varlistentry>
@@ -2176,7 +2176,7 @@ Context menu actions like Rename Bookmarks etc.)
 					</term>
 					<listitem>
 						<para
->Belge hakkında; başlığı, yazarı, oluşturulma tarihi ve kullanılan yazıtipleri gibi bilgileri içeren <action
+>Belge hakkında; başlığı, yazarı, oluşturulma tarihi ve kullanılan yazı tipleri gibi bilgileri içeren <action
 >bazı temel bilgileri görüntüleyin</action
 >. Kullanılabilir bilgiler, belgenin türüne bağlı olarak değişir.</para>
 						<note>
@@ -2184,8 +2184,8 @@ Context menu actions like Rename Bookmarks etc.)
 >Lütfen <guilabel
 >Özellikler</guilabel
 > iletişim kutusunun <guilabel
->Yazıtipleri</guilabel
-> sekmesindeki yazıtipi değiştirme ile ilgili bilgilere dikkat edin. Yazıtipi sunumu ile ilgili birçok sorun, değiştirilen yazıtiplerini kurarak çözülebilir.</para>
+>Yazı Tipleri</guilabel
+> sekmesindeki yazı tipi değiştirme ile ilgili bilgilere dikkat edin. Yazı tipi sunumu ile ilgili birçok sorun, değiştirilen yazı tiplerini kurarak çözülebilir.</para>
 						</note>
 					</listitem>
 				</varlistentry>
@@ -2225,7 +2225,7 @@ Context menu actions like Rename Bookmarks etc.)
 						<para
 >İkinci girdi ise <guimenuitem
 >Belge Arşivi</guimenuitem
->’dir. Bu biçim, belgeyi notlarınızla birlikte &okular;’a özel bir arşiv biçimine kaydetmenize olanak tanır. Böylece başka &okular; kullanıcılarıyla özgün belgeyi kolaylıkla paylaşabilir veya üzerinde birlikte çalışabilirsiniz.</para>
+>’dir. Bu biçim, belgeyi açıklamalarınızla birlikte &okular;’a özel bir arşiv biçimine kaydetmenize olanak tanır. Böylece başka &okular; kullanıcılarıyla özgün belgeyi kolaylıkla paylaşabilir veya üzerinde birlikte çalışabilirsiniz.</para>
 					</listitem>
 				</varlistentry>
 
@@ -2291,9 +2291,9 @@ Context menu actions like Rename Bookmarks etc.)
 					</term>
 					<listitem>
 						<para
->Son bilgi notu düzenleme komutunu <action
+>Son ek açıklama düzenleme komutunu <action
 >geri alın</action
-> (bilgi notlarının oluşturulması ve kaldırılması, isteğe bağlı not özelliklerinin düzenlenmesi, notların &Ctrl;+sürükle ile yeniden konumlandırılması ve metin içeriğinin düzenlenmesi vb.).</para>
+> (ek açıklamaların oluşturulması ve kaldırılması, isteğe bağlı açıklama özelliklerinin düzenlenmesi, açıklamaların &Ctrl;+sürükle ile yeniden konumlandırılması ve metin içeriğinin düzenlenmesi vb.).</para>
 					</listitem>
 				</varlistentry>
 				<varlistentry>
@@ -2314,7 +2314,7 @@ Context menu actions like Rename Bookmarks etc.)
 					</term>
 					<listitem>
 					  <para
->Bilgi notlarını düzenlerken son geri alma adımını <action
+>Ek açıklamaları düzenlerken son geri alma adımını <action
 >yeniden yapın</action
 >.</para>
 					</listitem>
@@ -2413,7 +2413,7 @@ Context menu actions like Rename Bookmarks etc.)
 					<listitem>
 						<para
 >Görüntüleme alanının alt kısmında, <action
->belgede bir dizi aramanıza</action
+>belgede bir dizge aramanıza</action
 > olanak tanıyan bulma çubuğunu gösterin. </para>
 					</listitem>
 				</varlistentry>
@@ -2434,7 +2434,7 @@ Context menu actions like Rename Bookmarks etc.)
 					<listitem>
 						<para
 >Belgede <action
->daha önce aranan diziyi yeniden bulmaya</action
+>daha önce aranan dizgeyi yeniden bulmaya</action
 > çalışın.</para>
 					</listitem>
 				</varlistentry>
@@ -2456,7 +2456,7 @@ Context menu actions like Rename Bookmarks etc.)
 					</term>
 					<listitem>
 						<para
->Belgede, arama dizisinin <action
+>Belgede, arama dizgesinin <action
 >bir önceki oluşuna</action
 > gider.</para>
 					</listitem>
@@ -3105,15 +3105,15 @@ Context menu actions like Rename Bookmarks etc.)
 > <guimenu
 >Araçlar</guimenu
 > <guimenuitem
->Bilgi Notları</guimenuitem
+>Ek Açıklamalar</guimenuitem
 > </menuchoice>
 					</term>
 					<listitem>
 						<para
 ><action
->Bilgi notu araç çubuğunu açar</action
->. Bilgi notu araç çubuğu, okuduğunuz belgeye notlar eklemenize olanak tanır. Daha fazla bilgi için <link linkend="annotations"
->Bilgi Notları</link
+>Ek açıklama araç çubuğunu açar</action
+>. Ek açıklama araç çubuğu, okuduğunuz belgeye notlar eklemenize olanak tanır. Daha fazla bilgi için <link linkend="annotations"
+>Ek Açıklamalar</link
 > ile ilgili bölüme bakın.</para>
 					</listitem>
 				</varlistentry>
@@ -3227,7 +3227,7 @@ Context menu actions like Rename Bookmarks etc.)
 						<para
 >&okular; penceresinde dikey alandan tasarruf etmek için belge alanının alt kısmında bulunan <action
 >sayfa çubuğunu açar/kapatır</action
->. Sayfa numaraları her halükarda öntanımlı araç çubuğunda gösterileceklerdir.</para>
+>. Sayfa numaraları her halükarda varsayılan araç çubuğunda gösterileceklerdir.</para>
 					</listitem>
 				</varlistentry>
 			</variablelist>
@@ -3276,7 +3276,7 @@ Context menu actions like Rename Bookmarks etc.)
 				<listitem>
 					<para
 ><link linkend="configannotations"
->Bilgi Notları</link
+>Ek Açıklamalar</link
 ></para>
 				</listitem>
 				<listitem>
@@ -3389,7 +3389,7 @@ Context menu actions like Rename Bookmarks etc.)
                                             <para
 ><ulink url="help:/fundamentals/colors.html"
 >Belge arka plan rengi seçimini</ulink
-> etkinleştirir (görüntülenen sayfa etrafındaki renk). Bu seçenek işaretlenmediğinde öntanımlı olarak &Qt; araç kiti rengi kullanılır. </para>
+> etkinleştirir (görüntülenen sayfa etrafındaki renk). Bu seçenek işaretlenmediğinde varsayılan olarak &Qt; araç kiti rengi kullanılır. </para>
 					</listitem>
 				</varlistentry>
                                 <varlistentry>
@@ -3399,9 +3399,9 @@ Context menu actions like Rename Bookmarks etc.)
 ></term>
 					<listitem>
 						<para
->Yeni belgelerin sekmelerde açılıp açılmayacağı. Sekmeler öntanımlı olarak devre dışıdır.</para>
+>Yeni belgelerin sekmelerde açılıp açılmayacağı. Sekmeler varsayılan olarak devre dışıdır.</para>
 						<para
->Sekmeler arasında geçiş yapmak için öntanımlı kısayollar: <keycombo
+>Sekmeler arasında geçiş yapmak için varsayılan kısayollar: <keycombo
 >&Ctrl;<keycap
 >.</keycap
 ></keycombo
@@ -3423,7 +3423,7 @@ Context menu actions like Rename Bookmarks etc.)
 ></term>
 					<listitem>
 						<para
->Dosya zaten açıksa yeni bir sekme açmak yerine &okular;’ın var olan bir sekmeye geçip geçmeyeceği. Bu seçenek öntanımlı olarak etkindir. Yalnızca <guilabel
+>Dosya zaten açıksa yeni bir sekme açmak yerine &okular;’ın var olan bir sekmeye geçip geçmeyeceği. Bu seçenek varsayılan olarak etkindir. Yalnızca <guilabel
 >Yeni dosyaları sekmelerde aç</guilabel
 > etkinse açılabilir/kapatılabilir.</para>
 					</listitem>
@@ -3467,7 +3467,7 @@ Context menu actions like Rename Bookmarks etc.)
 ></term>
 					<listitem>
 						<para
->Açık dosyalar için öntanımlı olarak sağdan sola okuma yönünün kullanılıp kullanılmayacağı. <ulink url="https://en.wikipedia.org/wiki/Right-to-left"
+>Açık dosyalar için varsayılan olarak sağdan sola okuma yönünün kullanılıp kullanılmayacağı. <ulink url="https://en.wikipedia.org/wiki/Right-to-left"
 >Bazı yazma sistemleri</ulink
 > için yararlı olabilir. </para>
 					</listitem>
@@ -3475,11 +3475,11 @@ Context menu actions like Rename Bookmarks etc.)
 				<varlistentry>
 					<term
 ><guilabel
->Öntanımlı olarak sürdürülen kipte aç</guilabel
+>Varsayılan olarak sürdürülen kipte aç</guilabel
 ></term>
 					<listitem>
 						<para
->Sürdürülen kipin öntanımlı olarak kullanılıp kullanılmayacağı. Sürdürülen kipte belgenin tüm sayfaları gösterilir ve bunlar arasında sorunsuz bir şekilde gezinebilirsiniz. Aksi takdirde, aynı anda yalnızca bir sayfa (veya sayfaların bir satırı) gösterilir. </para>
+>Sürdürülen kipin varsayılan olarak kullanılıp kullanılmayacağı. Sürdürülen kipte belgenin tüm sayfaları gösterilir ve bunlar arasında sorunsuz bir şekilde gezinebilirsiniz. Aksi takdirde, aynı anda yalnızca bir sayfa (veya sayfaların bir satırı) gösterilir. </para>
 					</listitem>
 				</varlistentry>
 				<varlistentry>
@@ -3538,11 +3538,11 @@ Context menu actions like Rename Bookmarks etc.)
 				<varlistentry>
 					<term
 ><guilabel
->Öntanımlı yakınlaştırma</guilabel
+>Varsayılan yakınlaştırma</guilabel
 ></term>
 					<listitem>
 						<para
->Bu seçenek, daha önce hiç açılmamış dosyalar için öntanımlı yakınlaştırma kipini belirtir. Önceki yakınlaştırma kipi uygulanmadan önce açılan dosyalar için. </para>
+>Bu seçenek, daha önce hiç açılmamış dosyalar için varsayılan yakınlaştırma kipini belirtir. Önceki yakınlaştırma kipi uygulanmadan önce açılan dosyalar için. </para>
 					</listitem>
 				</varlistentry>
 			</variablelist>
@@ -3722,7 +3722,7 @@ Context menu actions like Rename Bookmarks etc.)
 >TTS</abbrev
 >) işletkesini <action
 >seçmenize olanak tanır</action
->. Öntanımlı uygulama, <application
+>. Varsayılan uygulama, <application
 >speechd</application
 > <abbrev
 >TTS</abbrev
@@ -3738,7 +3738,7 @@ Context menu actions like Rename Bookmarks etc.)
 						<para
 >&okular; tarafından kullanılacak konuşma işletkesi için bir ses <action
 >seçmenize</action
-> olanak tanır. Platformunuzdaki kullanılabilir sentezleyicilere bağlı olarak tüm dilleri ve sesleri kullanabilirsiniz. &Linux;’ta, kullanılabilir sesleri belirlemek için öntanımlı olarak speech-dispatcher kullanılır.</para>
+> olanak tanır. Platformunuzdaki kullanılabilir sentezleyicilere bağlı olarak tüm dilleri ve sesleri kullanabilirsiniz. &Linux;’ta, kullanılabilir sesleri belirlemek için varsayılan olarak speech-dispatcher kullanılır.</para>
 					</listitem>
 				</varlistentry>
 			</variablelist>
@@ -3754,7 +3754,7 @@ Context menu actions like Rename Bookmarks etc.)
 ></term>
 					<listitem>
 						<para
->Saydamlık efektlerini kullanarak seçimler ve diğer özel grafikler çizin. Ana hat veya mat dolgu biçemlerini kullanarak bunları çizme seçeneğini devre dışı bırakın ve seçimlerdeki hızı artırın.</para>
+>Saydamlık efektlerini kullanarak seçimler ve diğer özel grafikler çizin. Ana hat veya mat dolgu stillerini kullanarak bunları çizme seçeneğini devre dışı bırakın ve seçimlerdeki hızı artırın.</para>
 					</listitem>
 				</varlistentry>
 				<varlistentry>
@@ -3764,7 +3764,7 @@ Context menu actions like Rename Bookmarks etc.)
 ></term>
 					<listitem>
 						<para
->&okular;, sisteminize ve zevklerinize göre bellek kullanımını ayarlayarak en iyi başarımı elde edebilir. Ne kadar çok bellek kullanmasına izin verirseniz program o kadar hızlı davranır. Öntanımlı profil her sistem için iyidir; ancak Düşük profilini seçerek &okular;’ın gereğinden fazla bellek kullanmasını önleyebilir veya Yoğun’u kullanarak sisteminizden en iyi şekilde yararlanmasını sağlayabilirsiniz. Sistem belleğinin aşırı dolma riski olmadan tüm sayfaları önceden yüklemek için Çok Yoğun profilini kullanın (toplam belleğin veya boş belleğin yalnızca %​50’si kullanılacaktır).</para>
+>&okular;, sisteminize ve zevklerinize göre bellek kullanımını ayarlayarak en iyi başarımı elde edebilir. Ne kadar çok bellek kullanmasına izin verirseniz program o kadar hızlı davranır. Varsayılan profil her sistem için iyidir; ancak Düşük profilini seçerek &okular;’ın gereğinden fazla bellek kullanmasını önleyebilir veya Yoğun’u kullanarak sisteminizden en iyi şekilde yararlanmasını sağlayabilirsiniz. Sistem belleğinin aşırı dolma riski olmadan tüm sayfaları önceden yüklemek için Çok Yoğun profilini kullanın (toplam belleğin veya boş belleğin yalnızca %​50’si kullanılacaktır).</para>
 					</listitem>
 				</varlistentry>
 				<varlistentry>
@@ -3783,7 +3783,7 @@ Context menu actions like Rename Bookmarks etc.)
 > sırasıyla açıp kapatmak için kullanılabilir. <guilabel
 >Metin düzgünleştirmeyi etkinleştir</guilabel
 > ögesi ise <ulink url="https://en.wikipedia.org/wiki/Font_hinting"
->yazıtipi düzgünleştirme</ulink
+>yazı tipi düzgünleştirme</ulink
 > için bir anahtar olarak kullanılır. Kenar yumuşatma ve düzgünleştirme, belgelerin görüntülenme biçimini değiştirir; bunları tercihinize göre ayarlamak isteyebilirsiniz.</para>
 					</listitem>
 				</varlistentry>
@@ -3832,7 +3832,7 @@ Context menu actions like Rename Bookmarks etc.)
 								<para
 ><guilabel
 >İleri gitmek için herhangi bir yere dokun</guilabel
-> (öntanımlı): Ekrana dokunulduğunda, ekranın neresine dokunulursa dokunulsun sunum bir sonraki slayda geçer.</para>
+> (varsayılan): Ekrana dokunulduğunda, ekranın neresine dokunulursa dokunulsun sunum bir sonraki slayda geçer.</para>
 							</listitem>
 							<listitem>
 								<para
@@ -3896,7 +3896,7 @@ Context menu actions like Rename Bookmarks etc.)
 				<varlistentry>
 					<term
 ><guilabel
->Öntanımlı geçiş</guilabel
+>Varsayılan geçiş</guilabel
 ></term>
 					<listitem>
 						<para
@@ -3921,8 +3921,8 @@ Context menu actions like Rename Bookmarks etc.)
 >, sunum kipini başlatan &okular; penceresinin olduğu ekrandır.</para>
 						<para
 ><guilabel
->Öntanımlı Ekran</guilabel
->, xinerama yapılandırmasında öntanımlı olarak imlenen ekrandır.</para>
+>Varsayılan Ekran</guilabel
+>, xinerama yapılandırmasında varsayılan olarak imlenen ekrandır.</para>
 						<para
 ><guilabel
 >Ekran 0</guilabel
@@ -3945,17 +3945,17 @@ Context menu actions like Rename Bookmarks etc.)
 		</sect1>
 		<sect1 id="configannotations">
 			<title
->Bilgi Notları</title>
+>Ek Açıklamalar</title>
 			<screenshot>
 				<screeninfo
->Yapılandırma iletişim kutusunun bilgi notları sayfası</screeninfo>
+>Yapılandırma iletişim kutusunun ek açıklamalar sayfası</screeninfo>
 				<mediaobject>
 					<imageobject>
 						<imagedata fileref="configure-annotations.png" format="PNG"/>
 					</imageobject>
 					<textobject>
 						<phrase
->Yapılandırma iletişim kutusunun bilgi notları sayfası</phrase>
+>Yapılandırma iletişim kutusunun ek açıklamalar sayfası</phrase>
 					</textobject>
 				</mediaobject>
 			</screenshot>
@@ -3963,16 +3963,16 @@ Context menu actions like Rename Bookmarks etc.)
 				<varlistentry>
 					<term
 ><guilabel
->Bilgi notu araç çubuğu</guilabel
+>Ek açıklama araç çubuğu</guilabel
 ></term>
 					<listitem>
                                             <para
 ><guimenuitem
->Tam Bilgi Notu Araç Çubuğu</guimenuitem
+>Tam Ek Açıklama Araç Çubuğu</guimenuitem
 > (&okular; penceresinin üst kısmındaki <link linkend="annotations-add"
->öntanımlı araç çubuğu</link
+>varsayılan araç çubuğu</link
 >) ve <guimenuitem
->Tez Bilgi Notu Araç Çubuğu</guimenuitem
+>Tez Ek Açıklama Araç Çubuğu</guimenuitem
 > (belge bölmesinin sağ kısmında favori araçlarınızın bulunduğu kayan araç çubuğu) arasında geçiş yapılmasına izin verir.</para>
 					</listitem>
 				</varlistentry>
@@ -3983,7 +3983,7 @@ Context menu actions like Rename Bookmarks etc.)
 ></term>
 					<listitem>
 						<para
->Bir belgeye eklenen içeriğin yazarı. Öntanımlı yazar adı, &systemsettings; <guilabel
+>Bir belgeye eklenen içeriğin yazarı. Varsayılan yazar adı, &systemsettings; <guilabel
 >Hesap Ayrıntıları</guilabel
 > modülünün <guilabel
 >Parola ve Kullanıcı Hesabı</guilabel
@@ -3993,12 +3993,12 @@ Context menu actions like Rename Bookmarks etc.)
 				<varlistentry>
 					<term
 ><guilabel
->Bilgi notu araçları</guilabel
+>Ek açıklama araçları</guilabel
 ></term>
 					<listitem>
 					  <para
 >Bu bölme, <link linkend="annotations-add"
->bilgi notu araç çubuğunuzu</link
+>ek açıklama araç çubuğunuzu</link
 > yapılandırmak için kullanılır. </para>
 					  <para
 >Araç çubuğunu yapılandırmak için kullanılan beş adet düğme (<guibutton
@@ -4011,7 +4011,7 @@ Context menu actions like Rename Bookmarks etc.)
 >Yukarı Taşı</guibutton
 >, <guibutton
 >Aşağı Taşı</guibutton
->) ve (geçerli bilgi notu araç çubuğunun içeriğini listeleyen) bir liste kutusu vardır. </para>
+>) ve (geçerli ek açıklama araç çubuğunun içeriğini listeleyen) bir liste kutusu vardır. </para>
 					  <para
 >Araç çubuğuna bir düğme eklemeniz gerekiyorsa <guibutton
 >Ekle</guibutton
@@ -4024,14 +4024,14 @@ Context menu actions like Rename Bookmarks etc.)
 > kalemlerini yapılandırabilirsiniz. </para>
 					  <note>
 					    <para
->&okular;’daki bilgi notu araçlarının son derece yapılandırılabilir olduğunu lütfen unutmayın. Örneğin, aynı aracın farklı renklerde iki düğmesine sahip olabilirsiniz. İş akışınıza tam olarak uyarlanmış düğme kümesini seçmeyi denemekten çekinmeyin. </para>
+>&okular;’daki ek açıklama araçlarının son derece yapılandırılabilir olduğunu lütfen unutmayın. Örneğin, aynı aracın farklı renklerde iki düğmesine sahip olabilirsiniz. İş akışınıza tam olarak uyarlanmış düğme kümesini seçmeyi denemekten çekinmeyin. </para>
 					  </note>
 					  <para
 >Liste kutusundaki bir ögeye tıklayın ve ardından ögeyi düzenlemek, kaldırmak, yukarı veya aşağı taşımak için sayfanın sağ kısmındaki ilgili düğmeye tıklayın. Aracın klavye kısayolu (<keycap
 >1</keycap
 > ile <keycap
 >9</keycap
->), bilgi notu araç çubuğu listesindeki konumuna bağlıdır. </para>
+>), ek açıklama araç çubuğu listesindeki konumuna bağlıdır. </para>
 					</listitem>
 				</varlistentry>
 				<varlistentry>
@@ -4152,9 +4152,9 @@ Context menu actions like Rename Bookmarks etc.)
 ></menuchoice
 > seçimini yaparak yapılandırabilirsiniz. Şu anda yalnızca; EPub, &PostScript;, FictionBook, Txt, OpenDocument Text ve &PDF; arka uçları için yapılandırma seçenekleri sağlanır. </para>
 	  <para
->EPub, FictionBook, Mobipocket, Markdown, TXT ve OpenDocument Text için arka uç yapılandırma sayfalarını kullanarak belgeleri ilgili biçimlerde sunmak için yazıtipini tanımlayabilirsiniz. Bu sayfalardaki <guibutton
+>EPub, FictionBook, Mobipocket, Markdown, TXT ve OpenDocument Text için arka uç yapılandırma sayfalarını kullanarak belgeleri ilgili biçimlerde sunmak için yazı tipini tanımlayabilirsiniz. Bu sayfalardaki <guibutton
 >Seç…</guibutton
-> düğmesi, standart &kde; yazıtipi yapılandırma penceresini açar. Ayrıntılar için <ulink url="help:/fundamentals/fonts.html"
+> düğmesi, standart &kde; yazı tipi yapılandırma penceresini açar. Ayrıntılar için <ulink url="help:/fundamentals/fonts.html"
 >&kde; Temelleri belgelendirmesine</ulink
 > başvurun. </para>
 	  <para
@@ -4181,7 +4181,7 @@ Context menu actions like Rename Bookmarks etc.)
 >SmartyPants</ulink
 > biçimlendirmesini işlemesine olanak tanır. Bu biçimlendirme türü teknik metinlerde sorun yaratabilir; çünkü istenmeyebilecek değişimler yapar (örneğin, <literal
 >(C)</literal
->’yi telif hakkı sembolüyle değiştirir). Bu seçenek öntanımlı olarak işaretlidir. </para>
+>’yi telif hakkı sembolüyle değiştirir). Bu seçenek varsayılan olarak işaretlidir. </para>
 		  </listitem>
 		</varlistentry>
 	      </variablelist>
@@ -4201,11 +4201,11 @@ Context menu actions like Rename Bookmarks etc.)
 		<varlistentry>
 		  <term>
 		    <guilabel
->Platform yazıtiplerini kullan</guilabel>
+>Platform yazı tiplerini kullan</guilabel>
 		  </term>
 		  <listitem>
 		    <para
->Bu seçenek Ghostscript’in platform yazıtiplerini kullanmasına izin verilip verilmeyeceğini belirler; işaretlenmezse yalnızca belgeye gömülü yazıtiplerinin kullanımına izin verilir. Bu seçenek öntanımlı olarak işaretlidir. </para>
+>Bu seçenek Ghostscript’in platform yazı tiplerini kullanmasına izin verilip verilmeyeceğini belirler; işaretlenmezse yalnızca belgeye gömülü yazı tiplerinin kullanımına izin verilir. Bu seçenek varsayılan olarak işaretlidir. </para>
 		  </listitem>
 		</varlistentry>
 	      </variablelist>
@@ -4325,7 +4325,7 @@ Context menu actions like Rename Bookmarks etc.)
 		      </screenshot>
 		    </para>
 		    <para
->İnce çizgiler öntanımlı olarak iyileştirilmezler (<guimenuitem
+>İnce çizgiler varsayılan olarak iyileştirilmezler (<guimenuitem
 >Hayır</guimenuitem
 > seçeneği). </para>
 		  </listitem>
