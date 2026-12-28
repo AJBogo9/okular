@@ -357,6 +357,11 @@ public:
     const int baseLongScrollDuration = baseShortScrollDuration * 2;
     int currentLongScrollDuration = baseLongScrollDuration;
 
+    // Wheel and arrow key scrolling, see PageView::scrollVerticallyBy()
+    QTimer *stepScrollTimer = nullptr;
+    int stepScrollTarget = 0;
+    int stepScrollPosition = 0;
+
     // auto scroll
     int scrollIncrement = 0;
     QTimer *autoScrollTimer = nullptr;
@@ -455,15 +460,6 @@ public:
 
     // Monotonic clock shared by the scroll trace and the level-of-detail sampler.
     QElapsedTimer viewClock;
-
-    // Wheel scrolling is smoothed here rather than by QScroller. A timed
-    // QScroller::scrollTo restarts its easing from zero velocity on every call, so
-    // at wheel event rates (one every ~12 ms on a free-spinning wheel) the view
-    // never leaves the slow start of the curve and moves in lurches: measured at
-    // 4, 6, 21, 45, 275, 57, 2, 76 px on consecutive 16 ms frames. Instead,
-    // accumulate the distance owed and pay out a fixed fraction of it each frame.
-    QTimer *smoothScrollTimer = nullptr;
-    QPointF smoothScrollOwed;
 
     // Scroll level of detail: render cheaper pixmaps while the view moves faster
     // than the rasteriser can follow, then re-sharpen once it settles.
@@ -620,12 +616,6 @@ PageView::PageView(QWidget *parent, Okular::Document *document)
     // on the first slow event: a full size request cancels the reduced render still
     // in flight for that page and takes its pixmap with it, which would show white
     // instead of blurry exactly where the reader stopped.
-    d->smoothScrollTimer = new QTimer(this);
-    d->smoothScrollTimer->setObjectName(QStringLiteral("smoothScrollTimer"));
-    d->smoothScrollTimer->setTimerType(Qt::PreciseTimer);
-    d->smoothScrollTimer->setInterval(16); // one frame at 60 Hz
-    connect(d->smoothScrollTimer, &QTimer::timeout, this, &PageView::slotSmoothScrollStep);
-
     d->lodSettleTimer = new QTimer(this);
     d->lodSettleTimer->setSingleShot(true);
     d->lodSettleTimer->setObjectName(QStringLiteral("lodSettleTimer"));
@@ -655,6 +645,11 @@ PageView::PageView(QWidget *parent, Okular::Document *document)
     prop.setScrollMetric(QScrollerProperties::VerticalOvershootPolicy, QScrollerProperties::OvershootAlwaysOff);
     prop.setScrollMetric(QScrollerProperties::DragStartDistance, 0.0);
     d->scroller->setScrollerProperties(prop);
+
+    d->stepScrollTimer = new QTimer(this);
+    d->stepScrollTimer->setTimerType(Qt::PreciseTimer);
+    d->stepScrollTimer->setInterval(16); // one frame at 60 Hz
+    connect(d->stepScrollTimer, &QTimer::timeout, this, &PageView::slotStepScroll);
 
     connect(d->scroller, &QScroller::stateChanged, this, [this](QScroller::State s) {
         qCDebug(OkularScrollTrace).nospace() << "SCROLLTRACE state t=" << d->viewClock.nsecsElapsed() / 1000 << " state=" << int(s) << " value=" << verticalScrollBar()->value();
@@ -5585,7 +5580,8 @@ void PageView::slotRequestVisiblePixmaps(int newValue)
         newViewport.rePos.normalizedY = focusedY;
         // set the viewport to other observers
         // do not update history if the viewport is autoscrolling
-        d->document->setViewport(newViewport, this, false, d->scroller->state() != QScroller::Scrolling);
+        const bool isScrolling = d->scroller->state() == QScroller::Scrolling || d->stepScrollTimer->isActive();
+        d->document->setViewport(newViewport, this, false, !isScrolling);
     }
     d->document->setVisiblePageRects(visibleRects, this);
 }
@@ -5927,11 +5923,69 @@ void PageView::slotAutoScrollDown()
     setFocus();
 }
 
+// QScroller::scrollTo() starts every animation from standstill. A fast mouse wheel
+// restarts it before it gets up to speed, so the view falls behind and then jumps.
+// Instead, cover a fixed share of the remaining distance in every frame: a new step
+// only moves the target, and the view keeps its speed.
+void PageView::scrollVerticallyBy(int distance)
+{
+    const QScroller::State state = d->scroller->state();
+    if (state == QScroller::Pressed || state == QScroller::Dragging) {
+        return;
+    }
+
+    // Scrolling by hand abandons any jump that was still animating.
+    d->pendingJumpViewport = Okular::DocumentViewport();
+
+    const QScrollBar *scrollBar = verticalScrollBar();
+    const bool isStepScrolling = d->stepScrollTimer->isActive() && scrollBar->value() == d->stepScrollPosition;
+    int from = scrollBar->value();
+    if (isStepScrolling) {
+        from = d->stepScrollTarget;
+    } else if (state == QScroller::Scrolling) {
+        from = qRound(d->scroller->finalPosition().y());
+    }
+    d->stepScrollTarget = qBound(scrollBar->minimum(), from + distance, scrollBar->maximum());
+
+    if (d->currentShortScrollDuration == 0) {
+        d->scroller->scrollTo(QPointF(horizontalScrollBar()->value(), d->stepScrollTarget), 0);
+        return;
+    }
+
+    if (!isStepScrolling) {
+        d->scroller->stop();
+        d->stepScrollPosition = scrollBar->value();
+        d->stepScrollTimer->start();
+        slotStepScroll();
+    }
+}
+
+void PageView::slotStepScroll()
+{
+    const int position = verticalScrollBar()->value();
+    const int remaining = d->stepScrollTarget - position;
+
+    // Stop at the target, or when something else scrolls the view
+    if (remaining == 0 || position != d->stepScrollPosition || d->scroller->state() != QScroller::Inactive) {
+        d->stepScrollTimer->stop();
+        return;
+    }
+
+    // Cover 93% of the distance within currentShortScrollDuration
+    const qreal share = 1.0 - std::pow(0.07, qreal(d->stepScrollTimer->interval()) / qMax(1, d->currentShortScrollDuration));
+    int step = qRound(remaining * share);
+    if (step == 0) {
+        step = remaining > 0 ? 1 : -1;
+    }
+    d->scroller->scrollTo(QPointF(horizontalScrollBar()->value(), position + step), 0);
+    d->stepScrollPosition = verticalScrollBar()->value();
+}
+
 void PageView::slotScrollUp(int nSteps)
 {
     if (verticalScrollBar()->value() > verticalScrollBar()->minimum()) {
         if (nSteps) {
-            scrollSmoothlyBy(QPoint(0, -100 * nSteps));
+            scrollVerticallyBy(-100 * nSteps);
         } else {
             if (d->scroller->finalPosition().y() > verticalScrollBar()->minimum()) {
                 d->scroller->scrollTo(d->scroller->finalPosition() + QPoint(0, -(1 - Okular::Settings::scrollOverlap() / 100.0) * viewport()->height()), d->currentLongScrollDuration);
@@ -5951,78 +6005,11 @@ void PageView::slotScrollUp(int nSteps)
     }
 }
 
-// Pays out a fraction of what is still owed along one axis, keeping the sub-pixel
-// remainder so slow scrolls do not lose distance to rounding. Always moves at least
-// one pixel while anything is owed, so the view never stalls mid-scroll.
-static int payOutScroll(qreal &owed, qreal fraction)
-{
-    if (qAbs(owed) < 1.0) {
-        return 0;
-    }
-    const qreal want = owed * fraction;
-    int step = want > 0 ? int(std::ceil(want)) : int(std::floor(want));
-    if (qAbs(step) > qAbs(owed)) {
-        step = owed > 0 ? int(std::floor(owed)) : int(std::ceil(owed));
-    }
-    owed -= step;
-    return step;
-}
-
-void PageView::scrollSmoothlyBy(const QPoint delta)
-{
-    if (delta.isNull()) {
-        return;
-    }
-
-    // Scrolling by hand abandons any jump that was still animating.
-    d->pendingJumpViewport = Okular::DocumentViewport();
-
-    // Smooth scrolling turned off, or animations disabled globally: move at once.
-    if (d->currentShortScrollDuration == 0) {
-        d->scroller->scrollTo(d->scroller->finalPosition() + delta, 0);
-        return;
-    }
-
-    d->smoothScrollOwed += delta;
-    if (!d->smoothScrollTimer->isActive()) {
-        d->smoothScrollTimer->start();
-        // Move on the frame the input arrived on rather than waiting for the tick.
-        slotSmoothScrollStep();
-    }
-}
-
-void PageView::slotSmoothScrollStep()
-{
-    // A drag or a kinetic fling owns the scroller; drop what we owe and let it run.
-    const QScroller::State state = d->scroller->state();
-    if (state == QScroller::Pressed || state == QScroller::Dragging) {
-        d->smoothScrollOwed = QPointF();
-        d->smoothScrollTimer->stop();
-        return;
-    }
-
-    qreal owedX = d->smoothScrollOwed.x();
-    qreal owedY = d->smoothScrollOwed.y();
-    const qreal response = qBound(0.05, Okular::Settings::smoothScrollResponse() / 100.0, 1.0);
-    const int stepX = payOutScroll(owedX, response);
-    const int stepY = payOutScroll(owedY, response);
-    d->smoothScrollOwed = QPointF(owedX, owedY);
-
-    if (stepX || stepY) {
-        d->scroller->scrollTo(d->scroller->finalPosition() + QPoint(stepX, stepY), 0);
-    }
-
-    if (qAbs(owedX) < 1.0 && qAbs(owedY) < 1.0) {
-        d->smoothScrollOwed = QPointF();
-        d->smoothScrollTimer->stop();
-    }
-}
-
 void PageView::slotScrollDown(int nSteps)
 {
     if (verticalScrollBar()->value() < verticalScrollBar()->maximum()) {
         if (nSteps) {
-            scrollSmoothlyBy(QPoint(0, 100 * nSteps));
+            scrollVerticallyBy(100 * nSteps);
         } else {
             if (d->scroller->finalPosition().y() < verticalScrollBar()->maximum()) {
                 d->scroller->scrollTo(d->scroller->finalPosition() + QPoint(0, (1 - Okular::Settings::scrollOverlap() / 100.0) * viewport()->height()), d->currentLongScrollDuration);

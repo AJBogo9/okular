@@ -88,6 +88,7 @@ private Q_SLOTS:
     void testHoverInternalLinkShowsPreview();
     void testExternalLinkDoesNotShowPreview();
     void testScrollBarAndMouseWheel();
+    void testFastMouseWheel();
     void testOpenUrlArguments();
     void test388288();
     void testSaveAs();
@@ -779,6 +780,50 @@ void PartTest::testScrollBarAndMouseWheel()
     QTest::qWait(1000);
 
     QCOMPARE(part.m_document->currentPage(), 1u);
+}
+
+// Test for bug 427504, which is: When the mouse wheel sends events faster than
+// a scroll animation takes, the view falls far behind and then jumps.
+void PartTest::testFastMouseWheel()
+{
+    QVariantList dummyArgs;
+    Okular::Part part(nullptr, dummyArgs);
+    QVERIFY(openDocument(&part, QStringLiteral(KDESRCDIR "data/simple-multipage.pdf")));
+    part.widget()->resize(800, 600);
+    part.widget()->show();
+    if (qgetenv("KDECI_CANNOT_CREATE_WINDOWS") == "1") {
+        QSKIP("KDE CI can't create a window on this platform, skipping some gui tests");
+    }
+
+    QVERIFY(QTest::qWaitForWindowExposed(part.widget()));
+
+    part.m_document->setViewportPage(0);
+    QTRY_VERIFY(part.m_document->page(0)->hasPixmap(part.m_pageView));
+
+    // One wheel step scrolls by 100 pixels
+    const int steps = 30;
+    const auto scrollBar = part.m_pageView->verticalScrollBar();
+    const int start = scrollBar->value();
+    const int end = start + steps * 100;
+    QVERIFY(scrollBar->maximum() > end);
+
+    for (int i = 0; i < steps; ++i) {
+        auto wheelDown = new QWheelEvent({}, {}, {}, {0, -120}, Qt::NoButton, Qt::NoModifier, Qt::NoScrollPhase, false);
+        QCoreApplication::postEvent(part.m_pageView->viewport(), wheelDown);
+        QTest::qWait(12);
+    }
+
+    // The view keeps up with the wheel
+    QCOMPARE_LT(end - scrollBar->value(), (end - start) / 4);
+
+    // and stops where it should
+    QTRY_COMPARE(scrollBar->value(), end);
+    QTest::qWait(300);
+    QCOMPARE(scrollBar->value(), end);
+
+    // Scrolling through pages does not fill the history used by Back
+    QVERIFY(part.m_document->currentPage() > 0);
+    QVERIFY(part.m_document->historyAtBegin());
 }
 
 // cursor switches to Hand when hovering over link in TextSelect mode.

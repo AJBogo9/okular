@@ -204,8 +204,8 @@ protected:
     void scrollContentsBy(int dx, int dy) override;
 
 private:
-    // scroll by delta over the next few frames instead of in one jump
-    void scrollSmoothlyBy(const QPoint delta);
+    // scroll smoothly by distance pixels, on top of a scroll that is still running
+    void scrollVerticallyBy(int distance);
     // draw background and items on the opened qpainter
     void drawDocumentOnPainter(const QRect contentsRect, QPainter *p);
     // update item width and height using current zoom parameters
@@ -327,7 +327,7 @@ private Q_SLOTS:
     void slotAutoScrollDown();
     void slotScrollUp(int nSteps = 0);
     void slotScrollDown(int nSteps = 0);
-    void slotSmoothScrollStep();
+    void slotStepScroll();
     void slotRotateClockwise();
     void slotRotateCounterClockwise();
     void slotRotateOriginal();

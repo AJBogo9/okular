@@ -319,12 +319,6 @@
   <entry key="SmoothScrolling" type="Bool" >
    <default>true</default>
   </entry>
-  <entry key="SmoothScrollResponse" type="Int" >
-   <label>Percent of the remaining scroll distance to cover each frame. Lower is smoother but laggier.</label>
-   <default>35</default>
-    <min>5</min>
-    <max>100</max>
-  </entry>
   <entry key="ScrollLodFactor" type="Int" >
    <label>Render pages at 1/N of their size while scrolling fast. 1 disables.</label>
    <!-- Off by default: this engages correctly but its user-visible benefit has
